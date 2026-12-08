@@ -3,31 +3,95 @@
     "provider": "cdnlivetv.tv",
     "ok": false,
     "reason": "HTTP Error 503: Service Unavailable",
-    "latency": 0.371,
-    "name": "Sky Sports Golf",
-    "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTY3MDI0MDczODE6Y2RubGl2ZXR2LnR2OjdlYTY1NDUxZGQ4NWQyMjcuNzYwYWRkNWFiMjY0ZjlhYTMyZWY5ZjMxYjU5NTVlYTdmNjc4ZjVjNWRmZmZmZGQyYWZiODQ5OTBjOWJiODdmNg"
+    "latency": 0.885,
+    "name": "Space City Home Network",
+    "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTY3NzgwMDc1NTM6Y2RubGl2ZXR2LnR2OmVlMzNmMTFjOWFmZDdlOTkuYjZmYTMxNGQwNGM0NGIyMWNiMzBkOTE4M2FlYzUyOWZiNmRmOGRmNjRhNjY5NmEyY2M1ZTJmMjNkY2U3MzUyZA"
   },
   {
     "provider": "cdnlivetv.tv",
     "ok": false,
     "reason": "HTTP Error 503: Service Unavailable",
-    "latency": 0.727,
-    "name": "Sky Sports Tennis",
-    "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTY3MDI0MDgxMDA6Y2RubGl2ZXR2LnR2OmZiYmY4YzVlMjhhY2MwYjkuMDc4YjI2ODNjYzkyZTM1ZTVjODU2MjhkNzM2OWFmOTFmZGM2YTM0NTUwODRjOTQ5MzNiMWNiNGU2ZGVhNTk2NA"
+    "latency": 1.049,
+    "name": "Sky Sports Main Event",
+    "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTY3NzgwMDY3NDg6Y2RubGl2ZXR2LnR2OjMzMjJjYTY0Yzc2ZjFjNzQuOThkNWYyMmYzYThlYzQ1YzBhODhiZmY2ZWM2NGM1YTM5NzBjZDNlZDE0M2U5Mzg2M2IwMGViMGNiZGVjMzhhYQ"
+  },
+  {
+    "provider": "cdnlivetv.tv",
+    "ok": false,
+    "reason": "HTTP Error 503: Service Unavailable",
+    "latency": 1.525,
+    "name": "TV ONE",
+    "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTY3NzgwMDk0MDQ6Y2RubGl2ZXR2LnR2OjFlNDQwNzIwMzY0MmI4ZGYuNTE2OWM5YmNiNTI1MDU1YWY3ODY3MmY1M2VlZjM1ZDFkZjI3Yjg5OGNkYWZhOWZlYWMxYjdiYjJhYjg3MmRlNQ"
+  },
+  {
+    "provider": "cdnlivetv.tv",
+    "ok": false,
+    "reason": "HTTP Error 503: Service Unavailable",
+    "latency": 1.539,
+    "name": "Sky Sports Cricket",
+    "url": "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTY3NzgwMDYwMjI6Y2RubGl2ZXR2LnR2OjM3ZjI4ZDZlZTY4MDlmOWMuNDViOTBiYTViYmE0ZDg2NGEwYWI4ZDhhMDFhNzhiNDY5MWU0ZjgyMzJiM2Y4NzcxMWMyZWYzYjFlOGQxNDlmMQ"
+  },
+  {
+    "provider": "live-manifest.production-public.tubi.io",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.491,
+    "name": "ABC News Live",
+    "url": "https://live-manifest.production-public.tubi.io/live/14e4f5f2-9787-4c49-8554-f2ad109764a7/playlist.m3u8"
   },
   {
     "provider": "2-fss-1.streamhoster.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.232,
+    "latency": 0.228,
     "name": "Talkin Live Classics TV (480p)",
     "url": "https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8"
+  },
+  {
+    "provider": "tvsen6.aynaott.com",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.809,
+    "name": "Marquee Sports Network (576p)",
+    "url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8"
+  },
+  {
+    "provider": "tvsen6.aynaott.com",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.842,
+    "name": "MS NOW (432p)",
+    "url": "https://tvsen6.aynaott.com/msnbc/index.m3u8"
+  },
+  {
+    "provider": "tvsen6.aynaott.com",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.847,
+    "name": "beIN Sports USA (576p)",
+    "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
+  },
+  {
+    "provider": "tvsen6.aynaott.com",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.801,
+    "name": "Golf Channel (United States) (576p)",
+    "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8"
+  },
+  {
+    "provider": "tvsen6.aynaott.com",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.846,
+    "name": "Fox News Channel (1080p)",
+    "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8"
   },
   {
     "provider": "p9.usnlive.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.339,
+    "latency": 0.344,
     "name": "CNN",
     "url": "https://p9.usnlive.com/stream/cnn.m3u8"
   },
@@ -35,7 +99,7 @@
     "provider": "p9.usnlive.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.293,
+    "latency": 0.323,
     "name": "MS NOW",
     "url": "https://p9.usnlive.com/stream/msnbc.m3u8"
   },
@@ -43,663 +107,1087 @@
     "provider": "p9.usnlive.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.323,
+    "latency": 0.333,
     "name": "Fox News",
     "url": "https://p9.usnlive.com/stream/foxnews.m3u8"
   },
   {
-    "provider": "a-cdn.klowdtv.com",
+    "provider": "212.5.144.156:8080",
     "ok": false,
-    "reason": "IncompleteRead(1503 bytes read)",
-    "latency": 0.586,
-    "name": "NOST (720p)",
-    "url": "https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8"
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.262,
+    "name": "Investigation Discovery (United States) (1080p) [Geo-blocked]",
+    "url": "http://212.5.144.156:8080/id/index.m3u8"
+  },
+  {
+    "provider": "212.5.144.156:8080",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.264,
+    "name": "CNN HD (720p) [Geo-blocked]",
+    "url": "http://212.5.144.156:8080/cnn/index.m3u8"
+  },
+  {
+    "provider": "212.5.144.156:8080",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.261,
+    "name": "Discovery Channel",
+    "url": "http://212.5.144.156:8080/discovery/index.m3u8"
+  },
+  {
+    "provider": "212.5.144.156:8080",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.259,
+    "name": "History Channel",
+    "url": "http://212.5.144.156:8080/history/index.m3u8"
+  },
+  {
+    "provider": "212.5.144.156:8080",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.261,
+    "name": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+    "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
+  },
+  {
+    "provider": "2-fss-2.streamhoster.com",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.109,
+    "name": "OAN Plus KPVM-LD (1080p)",
+    "url": "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8"
+  },
+  {
+    "provider": "tvsen3.aynaott.com",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.826,
+    "name": "AXS TV (576p)",
+    "url": "https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8"
   },
   {
     "provider": "frndly.keralive.workers.dev",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
     "latency": 0.08,
-    "name": "Military History",
-    "url": "https://frndly.keralive.workers.dev/v1/manifest/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/b5743b11-8438-4785-9975-0ad41f09c0cd/1.m3u8"
+    "name": "Military History (720p)",
+    "url": "https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2"
   },
   {
     "provider": "frndly.keralive.workers.dev",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.124,
-    "name": "Military History (720p)",
-    "url": "https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2"
+    "latency": 0.074,
+    "name": "Military History",
+    "url": "https://frndly.keralive.workers.dev/v1/manifest/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/b5743b11-8438-4785-9975-0ad41f09c0cd/1.m3u8"
   },
   {
-    "provider": "65.envivosenhd.beer:443",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.591,
-    "name": "[Copa Mundial Sub] 17: Italia vs Brasil 2 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/dsportscl/mono.m3u8?token=2c1f6055d673221179fa4fe1578a79c20ff22e96-98-1796705113-1796687113"
-  },
-  {
-    "provider": "65.envivosenhd.beer:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.563,
-    "name": "[Copa Mundial Sub] 17: Italia vs Brasil 3 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/dsportsar/mono.m3u8?token=f29032e32e950a6a49269e4ead1686ea14f7426a-4e-1796705113-1796687113"
-  },
-  {
-    "provider": "65.envivosenhd.beer:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.456,
-    "name": "[Copa Mundial Sub] 17: Espa\u00f1a vs Argentina 2 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/dsportspluscl/mono.m3u8?token=8de58b34628408c95ac83b11f15182f0594fef44-4a-1796705113-1796687113"
-  },
-  {
-    "provider": "65.envivosenhd.beer:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.465,
-    "name": "[NBA] Heat vs Pacers 1 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/tntar/mono.m3u8?token=2a188b2567df04fddfcb8c51d78822f58bed6c07-a5-1796705115-1796687115"
-  },
-  {
-    "provider": "65.envivosenhd.beer:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.562,
-    "name": "[Serie A] Fiorentina vs Cagliari 3 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/espn2/mono.m3u8?token=3a3e8b4f6c5bebb3a1da4d18781d2a8f44b5612d-35-1796705114-1796687114"
-  },
-  {
-    "provider": "65.envivosenhd.beer:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.448,
-    "name": "[Copa Mundial Sub] 17: Jap\u00f3n vs Francia 1 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/dsports2cl/mono.m3u8?token=ce7f011e6d1f561a077f2b0053d98d20b8c15866-2-1796705112-1796687112"
-  },
-  {
-    "provider": "65.envivosenhd.beer:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.584,
-    "name": "[LaLiga 2] C\u00f3rdoba vs Las Palmas 1 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/hyper1/mono.m3u8?token=956fa7d98784e054cdfc6fc101778345158628a3-99-1796705114-1796687114"
-  },
-  {
-    "provider": "65.envivosenhd.beer:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.806,
-    "name": "[LaLiga] Sevilla vs M\u00e1laga 3 (STRMX723)",
-    "url": "https://65.envivosenhd.beer:443/dsportscl/mono.m3u8?token=85302651fd9ea7a6dc06284b51c1311f3d3b6a00-1f-1796705114-1796687114"
-  },
-  {
-    "provider": "sportsbite.org",
-    "ok": false,
-    "reason": "HTTP Error 410: Gone",
-    "latency": 0.475,
-    "name": "[Basketball] Charlotte Hornets vs. Toronto Raptors 2 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-5360ddfe0dfd74a2372f.m3u8?cdn=1"
-  },
-  {
-    "provider": "sportsbite.org",
-    "ok": false,
-    "reason": "HTTP Error 410: Gone",
-    "latency": 0.475,
-    "name": "[Basketball] Charlotte Hornets vs. Toronto Raptors 1 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-5360ddfe0dfd74a2372f.m3u8?cdn=1"
-  },
-  {
-    "provider": "sportsbite.org",
-    "ok": false,
-    "reason": "HTTP Error 410: Gone",
-    "latency": 0.485,
-    "name": "[Basketball] Brooklyn Nets vs. Chicago Bulls 2 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-169ee244bebc298b17c4.m3u8?cdn=1"
-  },
-  {
-    "provider": "sportsbite.org",
-    "ok": false,
-    "reason": "HTTP Error 410: Gone",
-    "latency": 0.362,
-    "name": "[Basketball] Miami Heat vs. Indiana Pacers 1 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-8e7710758906fce8705a.m3u8?cdn=1"
-  },
-  {
-    "provider": "sportsbite.org",
-    "ok": false,
-    "reason": "HTTP Error 410: Gone",
-    "latency": 0.495,
-    "name": "[Basketball] Miami Heat vs. Indiana Pacers 2 (SPRTSBITE)",
-    "url": "https://sportsbite.org/selfhost/cdn/s-5ede6b4519976b19ecaa.m3u8?cdn=1"
-  },
-  {
-    "provider": "193.47.62.41",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.175,
-    "name": "[Bolivia Division Profesional] Nacional Potosi vs SA Bulo Bulo (FAWA)",
-    "url": "http://193.47.62.41/hls/VEEEEAA.m3u8"
-  },
-  {
-    "provider": "193.47.62.41",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.181,
-    "name": "[WWE Wrestling] WWE Monday Night RAW (FAWA)",
-    "url": "http://193.47.62.41/hls/VEEEEAAA.m3u8"
-  },
-  {
-    "provider": "193.47.62.41",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.176,
-    "name": "[NBA Basketball] Indiana Pacers vs Miami Heat (FAWA)",
-    "url": "http://193.47.62.41/hls/F3333.m3u8"
-  },
-  {
-    "provider": "193.47.62.41",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.175,
-    "name": "[Bolivia Division Profesional] Blooming vs Real Potosi (FAWA)",
-    "url": "http://193.47.62.41/hls/VEEEE.m3u8"
-  },
-  {
-    "provider": "193.47.62.41",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.174,
-    "name": "[Bolivia Division Profesional] Independiente vs The Strongest (FAWA)",
-    "url": "http://193.47.62.41/hls/VEEEEA.m3u8"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.81,
-    "name": "[UEFA Champions League] Aston Villa vs PSG | ESPN 5 (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=3f29b6d2a68580bbc2167e372d2fff1f14cee62a-86-1796718610-1796664610"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.771,
-    "name": "[UEFA Champions League] Manchester United vs RB Leipzig | ESPN 2 AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=5ed7e8ae6f0e14ffc92f384fb568c30ba6e919b8-16-1796718609-1796664609"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.785,
-    "name": "[NHL] Columbus Blue Jackets vs Tampa Bay Lightning | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=b80d0948d3555a5a212965b284a38f2d23f62595-4a-1796733015-1796679015"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.794,
-    "name": "[UEFA Champions League] Bayern Munich vs Slavia Praga | FOX Sports 2 AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=712f69c76a120c985792c810dd5b30fce1fd3745-d3-1796718610-1796664610"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.751,
-    "name": "[Liga Colombia] Am\u00e9rica de Cali vs Atl\u00e9tico Bucaramanga | Win Sports (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/winsports/index.m3u8?token=278126a04a2d3b77c56c20e533caaaca31d5262c-42-1796718611-1796664611"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.742,
-    "name": "[UEFA Champions League] Bayern Munich vs Slavia Praga | Disney + (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=5cea6a78dc42bd5c4397c7ad7a737cb7e193252a-49-1796718610-1796664610"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.755,
-    "name": "[UEFA Champions League] Barcelona vs Manchester City | ESPN AR (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=4655f5344414bb827411d4e4fa28af836f1a1999-eb-1796718609-1796664609"
-  },
-  {
-    "provider": "khala.futvivosk.com",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.746,
-    "name": "[UEFA Champions League] Barcelona vs Manchester City | ESPN (STRMXHD)",
-    "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=47d2f154da37db0d9e5338b4a02dcd318a2635f2-11-1796718609-1796664609"
-  },
-  {
-    "provider": "193.47.62.50",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.176,
-    "name": "[Jamaica Premier League] Molynes United FC vs Humble Lions (FAWA)",
-    "url": "http://193.47.62.50/hls/F666QQQ.m3u8"
-  },
-  {
-    "provider": "193.47.62.50",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.177,
-    "name": "[Dutch Eerste Divisie] Jong AZ vs Top Oss (FAWA)",
-    "url": "http://193.47.62.50/hls/HYHYHYQ.m3u8"
-  },
-  {
-    "provider": "193.47.62.50",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.175,
-    "name": "[Dutch Eerste Divisie] Jong PSV vs De Graafschap (FAWA)",
-    "url": "http://193.47.62.50/hls/HYHYHYQQ.m3u8"
-  },
-  {
-    "provider": "193.47.62.50",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.173,
-    "name": "[France Ligue 2] Rodez vs Reims (FAWA)",
-    "url": "http://193.47.62.50/hls/F666.m3u8"
-  },
-  {
-    "provider": "193.47.62.50",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.173,
-    "name": "[Italy Serie A] Fiorentina vs Cagliari 1 (FAWA)",
-    "url": "http://193.47.62.50/hls/F666Q.m3u8"
-  },
-  {
-    "provider": "193.47.62.59",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.183,
-    "name": "[NBA Basketball] Chicago Bulls vs Brooklyn Nets (FAWA)",
-    "url": "http://193.47.62.59/hls/F3333QQ.m3u8"
-  },
-  {
-    "provider": "193.47.62.44",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.174,
-    "name": "[NBA Basketball] Toronto Raptors vs Charlotte Hornets (FAWA)",
-    "url": "http://193.47.62.44/hls/F3333QQQ.m3u8"
-  },
-  {
-    "provider": "193.47.62.44",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.174,
-    "name": "[NBA Basketball] New Orleans Pelicans vs Golden State Warriors (FAWA)",
-    "url": "http://193.47.62.44/hls/F3333Q.m3u8"
-  },
-  {
-    "provider": "193.47.62.44",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.175,
-    "name": "[NHL Hockey] New York Rangers vs New Jersey Devils (FAWA)",
-    "url": "http://193.47.62.44/hls/vssssAA.m3u8"
-  },
-  {
-    "provider": "edge.candyshop.st",
-    "ok": false,
-    "reason": "HTTP Error 404: Not Found",
     "latency": 0.575,
-    "name": "[NBA] Brooklyn Nets vs Chicago Bulls | English (STRMGATE)",
-    "url": "https://edge.candyshop.st/live3/tv401937105/index.m3u8?st=CWQaru4QUtE0JphWj8zxWA&e=1796700607"
+    "name": "[UEFA Champions League] Roma vs Sporting CP 4 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/espn3/mono.m3u8?token=8c98ab76807e2b8777ad4c30afd5eea2f38b3415-18-1796771714-1796753714"
   },
   {
-    "provider": "edge1.candyshop.st",
-    "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.571,
-    "name": "[NBA] Golden State Warriors vs New Orleans Pelicans | English (STRMGATE)",
-    "url": "https://edge1.candyshop.st/live3/tv401937106/index.m3u8?st=4BmNArJ3oJAcvpH6BBQ2Pw&e=1796700608"
-  },
-  {
-    "provider": "c2f2zq.fubo18.com:443",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.376,
-    "name": "[NBA] Indiana Pacers vs Miami Heat | Espa\u00f1ol 1 (LA18)",
-    "url": "https://c2f2zq.fubo18.com:443/espn2mx/mono.m3u8?token=b1efa87effe6e0afee452ca67ffcdb938d411f10-63-1796703307-1796685307"
+    "latency": 0.524,
+    "name": "[UEFA Champions League] Bayern M\u00fcnchen vs Slavia Praha 5 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/fox2ar/mono.m3u8?token=7f4e9c19ace56889f7532bf8a5307dffd8e69f2a-50-1796771714-1796753714"
   },
   {
-    "provider": "c2f2zq.fubo18.com:443",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.367,
-    "name": "[NBA] Chicago Bulls vs Brooklyn Nets | Ingl\u00e9s 1 (LA18)",
-    "url": "https://c2f2zq.fubo18.com:443/nba03/mono.m3u8?token=7aa69aba11af7f172a6999d19286040ab31da921-52-1796706907-1796688907"
+    "latency": 0.472,
+    "name": "[UEFA Champions League] Napoli vs Club Brugge 3 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/espn4/mono.m3u8?token=b49552595129fbcfd613695fa7c3578c62eb468b-16-1796771715-1796753715"
   },
   {
-    "provider": "4.ftlly.com:443",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.407,
-    "name": "[NBA] Chicago Bulls vs Brooklyn Nets | NBA (TVF90)",
-    "url": "https://4.ftlly.com:443/nba03/mono.m3u8?token=3fa8df8614f2eaa5c8d6b6ace44c2fd43b122a07-5e-1796705113-1796687113"
+    "latency": 0.579,
+    "name": "[UEFA Champions League] AEK Athens vs Galatasaray 3 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/espn6/mono.m3u8?token=bcadfd3dffdcc102a0573849139bfe66e7a53e7c-c0-1796771715-1796753715"
   },
   {
-    "provider": "93.domhsd.com:443",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.414,
-    "name": "[NFL] Cowboys vs Seahawks 2 (STP)",
-    "url": "https://93.domhsd.com:443/espndeportes/mono.m3u8?token=f821edf8d31756cd014002b28e2e0ddbe4762ba0-7a-1796705113-1796687113"
+    "latency": 0.582,
+    "name": "[UEFA Champions League] Viking vs Feyenoord 2 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=2d170f9c1b6b5aeb100683d9ea96c726909c775a-25-1796771713-1796753713"
   },
   {
-    "provider": "93.domhsd.com:443",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.413,
-    "name": "[NBA] Heat vs Pacers 1 (STP)",
-    "url": "https://93.domhsd.com:443/tntar/mono.m3u8?token=0744ea4d3359f97daa14d4635c5ec04fff1be40c-93-1796705112-1796687112"
+    "latency": 0.473,
+    "name": "[Liga BetPlay] Millonarios vs Deportivo Cali 1 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/winplus/mono.m3u8?token=02fe7bc2ea4eb1ac19d2ec396a491bb05f8a1876-a1-1796771716-1796753716"
   },
   {
-    "provider": "93.domhsd.com:443",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.414,
-    "name": "[NFL] Cowboys vs Seahawks 1 (STP)",
-    "url": "https://93.domhsd.com:443/espn2/mono.m3u8?token=29b38762f64fe83cafa9256ee3ff036743ff4148-5f-1796705113-1796687113"
+    "latency": 0.664,
+    "name": "[AFC Champions League Elite] Al-Ahli vs Shabab Al Ahli 1 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=edf01b71e245e073a8546e37b48410ca164d14fc-21-1796771713-1796753713"
   },
   {
-    "provider": "chatgpt.hereisman.net",
+    "provider": "99.envivos85x.beer:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.341,
-    "name": "[NCAA Men] Seton Hall vs NJIT (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/62103/load-playlist"
-  },
-  {
-    "provider": "chatgpt.hereisman.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.348,
-    "name": "[NCAA Men] Lamar vs A&M\u2013Commerce (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/62093/load-playlist"
-  },
-  {
-    "provider": "chatgpt.hereisman.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.348,
-    "name": "[NCAA Men] VCU vs NC Central (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/62102/load-playlist"
-  },
-  {
-    "provider": "chatgpt.hereisman.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.339,
-    "name": "[NCAA Men] SE Louisiana vs Houston Baptist (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/62094/load-playlist"
-  },
-  {
-    "provider": "chatgpt.hereisman.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.361,
-    "name": "[NCAA Men] Lafayette vs Pennsylvania (iSTRMEAST)",
-    "url": "https://chatgpt.hereisman.net/playlist/62095/load-playlist"
-  },
-  {
-    "provider": "8.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.395,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN 4 MX (TVF90)",
-    "url": "https://8.ftlly.com:443/espn4mx/mono.m3u8?token=b40466482d4e6e4f9d00e27675fbab5dec3f7f1b-6a-1796705115-1796687115"
-  },
-  {
-    "provider": "8.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.386,
-    "name": "[NBA] Indiana Pacers vs Miami Heat | ESPN 2 MX (TVF90)",
-    "url": "https://8.ftlly.com:443/espn2mx/mono.m3u8?token=0061e2ed00fcea9eb1986217f40d5fa2f6204877-a9-1796705116-1796687116"
-  },
-  {
-    "provider": "bmf0aw9u.fubo18.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.395,
-    "name": "[NBA] Toronto Raptors vs Charlotte Hornets | Ingl\u00e9s 1 (LA18)",
-    "url": "https://bmf0aw9u.fubo18.com:443/nba02/mono.m3u8?token=a208b76a1305e4faa7155226d5bd23e0aa11d156-7a-1796705112-1796687112"
-  },
-  {
-    "provider": "bmf0aw9u.fubo18.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.395,
-    "name": "[NBA] Indiana Pacers vs Miami Heat | Ingl\u00e9s 1 (LA18)",
-    "url": "https://bmf0aw9u.fubo18.com:443/nba01/mono.m3u8?token=499076d49279018fab2bd4dd4ae8c98d8b6cc49f-1-1796703307-1796685307"
-  },
-  {
-    "provider": "bmf0aw9u.fubo18.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.4,
-    "name": "[NHL] New York Rangers vs New Jersey Devils | Espa\u00f1ol 1 (LA18)",
-    "url": "https://bmf0aw9u.fubo18.com:443/disney6/mono.m3u8?token=1055b14af99c17f60639c42ba63e5f2036fe7d49-e9-1796703307-1796685307"
-  },
-  {
-    "provider": "14.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.378,
-    "name": "[NBA] Indiana Pacers vs Miami Heat | NBA (TVF90)",
-    "url": "https://14.ftlly.com:443/nba01/mono.m3u8?token=10dfdfcb2f92eafb09b2d0829ad851dd19e8542d-c-1796705116-1796687116"
-  },
-  {
-    "provider": "14.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.371,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN 2 | HD (TVF90)",
-    "url": "https://14.ftlly.com:443/espn2/mono.m3u8?token=98fbd7f529dac049b8560db0da374baa225d8e00-17-1796705114-1796687114"
-  },
-  {
-    "provider": "ym9yzq.fubo18.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.375,
-    "name": "[NBA] New Orleans Pelicans vs Golden State Warriors | Ingl\u00e9s 1 (LA18)",
-    "url": "https://ym9yzq.fubo18.com:443/nba04/mono.m3u8?token=9669764af5a6141a6f4b96f5f7fd69b047c0a8f0-f1-1796706907-1796688907"
-  },
-  {
-    "provider": "1.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.4,
-    "name": "[NBA] New Orleans Pelicans vs Golden State Warriors | NBA (TVF90)",
-    "url": "https://1.ftlly.com:443/nba04/mono.m3u8?token=803a716e5a8f083fdbfcd8dcb0b8ec412d0b1e36-f-1796705117-1796687117"
-  },
-  {
-    "provider": "1.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.384,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN Deportes  | OP2 (TVF90)",
-    "url": "https://1.ftlly.com:443/espndeportes/mono.m3u8?token=cf8bb79cb14e2e1c3dad4659cc3eeed69f4e6dc6-46-1796705115-1796687115"
-  },
-  {
-    "provider": "1.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.374,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN 2 (TVF90)",
-    "url": "https://1.ftlly.com:443/espn2/mono.m3u8?token=bb4bea5bf76fc5a122e6f1d55ccf36d6169d836a-6d-1796705113-1796687113"
-  },
-  {
-    "provider": "5.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.364,
-    "name": "[NBA] Toronto Raptors vs Charlotte Hornets | NBA (TVF90)",
-    "url": "https://5.ftlly.com:443/nba02/mono.m3u8?token=b11a434c07c2e70dd6b9b477d1772ff1896a0cec-41-1796705116-1796687116"
-  },
-  {
-    "provider": "5.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.399,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN Deportes (TVF90)",
-    "url": "https://5.ftlly.com:443/espndeportes/mono.m3u8?token=c2d2cfbd00a1a0da91f00668ecc5c24eb710a48a-76-1796705115-1796687115"
-  },
-  {
-    "provider": "5.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.374,
-    "name": "[NHL] Vancouver Canucks vs Washington Capitals | Disney+ (TVF90)",
-    "url": "https://5.ftlly.com:443/disney8/mono.m3u8?token=b13222177d5ad6e7ec13b06ca101e03972f6b45c-af-1796705117-1796687117"
-  },
-  {
-    "provider": "webcast-origin.b-cdn.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.092,
-    "name": "[NHL] Avalanche vs Islanders (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=-bgAfVWgm9tz4TfazluFOFayDg37PDY__sqoARVT9Q0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p%2F&expires=1796688133/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p/172.m3u8"
-  },
-  {
-    "provider": "webcast-origin.b-cdn.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.106,
-    "name": "[NFL] Cowboys vs Seahawks (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=viT5TshHCJUpZQcVnDIV_K5Vd7i5S72OHCvYrsn4N9s&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq%2F&expires=1796688133/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq/235.m3u8"
-  },
-  {
-    "provider": "webcast-origin.b-cdn.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.11,
-    "name": "[NHL] Jackets vs Lightning (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=FFgC81ZhmyYd_APZWOR0WNulrvhAZokLUfp4vNpUs4w&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1796688134/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8"
-  },
-  {
-    "provider": "webcast-origin.b-cdn.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.127,
-    "name": "[NHL] Capitals vs Canucks (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=WCEc8gT6-d2Wj9jT5-tXWwwQJxlFm91UWNiHwFRGII0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEDgb7MlFEdOtBGWGKxpzO4%2F&expires=1796688134/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEDgb7MlFEdOtBGWGKxpzO4/88.m3u8"
-  },
-  {
-    "provider": "webcast-origin.b-cdn.net",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.109,
-    "name": "[NHL] Devils vs Rangers (WEBCAST)",
-    "url": "https://webcast-origin.b-cdn.net/bcdn_token=FVSl_1n8OX1zLT_bKxPrP5yLtbQO8Q21A17JW3SnlI0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM%2F&expires=1796688133/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM/175.m3u8"
-  },
-  {
-    "provider": "10.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.401,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | Disney+ (TVF90)",
-    "url": "https://10.ftlly.com:443/disney4/mono.m3u8?token=0d03ff82eac6d03a23b43367cd1900a74c5b309d-2-1796705113-1796687113"
+    "latency": 0.667,
+    "name": "[UEFA Champions League] Barcelona vs Manchester City 2 (STRMX723)",
+    "url": "https://99.envivos85x.beer:443/max2/mono.m3u8?token=d990837c2b18190bcedc7518e8aed434b72fe667-df-1796771714-1796753714"
   },
   {
     "provider": "3.ftlly.com:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.375,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN 2 | OP2 (TVF90)",
-    "url": "https://3.ftlly.com:443/espn2/mono.m3u8?token=18169c12a09ae970f2b7e877c80ac82e08c520b8-66-1796705114-1796687114"
-  },
-  {
-    "provider": "9.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.37,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN 2 | OP3 (TVF90)",
-    "url": "https://9.ftlly.com:443/espn2/mono.m3u8?token=8e5d2fc0ddfad2a5176c73c412acdd28df691790-b4-1796705114-1796687114"
-  },
-  {
-    "provider": "9.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.376,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN USA (TVF90)",
-    "url": "https://9.ftlly.com:443/espn_usa/mono.m3u8?token=f871ea0a1569d0a7ca035cfdf6044f7bfd1f54b8-80-1796705114-1796687114"
-  },
-  {
-    "provider": "9.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.37,
-    "name": "[NHL] Tampa Bay Lightning vs Columbus Blue Jackets | Disney+ (TVF90)",
-    "url": "https://9.ftlly.com:443/disney7/mono.m3u8?token=47a9534bfee37b2b95adfd78ba209f60bd5cbe69-a5-1796705113-1796687113"
-  },
-  {
-    "provider": "2.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.376,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN Deportes  | OP3 (TVF90)",
-    "url": "https://2.ftlly.com:443/espndeportes/mono.m3u8?token=1282f403f83c037cd7acf581f09bf9589f59cc6b-4b-1796705115-1796687115"
-  },
-  {
-    "provider": "12.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.387,
-    "name": "[NHL] New York Rangers vs New Jersey Devils | Disney+ (TVF90)",
-    "url": "https://12.ftlly.com:443/disney6/mono.m3u8?token=b9b23066502f16575db258b137283fdd79993176-b2-1796705116-1796687116"
-  },
-  {
-    "provider": "12.ftlly.com:443",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.417,
-    "name": "[NFL] Seattle Seahawks vs Dallas Cowboys | ESPN MX (TVF90)",
-    "url": "https://12.ftlly.com:443/espnmx/mono.m3u8?token=f9c3fd97bae2a014e3a0d97690dc7187b6a4e0f7-4a-1796705115-1796687115"
+    "latency": 0.441,
+    "name": "[AFC Champions League Elite] Al Gharafa vs Al Nassr | ESPN 2 NL (TVF90)",
+    "url": "https://3.ftlly.com:443/espn2_nl/mono.m3u8?token=664cc05056182bea18eaaa749d0a94268157a42a-53-1796771718-1796753718"
   },
   {
     "provider": "dglvz29s.fubo18.com:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.386,
-    "name": "[NHL] Tampa Bay Lightning vs Columbus Blue Jackets | Espa\u00f1ol 1 (LA18)",
-    "url": "https://dglvz29s.fubo18.com:443/disney7/mono.m3u8?token=05bce4b88ef9df6e4decdf076ba6d651a028e560-40-1796703307-1796685307"
+    "latency": 0.437,
+    "name": "[AFC Champions League Elite] Al-Ahli Jeddah vs Shabab Al Ahli Dubai | Espa\u00f1ol 1 (LA18)",
+    "url": "https://dglvz29s.fubo18.com:443/disney6/mono.m3u8?token=36551353b7486ff60e7bce464a310965fec053b4-a2-1796769909-1796751909"
   },
   {
-    "provider": "193.47.62.55",
+    "provider": "93.domhsd.com:443",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.174,
-    "name": "[Scottish Premiership] Hibernian vs Rangers (FAWA)",
-    "url": "http://193.47.62.55/hls/F666QQQQ.m3u8"
+    "latency": 0.44,
+    "name": "[UEFA Champions League] Roma vs Sporting CP 1 (STP)",
+    "url": "https://93.domhsd.com:443/disney7/mono.m3u8?token=ab034c2b20b26fc01540081a284ca85788496f61-99-1796771714-1796753714"
   },
   {
-    "provider": "admin2.formaturamaxi.com.br",
+    "provider": "93.domhsd.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.444,
+    "name": "[NBA] Spurs vs Grizzlies 1 (STP)",
+    "url": "https://93.domhsd.com:443/nba02/mono.m3u8?token=052f46492fbaebe6ddf8127968049cea1d40ff14-fe-1796771715-1796753715"
+  },
+  {
+    "provider": "93.domhsd.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.448,
+    "name": "[UEFA Champions League] Barcelona vs Manchester City 1 (STP)",
+    "url": "https://93.domhsd.com:443/disney6/mono.m3u8?token=5d67e2420dca2e859ae452ab0c6778d9f2db9d32-a9-1796771713-1796753713"
+  },
+  {
+    "provider": "93.domhsd.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.445,
+    "name": "[UEFA Champions League] Villarreal vs Sabah 3 (STP)",
+    "url": "https://93.domhsd.com:443/fox1ar/mono.m3u8?token=89d443fffee82dadfbf5d06b028717fd1dd8596a-76-1796771712-1796753712"
+  },
+  {
+    "provider": "93.domhsd.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.452,
+    "name": "[UEFA Champions League] Napoli vs Club Brugge 1 (STP)",
+    "url": "https://93.domhsd.com:443/disney8/mono.m3u8?token=b369411453c270a436634e186cae135eb0b33746-d5-1796771714-1796753714"
+  },
+  {
+    "provider": "93.domhsd.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.427,
+    "name": "[UEFA Champions League] Villarreal vs Sabah 2 (STP)",
+    "url": "https://93.domhsd.com:443/espn/mono.m3u8?token=68edcba69cbbebc24bffb12f08e708c1f48e067b-7e-1796771712-1796753712"
+  },
+  {
+    "provider": "93.domhsd.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.432,
+    "name": "[UEFA Champions League] Bayern M\u00fcnchen vs Slavia Praha 3 (STP)",
+    "url": "https://93.domhsd.com:443/espn/mono.m3u8?token=35c8676dc414cbd8d5ba84478ed472a0d7981076-90-1796771713-1796753713"
+  },
+  {
+    "provider": "93.domhsd.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.423,
+    "name": "[UEFA Champions League] Aston Villa vs PSG 2 (STP)",
+    "url": "https://93.domhsd.com:443/espn5/mono.m3u8?token=81990a33c58d7de1da020bb216c1731a9b846656-f0-1796771714-1796753714"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.195,
+    "name": "[English EFL Trophy] Wigan vs Doncaster (FAWA)",
+    "url": "http://193.47.62.41/hls/K555AAAQQAAA.m3u8"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.193,
+    "name": "[English EFL Trophy] Stockport County vs Port Vale (FAWA)",
+    "url": "http://193.47.62.41/hls/K555AAAQQAA.m3u8"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.193,
+    "name": "[English Championship] Birmingham vs Watford (FAWA)",
+    "url": "http://193.47.62.41/hls/XGUUUUAAAQQQA.m3u8"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.194,
+    "name": "[English National League] Hartlepool vs Forest Green (FAWA)",
+    "url": "http://193.47.62.41/hls/C666AAQQQQ.m3u8"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.194,
+    "name": "[English Championship] QPR vs Wolves (FAWA)",
+    "url": "http://193.47.62.41/hls/XXGUUUUAA.m3u8"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.193,
+    "name": "[English EFL Trophy] Bradford City vs Nottingham U21 (FAWA)",
+    "url": "http://193.47.62.41/hls/C666.m3u8"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.197,
+    "name": "[English National League] Kidderminster vs Carlisle (FAWA)",
+    "url": "http://193.47.62.41/hls/C666AAQQQQA.m3u8"
+  },
+  {
+    "provider": "193.47.62.41",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.197,
+    "name": "[English EFL Trophy] Cambridge Utd vs Exeter (FAWA)",
+    "url": "http://193.47.62.41/hls/K555A.m3u8"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.82,
+    "name": "[LaLiga] Rayo Vallecano vs Athletic Club | Disney + (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=b03b13e7dd77c43cab1744d339536af98d12cf05-e9-1796812214-1796758214"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.856,
+    "name": "[UEFA Champions League] Aston Villa vs PSG | FOX Sports 1 AR (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=1212762d5030f96f9f307b739af131b71a9aca59-77-1796799615-1796745615"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.839,
+    "name": "[UEFA Champions League] Viking vs Feyenoord | ESPN 2 (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=16767f09a3a47bb9278917f608e5ec1406dc820e-b2-1796799614-1796745614"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.824,
+    "name": "[UEFA Champions League] Manchester United vs RB Leipzig | Disney + (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=ba8830914b4a0f2ef34cebd6b5698270ee104121-33-1796799614-1796745614"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.829,
+    "name": "[UEFA Champions League] Bayern Munich vs Slavia Praga | ESPN 2 (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=61e7fa72a337697fc443142710f0fb1ccceb8f76-b0-1796799615-1796745615"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.83,
+    "name": "[UEFA Champions League] Napoli vs Club Brujas | ESPN 4 (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=bd837e3af6d7c955dfcf6c8c4a03ffc3bbcb56ed-9c-1796805008-1796751008"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.827,
+    "name": "[Champions League] Liverpool vs Porto | TUDN USA (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=8b3589ca1907a98ab69f4f25d4047e21cc8a90a2-29-1796812212-1796758212"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.805,
+    "name": "[Mundial de Clubes Femenino] NEC Red Rockets vs Alianza Lima | Sportv 2 BR (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/sporttvbr2/index.m3u8?token=51760232c535a0c93408a0e36e6b813725d0354a-b6-1796812216-1796758216"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.838,
+    "name": "[Champions League] Liverpool vs Porto | ESPN 2 (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=5e9a16fa996d8d080c71f899393496c139032a8c-02-1796812211-1796758211"
+  },
+  {
+    "provider": "khala.futvivosk.com",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.836,
+    "name": "[Liga Colombia] Millonarios vs Deportivo Cali | Fox Deportes USA (STRMXHD)",
+    "url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=6ba33afa4dbd71a253cac86c83c71088052ac163-9f-1796799617-1796745617"
+  },
+  {
+    "provider": "gb.futbol-tv.online",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.264,
-    "name": "[WWE Wrestling] WWE Monday Night RAW 2 (FAWA)",
-    "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8"
+    "latency": 0.699,
+    "name": "[UCL] Napoli vs Club Brugge | Main Feed (FUTBOLX)",
+    "url": "https://gb.futbol-tv.online/napo/index.m3u8?token=eb72512e7cfda9dffcfe9fc1e3f1b9bd954e0cf6-984cc9d611a36290b0d4dbfd6fa57306-1796774409-1796759709&remote=no_check_ip"
+  },
+  {
+    "provider": "gb.futbol-tv.online",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.641,
+    "name": "[UCL] Roma vs Sporting | Main Feed (FUTBOLX)",
+    "url": "https://gb.futbol-tv.online/roma/index.m3u8?token=cff2dbb0ad9ab124f9af81ae448844974aedc7bd-52d7f55218a36dddc6027f1b26426ae6-1796774408-1796759708&remote=no_check_ip"
+  },
+  {
+    "provider": "gb.futbol-tv.online",
+    "ok": false,
+    "reason": "The read operation timed out",
+    "latency": 10.204,
+    "name": "[EFL] QPR vs Wolves | Main Feed (FUTBOLX)",
+    "url": "https://gb.futbol-tv.online/qpr/index.m3u8?token=016f3116bb8fbd31ceb48f90e6ee0fe295d02b76-8e4bbe84d2e90c2ba2e445b50ea53ebe-1796774407-1796759707&remote=no_check_ip"
+  },
+  {
+    "provider": "edge2.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.534,
+    "name": "[ENG 5] Altrincham vs Aldershot Town | English (STRMGATE)",
+    "url": "https://edge2.candyshop.st/live3/tv401889157/index.m3u8?st=bMG-TLDJv39xGEK6wr9Qyw&e=1796769018"
+  },
+  {
+    "provider": "edge2.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.569,
+    "name": "[ENG TROPHY] Gillingham vs Stevenage | English (STRMGATE)",
+    "url": "https://edge2.candyshop.st/live3/tv401936574/index.m3u8?st=qD-bvorHcKf40oj0b9YLKQ&e=1796776228"
+  },
+  {
+    "provider": "edge2.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.588,
+    "name": "[ENG 5] Carlisle United vs Kidderminster Harriers | English (STRMGATE)",
+    "url": "https://edge2.candyshop.st/live3/tv401889154/index.m3u8?st=i2ZEytmB15kRFLhudZwOCg&e=1796769023"
+  },
+  {
+    "provider": "edge2.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.574,
+    "name": "[ENG 5] Sutton United vs Boreham Wood | English (STRMGATE)",
+    "url": "https://edge2.candyshop.st/live3/tv401889150/index.m3u8?st=ORL3Cbz31cBND1kGMNhLfg&e=1796776239"
+  },
+  {
+    "provider": "edge2.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.575,
+    "name": "[UEFA Champions League] Slavia Prague vs Bayern Munich | DAZN (STRMGATE)",
+    "url": "https://edge2.candyshop.st/live3/tv401915284_de/index.m3u8?st=GjF4Gv_nf3t0J7p7ex-8vA&e=1796774420"
+  },
+  {
+    "provider": "candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.584,
+    "name": "[ENG 5] Worthing vs Solihull Moors | English (STRMGATE)",
+    "url": "https://candyshop.st/live3/tv401889152/index.m3u8?st=osmO8tpN877D4phwYiX-dw&e=1796769025"
+  },
+  {
+    "provider": "candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.584,
+    "name": "[ENG 2] Cardiff City vs West Bromwich Albion | English (STRMGATE)",
+    "url": "https://candyshop.st/live3/tv401880107/index.m3u8?st=Ud0hPSU1_HZJuAnf_wfB4g&e=1796769013"
+  },
+  {
+    "provider": "candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.58,
+    "name": "[ENG TROPHY] Port Vale vs Stockport County | English (STRMGATE)",
+    "url": "https://candyshop.st/live3/tv401936556/index.m3u8?st=d__7iRU9j35PTOB7z25FWg&e=1796776231"
+  },
+  {
+    "provider": "candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.582,
+    "name": "[UEFA Champions League] Manchester City vs Barcelona | English (STRMGATE)",
+    "url": "https://candyshop.st/live3/tv401915285/index.m3u8?st=sb6Kknh-4HvfOALos1HNwA&e=1796769033"
+  },
+  {
+    "provider": "candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.582,
+    "name": "[ENG 5] AFC Hornchurch vs Eastleigh | English (STRMGATE)",
+    "url": "https://candyshop.st/live3/tv401889413/index.m3u8?st=kaimMSWRFLmgNvcfac7ocw&e=1796769019"
+  },
+  {
+    "provider": "edge1.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.34,
+    "name": "[UEFA Champions League] Slavia Prague vs Bayern Munich | English (STRMGATE)",
+    "url": "https://edge1.candyshop.st/live3/tv401915284/index.m3u8?st=IDkGh_pjiQt0Az0Cj9BHzg&e=1796769035"
+  },
+  {
+    "provider": "edge1.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.567,
+    "name": "[ENG 2] Wolverhampton Wanderers vs Queens Park Rangers | English (STRMGATE)",
+    "url": "https://edge1.candyshop.st/live3/tv401880109/index.m3u8?st=4Qp8X-uEdQkg19F5QGVpdg&e=1796769011"
+  },
+  {
+    "provider": "edge1.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.582,
+    "name": "[ENG TROPHY] Oldham Athletic vs Chesterfield | English (STRMGATE)",
+    "url": "https://edge1.candyshop.st/live3/tv401936577/index.m3u8?st=AVlbYhDEs2TKNeXWTds2Pg&e=1796776211"
+  },
+  {
+    "provider": "edge1.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.364,
+    "name": "[ENG 2] Norwich City vs Blackburn Rovers | English (STRMGATE)",
+    "url": "https://edge1.candyshop.st/live3/tv401880111/index.m3u8?st=fIyKdEEmRiqed9JOy_lenw&e=1796769010"
+  },
+  {
+    "provider": "edge1.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.365,
+    "name": "[ENG TROPHY] Exeter City vs Cambridge United | English (STRMGATE)",
+    "url": "https://edge1.candyshop.st/live3/tv401936578/index.m3u8?st=AKmD7tQmTwju8MwHp01MJw&e=1796776209"
+  },
+  {
+    "provider": "edge.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.355,
+    "name": "[UEFA Champions League] Manchester City vs Barcelona | SPANICH (STRMGATE)",
+    "url": "https://edge.candyshop.st/live3/tv401915285_es/index.m3u8?st=FOC3SMpEA9MYt35467MElQ&e=1796774418"
+  },
+  {
+    "provider": "edge.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.355,
+    "name": "[ESP W 1] Espanyol vs Barcelona | English (STRMGATE)",
+    "url": "https://edge.candyshop.st/live3/tv401882440/index.m3u8?st=m4Fgt3MeTSF9CQ43gwRu_w&e=1796770808"
+  },
+  {
+    "provider": "edge.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.364,
+    "name": "[ESP W 1] Madrid CFF vs Real Madrid | English (STRMGATE)",
+    "url": "https://edge.candyshop.st/live3/tv401882438/index.m3u8?st=Jv9R-bIBZiDFhqMoEQle3g&e=1796774415"
+  },
+  {
+    "provider": "edge.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.369,
+    "name": "[UEFA Champions League] RB Leipzig vs Manchester United | English (STRMGATE)",
+    "url": "https://edge.candyshop.st/live3/tv401915371/index.m3u8?st=eBYP1g7qAZpxFC2E4CiqiA&e=1796769037"
+  },
+  {
+    "provider": "edge.candyshop.st",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.363,
+    "name": "[ENG TROPHY] Tranmere Rovers vs Accrington Stanley | English (STRMGATE)",
+    "url": "https://edge.candyshop.st/live3/tv401936559/index.m3u8?st=Efmax_iiedx-i_D7_ybtdg&e=1796776207"
+  },
+  {
+    "provider": "sportsbite.org",
+    "ok": false,
+    "reason": "HTTP Error 410: Gone",
+    "latency": 0.506,
+    "name": "[Football] Aston Villa vs. Paris Saint-Germain 3 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-2c60af089f88e945bdfd.m3u8?cdn=1"
+  },
+  {
+    "provider": "sportsbite.org",
+    "ok": false,
+    "reason": "HTTP Error 410: Gone",
+    "latency": 0.466,
+    "name": "[Football] Bayern Munich vs. Slavia Prague 3 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-7a6d260ab6bf43224c5a.m3u8?cdn=1"
+  },
+  {
+    "provider": "sportsbite.org",
+    "ok": false,
+    "reason": "HTTP Error 410: Gone",
+    "latency": 0.465,
+    "name": "[Football] Bayern Munich vs. Slavia Prague 1 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-fc506a2072d1165225a6.m3u8?cdn=1"
+  },
+  {
+    "provider": "sportsbite.org",
+    "ok": false,
+    "reason": "HTTP Error 410: Gone",
+    "latency": 0.467,
+    "name": "[Football] Barcelona vs. Manchester City 1 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-ce34b7004549248b1149.m3u8?cdn=1"
+  },
+  {
+    "provider": "sportsbite.org",
+    "ok": false,
+    "reason": "HTTP Error 410: Gone",
+    "latency": 0.465,
+    "name": "[football] Al Ahli vs Shabab Al Ahli 2 (SPRTSBITE)",
+    "url": "https://sportsbite.org/selfhost/cdn/s-dfb1a8505dfaebe76dd0.m3u8?cdn=1"
+  },
+  {
+    "provider": "5.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.432,
+    "name": "[Liga 1] Universitario vs Alianza Lima | Liga1MAX (TVF90)",
+    "url": "https://5.ftlly.com:443/liga1max/mono.m3u8?token=7a74f687f5c3679809657f9c1d76b212cfbeff0c-60-1796771712-1796753712"
+  },
+  {
+    "provider": "5.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.436,
+    "name": "[Primera A] Millonarios vs Deportivo Cali | Win Sports + | OP2 (TVF90)",
+    "url": "https://5.ftlly.com:443/winsportsplus/mono.m3u8?token=2f558b4e6e772f0cd75e9f4873bd507fcca8daa2-23-1796771715-1796753715"
+  },
+  {
+    "provider": "10.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.425,
+    "name": "[UEFA Champions League] Aston Villa vs PSG | Fox Sports | OP2 (TVF90)",
+    "url": "https://10.ftlly.com:443/foxsports/mono.m3u8?token=cbecd2ea97361bab70ce35b5d5fec6cf308a594c-70-1796771715-1796753715"
+  },
+  {
+    "provider": "10.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.426,
+    "name": "[Liga 1] Universitario vs Alianza Lima | Liga1MAX | HD (TVF90)",
+    "url": "https://10.ftlly.com:443/liga1max/mono.m3u8?token=851b7eae760b95edfb07c0477476b7275049bb66-82-1796771713-1796753713"
+  },
+  {
+    "provider": "10.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.427,
+    "name": "[Liga 1] Universitario vs Alianza Lima | Liga1Max | OP3 (TVF90)",
+    "url": "https://10.ftlly.com:443/liga1max/mono.m3u8?token=26dd4abf36bf0dfe9f0113e151b9059a0c3d00e0-73-1796771713-1796753713"
+  },
+  {
+    "provider": "12.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.414,
+    "name": "[Liga 1] Universitario vs Alianza Lima | Liga1Max | OP2 (TVF90)",
+    "url": "https://12.ftlly.com:443/liga1max/mono.m3u8?token=0ae542752cd1002ae20f68c9f78a50cac67b2447-39-1796771713-1796753713"
+  },
+  {
+    "provider": "12.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.422,
+    "name": "[Primera A] Millonarios vs Deportivo Cali | Win Sports + | OP3 (TVF90)",
+    "url": "https://12.ftlly.com:443/winsportsplus/mono.m3u8?token=724648e007dd8355e4dd084b40011bb138a906a4-78-1796771715-1796753715"
+  },
+  {
+    "provider": "12.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.41,
+    "name": "[Primera B] Real Cartagena vs Envigado | Win Sports + (TVF90)",
+    "url": "https://12.ftlly.com:443/winsportsplus/mono.m3u8?token=cc82319588a2803747afebc53d71b1e8af86e3cb-aa-1796771716-1796753716"
+  },
+  {
+    "provider": "webcast-origin.b-cdn.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.245,
+    "name": "[NHL] Knights vs Canadiens (WEBCAST)",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=XbQKkbapK_-vjuZOeLF2eLyKjw9kfXg1rwxwnHWuqiA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFBWOC94dzb7i-NE7xWFx2d%2F&expires=1796761929/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFBWOC94dzb7i-NE7xWFx2d/87.m3u8"
+  },
+  {
+    "provider": "webcast-origin.b-cdn.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.25,
+    "name": "[NHL] Avalanche vs Blues (WEBCAST)",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=yUI4SmtZaBKj3aDozOFQT85qRrjLh7GNCXiUTzDpVUY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0%2F&expires=1796761930/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0/86.m3u8"
+  },
+  {
+    "provider": "webcast-origin.b-cdn.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.262,
+    "name": "[NFL] Vikings vs Patriots (WEBCAST)",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=EArbXPokmeXGfctD-_E86T5XqjyVv-Wsa5ukNXrpUyg&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFDTOt84Hw5ZtyqHpEYGHhL%2F&expires=1796761927/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFDTOt84Hw5ZtyqHpEYGHhL/234.m3u8"
+  },
+  {
+    "provider": "webcast-origin.b-cdn.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.143,
+    "name": "[NHL] Kraken vs Sharks (WEBCAST)",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=w2IFiF5sSE4twybDmmL8r3VXt23gE7K_mtYOzc0cZ5Y&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40%2F&expires=1796761931/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40/103.m3u8"
+  },
+  {
+    "provider": "webcast-origin.b-cdn.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.151,
+    "name": "[NHL] Rangers vs Hurricanes (WEBCAST)",
+    "url": "https://webcast-origin.b-cdn.net/bcdn_token=RqIv3WslV1NrhNVQME5hxhFdpyvYHJYkyKrCHrnr0cE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l%2F&expires=1796761928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l/92.m3u8"
+  },
+  {
+    "provider": "bgvnzw5k.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.429,
+    "name": "[UEFA Champions League] Barcelona vs Manchester City | Espa\u00f1ol 1 (LA18)",
+    "url": "https://bgvnzw5k.fubo18.com:443/disney10/mono.m3u8?token=dd0a19858335d45bdc5da3cf1e91404cb36e7134-2f-1796775310-1796757310"
+  },
+  {
+    "provider": "bgvnzw5k.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.427,
+    "name": "[UEFA Champions League] Barcelona vs Manchester City | Espa\u00f1ol 2 (LA18)",
+    "url": "https://bgvnzw5k.fubo18.com:443/foxone1/mono.m3u8?token=f52eff448dccb1e425517b6b2c215141900061ee-1f-1796775310-1796757310"
+  },
+  {
+    "provider": "bgvnzw5k.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.409,
+    "name": "[UEFA Champions League] Roma vs Sporting de Lisboa | Espa\u00f1ol 1 (LA18)",
+    "url": "https://bgvnzw5k.fubo18.com:443/disney8/mono.m3u8?token=db92edc1a944e050b0eba2a94e038a90275ab61c-81-1796775308-1796757308"
+  },
+  {
+    "provider": "bgvnzw5k.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.428,
+    "name": "[National League] South: Chesham United vs Weston-super-Mare | Espa\u00f1ol 1 (LA18)",
+    "url": "https://bgvnzw5k.fubo18.com:443/disney14/mono.m3u8?token=700f4313206cc286b9466a812a6cfb9a608cb575-57-1796775308-1796757308"
+  },
+  {
+    "provider": "11.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.409,
+    "name": "[Primera A] Am\u00e9rica de Cali vs Atl\u00e9tico Bucaramanga | Win Sports (TVF90)",
+    "url": "https://11.ftlly.com:443/winsports/mono.m3u8?token=917d3b0a414667c8795689a85a626b62fdfb0a8a-10-1796771717-1796753717"
+  },
+  {
+    "provider": "11.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.411,
+    "name": "[UEFA Champions League] Bayern M\u00fcnchen vs Slavia Praha | Fox Sports 2 | OP2 (TVF90)",
+    "url": "https://11.ftlly.com:443/foxsports2/mono.m3u8?token=3758eed51c55ad23a86720f61812a9834279b732-65-1796771714-1796753714"
+  },
+  {
+    "provider": "11.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.41,
+    "name": "[Primera B] Real Cartagena vs Envigado | Win Sports + | OP2 (TVF90)",
+    "url": "https://11.ftlly.com:443/winsportsplus/mono.m3u8?token=b2c73e5a14277f6318062015433457ff4d1532e8-bb-1796771716-1796753716"
+  },
+  {
+    "provider": "1.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.406,
+    "name": "[Primera A] Am\u00e9rica de Cali vs Atl\u00e9tico Bucaramanga | Win Sports | OP2 (TVF90)",
+    "url": "https://1.ftlly.com:443/winsports/mono.m3u8?token=6a5e1f6a4948405f17964ad12489fd5b42977d63-db-1796771717-1796753717"
+  },
+  {
+    "provider": "1.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.404,
+    "name": "[UEFA Youth League] Napoli vs Club Brugge | Disney+ (TVF90)",
+    "url": "https://1.ftlly.com:443/disney1/mono.m3u8?token=31881dd7eb4cf74378d9af877cdc610b063e9e38-2f-1796771712-1796753712"
+  },
+  {
+    "provider": "1.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.399,
+    "name": "[UEFA Champions League] Aston Villa vs PSG | Fox Sports (TVF90)",
+    "url": "https://1.ftlly.com:443/foxsports/mono.m3u8?token=f0442121c122c3991ced6da5884026dad19f5a62-fc-1796771714-1796753714"
+  },
+  {
+    "provider": "1.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.401,
+    "name": "[Primera A] Millonarios vs Deportivo Cali | Win Sports + | HD (TVF90)",
+    "url": "https://1.ftlly.com:443/winsportsplus/mono.m3u8?token=bbc7e8d881ac59fa7d33fb51066ca54e92087055-19-1796771715-1796753715"
+  },
+  {
+    "provider": "6.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.41,
+    "name": "[Primera A] Millonarios vs Deportivo Cali | Win Sports + (TVF90)",
+    "url": "https://6.ftlly.com:443/winsportsplus/mono.m3u8?token=45cc9ed9974da519aab371bb165441123dddd948-e9-1796771715-1796753715"
+  },
+  {
+    "provider": "6.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.418,
+    "name": "[UEFA Champions League] Villarreal vs Sabah | Fox Sports | OP2 (TVF90)",
+    "url": "https://6.ftlly.com:443/foxsports/mono.m3u8?token=9af94f9bfa98396d758d28ae6e1f9981579b4d81-f2-1796771714-1796753714"
+  },
+  {
+    "provider": "7.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.413,
+    "name": "[Primera B] Real Cartagena vs Envigado | Win Sports + | HD (TVF90)",
+    "url": "https://7.ftlly.com:443/winsportsplus/mono.m3u8?token=693d8db604c390af7e9aa4aa053eae2af75b77ea-65-1796771716-1796753716"
+  },
+  {
+    "provider": "9.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.409,
+    "name": "[Primera B] Real Cartagena vs Envigado | Win Sports + | OP3 (TVF90)",
+    "url": "https://9.ftlly.com:443/winsportsplus/mono.m3u8?token=17e4d011b1e4ed2ab9b624a32c459c732e15b280-b3-1796771716-1796753716"
+  },
+  {
+    "provider": "hej.futbolx.ryzn.pro",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 2.524,
+    "name": "[UCL] Man United vs RB Leipzig | Main Feed (FUTBOLX)",
+    "url": "https://hej.futbolx.ryzn.pro/mun/index.m3u8?token=9babbd815c9c1f396ea5b94fbbfde1ab586e55a2-9580a1d3c572934131ddee1023e703e5-1796774408-1796759708&remote=no_check_ip"
+  },
+  {
+    "provider": "hej.futbolx.ryzn.pro",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 2.529,
+    "name": "[UCL] Aston Villa vs PSG | Main Feed (FUTBOLX)",
+    "url": "https://hej.futbolx.ryzn.pro/avl/index.m3u8?token=f1d6a8cb3852587c400e75d0631b2a2f94d73128-18e7dac5e7e0a30aaaf1ad3e71ee28d1-1796774408-1796759708&remote=no_check_ip"
+  },
+  {
+    "provider": "hej.futbolx.ryzn.pro",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 2.538,
+    "name": "[UCL] Bayern Munich vs Slavia Prague | Main Feed (FUTBOLX)",
+    "url": "https://hej.futbolx.ryzn.pro/bay/index.m3u8?token=ffe15d2f0f5e5ddada7d97f24b185724440682a5-d6ca6d7e7ebedc4d9ae0240202543a19-1796774408-1796759708&remote=no_check_ip"
+  },
+  {
+    "provider": "jk.futbolx.ryzn.pro",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 3.38,
+    "name": "[UCL] Barcelona vs Man City | Stream 3 (FUTBOLX)",
+    "url": "https://jk.futbolx.ryzn.pro/ar/index.m3u8?token=b28d8b19d9231da2fc63e3978c9d4777d82a915f-529465e4988b5b4cfcec457eb35389b7-1796774408-1796759708&remote=no_check_ip"
+  },
+  {
+    "provider": "dw5pdgvk.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.418,
+    "name": "[UEFA Champions League] AEK Athens FC vs Galatasaray | Espa\u00f1ol 1 (LA18)",
+    "url": "https://dw5pdgvk.fubo18.com:443/espn6/mono.m3u8?token=105a2bc62a99e7f83b58f6913e91e2735dc72456-8-1796775308-1796757308"
+  },
+  {
+    "provider": "dw5pdgvk.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.422,
+    "name": "[UEFA Champions League] N\u00e1poles vs Brujas | Espa\u00f1ol 1 (LA18)",
+    "url": "https://dw5pdgvk.fubo18.com:443/espn4/mono.m3u8?token=dc301db2c55a977272c790a5f2f155e452c7ec71-a3-1796775309-1796757309"
+  },
+  {
+    "provider": "c2f2zq.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.408,
+    "name": "[UEFA Champions League] N\u00e1poles vs Brujas | Espa\u00f1ol 2 (LA18)",
+    "url": "https://c2f2zq.fubo18.com:443/disney13/mono.m3u8?token=bb0adb1ca40eabffccda3f6abf434baee3e65678-5a-1796775309-1796757309"
+  },
+  {
+    "provider": "c2f2zq.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.404,
+    "name": "[UEFA Champions League] AEK Athens FC vs Galatasaray | Espa\u00f1ol 2 (LA18)",
+    "url": "https://c2f2zq.fubo18.com:443/disney7/mono.m3u8?token=d6cb0eefec61fdd243ff7a3b375d18fc75aeff95-7a-1796775308-1796757308"
+  },
+  {
+    "provider": "chatgpt.hereisman.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.36,
+    "name": "[UEFA Champions League] Aston Villa vs Paris Saint-Germain (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/62139/load-playlist"
+  },
+  {
+    "provider": "chatgpt.hereisman.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.36,
+    "name": "[UEFA Champions League] AS Roma vs Sporting CP (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/62131/load-playlist-multi"
+  },
+  {
+    "provider": "chatgpt.hereisman.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.359,
+    "name": "[UEFA Champions League] FC Bayern M\u00fcnchen vs SK Slavia Praha (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/62130/load-playlist-multi"
+  },
+  {
+    "provider": "chatgpt.hereisman.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.362,
+    "name": "[UEFA Champions League] SSC Napoli vs Club Brugge KV (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/62134/load-playlist-multi"
+  },
+  {
+    "provider": "chatgpt.hereisman.net",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.344,
+    "name": "[UEFA Champions League] AEK Athens vs Galatasaray (iSTRMEAST)",
+    "url": "https://chatgpt.hereisman.net/playlist/62133/load-playlist-multi"
+  },
+  {
+    "provider": "rrty-sound.hunbiad.cn",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.841,
+    "name": "[UEFA Champions League] AEK Athens vs Galatasaray 2 (FAWA)",
+    "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628357_gqzm.m3u8?auth_key=1796767192-0-0-4d7b49bc62cb86dfee25670257467729&token=ebc42348255e171a&device=4&platform=rrty"
+  },
+  {
+    "provider": "rrty-sound.hunbiad.cn",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.844,
+    "name": "[UEFA Champions League] Manchester United vs RB Leipzig 3 (FAWA)",
+    "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628462_gqzm.m3u8?auth_key=1796767172-0-0-ab0c213c7e4602deacc5394950bf0e8b&token=5519898c953d22c0&device=4&platform=rrty"
+  },
+  {
+    "provider": "rrty-sound.hunbiad.cn",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.853,
+    "name": "[UEFA Champions League] Napoli vs Club Brugge 2 (FAWA)",
+    "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628465_gqzm.m3u8?auth_key=1796767262-0-0-8add79a043edeab5162fd6d0bb488208&token=d9b6ba2970e7b530&device=4&platform=rrty"
+  },
+  {
+    "provider": "rrty-sound.hunbiad.cn",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.834,
+    "name": "[UEFA Champions League] AS Roma vs Sporting Lisbon 2 (FAWA)",
+    "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628380_gqzm.m3u8?auth_key=1796767292-0-0-96326134d81b880cf4e2f40aa3faff35&token=989ff08d95abf153&device=4&platform=rrty"
+  },
+  {
+    "provider": "rrty-sound.hunbiad.cn",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.853,
+    "name": "[UEFA Champions League] Aston Villa vs PSG 3 (FAWA)",
+    "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628384_gqzm.m3u8?auth_key=1796768624-0-0-152271de81c4955d23b722e528055927&token=2d8afa9eaf6bf14e&device=4&platform=rrty"
+  },
+  {
+    "provider": "hdl4.hzzdkj.cn",
+    "ok": false,
+    "reason": "The read operation timed out",
+    "latency": 13.652,
+    "name": "[UEFA Champions League] Manchester United vs RB Leipzig 2 (FAWA)",
+    "url": "https://hdl4.hzzdkj.cn/live/34188809.m3u8"
+  },
+  {
+    "provider": "hdl4.hzzdkj.cn",
+    "ok": false,
+    "reason": "The read operation timed out",
+    "latency": 13.654,
+    "name": "[UEFA Champions League] FC Barcelona vs Manchester City 2 (FAWA)",
+    "url": "https://hdl4.hzzdkj.cn/live/64564285.m3u8"
+  },
+  {
+    "provider": "hdl4.hzzdkj.cn",
+    "ok": false,
+    "reason": "The read operation timed out",
+    "latency": 13.463,
+    "name": "[UEFA Champions League] Bayern Munchen vs Slavia Prague 2 (FAWA)",
+    "url": "https://hdl4.hzzdkj.cn/live/00852288.m3u8"
+  },
+  {
+    "provider": "hdl4.hzzdkj.cn",
+    "ok": false,
+    "reason": "The read operation timed out",
+    "latency": 13.363,
+    "name": "[UEFA Champions League] Aston Villa vs PSG 2 (FAWA)",
+    "url": "https://hdl4.hzzdkj.cn/live/46858357.m3u8"
+  },
+  {
+    "provider": "y2fzdgxl.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.407,
+    "name": "[UEFA Champions League] Bayern M\u00fanich vs Slavia Praga | Espa\u00f1ol 2 (LA18)",
+    "url": "https://y2fzdgxl.fubo18.com:443/foxsports2/mono.m3u8?token=19c78b90ca5b04bedd1d693bf12b64120d045216-4-1796775309-1796757309"
+  },
+  {
+    "provider": "y2fzdgxl.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.41,
+    "name": "[UEFA Champions League] Barcelona vs Manchester City | Espa\u00f1ol 4 (LA18)",
+    "url": "https://y2fzdgxl.fubo18.com:443/unimas/mono.m3u8?token=3f2ad1f1cdc55e8ff4471cdecf0ec1448a16d3c7-5-1796775310-1796757310"
+  },
+  {
+    "provider": "y2fzdgxl.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.412,
+    "name": "[UEFA Champions League] Aston Villa vs Par\u00eds Saint-Germain | Espa\u00f1ol 1 (LA18)",
+    "url": "https://y2fzdgxl.fubo18.com:443/espn5/mono.m3u8?token=46bd2dafb4fba40e30f7f35c5dc24bce67d16a94-31-1796775309-1796757309"
+  },
+  {
+    "provider": "bmf0aw9u.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.432,
+    "name": "[UEFA Champions League] Aston Villa vs Par\u00eds Saint-Germain | Espa\u00f1ol 2 (LA18)",
+    "url": "https://bmf0aw9u.fubo18.com:443/disney9/mono.m3u8?token=785592cf6437a5a4c4dc924530fbb0068dbebe38-d-1796775309-1796757309"
+  },
+  {
+    "provider": "am91cm5leq.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.429,
+    "name": "[UEFA Champions League] Barcelona vs Manchester City | Espa\u00f1ol 3 (LA18)",
+    "url": "https://am91cm5leq.fubo18.com:443/tudn/mono.m3u8?token=8679c19a9a7a385a44475927d4192e39e4739ce7-8b-1796775310-1796757310"
+  },
+  {
+    "provider": "ewvz.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.415,
+    "name": "[UEFA Champions League] Bayern M\u00fanich vs Slavia Praga | Espa\u00f1ol 1 (LA18)",
+    "url": "https://ewvz.fubo18.com:443/disney11/mono.m3u8?token=06045992f0a12dd179afbd75eeec54211d2d61cd-da-1796775308-1796757308"
+  },
+  {
+    "provider": "14.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.411,
+    "name": "[UEFA Champions League] Bayern M\u00fcnchen vs Slavia Praha | Fox Sports 2 (TVF90)",
+    "url": "https://14.ftlly.com:443/foxsports2/mono.m3u8?token=fd314d5d4bed7343f69dfe2b0bfd44eda2623737-a4-1796771714-1796753714"
+  },
+  {
+    "provider": "14.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.411,
+    "name": "[UEFA Champions League] Villarreal vs Sabah | Fox Sports (TVF90)",
+    "url": "https://14.ftlly.com:443/foxsports/mono.m3u8?token=23db88897b9f23d6392c78fc0e61e678850d4c71-16-1796771713-1796753713"
+  },
+  {
+    "provider": "b2ZmaWNpYWw.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.412,
+    "name": "[UEFA Champions League] Manchester United vs RB Leipzig | Espa\u00f1ol 1 (LA18)",
+    "url": "https://b2ZmaWNpYWw.fubo18.com:443/espn7/mono.m3u8?token=72f2f2a570ae1684957170a4bec1e7b2522a5bd5-28-1796775309-1796757309"
+  },
+  {
+    "provider": "yxdlc29tzq.fubo18.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.402,
+    "name": "[UEFA Champions League] Manchester United vs RB Leipzig | Espa\u00f1ol 2 (LA18)",
+    "url": "https://yxdlc29tzq.fubo18.com:443/disney12/mono.m3u8?token=d881972eca27785c011341e5fb14b97f206b1aba-8f-1796775309-1796757309"
+  },
+  {
+    "provider": "8.ftlly.com:443",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.41,
+    "name": "[UEFA Youth League] Bayern  vs Slavia Prague | Disney+ (TVF90)",
+    "url": "https://8.ftlly.com:443/disney2/mono.m3u8?token=d1785d7d9514c239b99fd2f6e96129593a84a0dc-c2-1796771717-1796753717"
   },
   {
     "provider": "30a-tv.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.906,
+    "latency": 1.438,
     "name": "30A Lionel Nation",
     "url": "https://30a-tv.com/ln.m3u8"
   },
@@ -707,7 +1195,7 @@
     "provider": "cache0.wonvt.st",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.607,
+    "latency": 0.455,
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (United States)",
     "url": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8"
   },
@@ -715,23 +1203,23 @@
     "provider": "cache0.wonvt.st",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.609,
-    "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246\" group-title=\"Entertainment\",A&E (1080p)",
-    "url": "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8"
+    "latency": 0.402,
+    "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246\" group-title=\"General\",ABC (1080p)",
+    "url": "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8"
   },
   {
     "provider": "cache0.wonvt.st",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.606,
-    "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246\" group-title=\"General\",ABC (1080p)",
-    "url": "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8"
+    "latency": 0.527,
+    "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246\" group-title=\"Entertainment\",A&E (1080p)",
+    "url": "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8"
   },
   {
     "provider": "d3svnrf3rmq619.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.219,
+    "latency": 0.304,
     "name": "KRGV-TV 5.2 (720p) [Geo-blocked]",
     "url": "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8"
   },
@@ -739,7 +1227,7 @@
     "provider": "reflect-channel18vod-springfield-il-us.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.133,
+    "latency": 0.1,
     "name": "Channel 18 GAC (480p)",
     "url": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8"
   },
@@ -747,7 +1235,7 @@
     "provider": "reflect-channel18vod-springfield-il-us.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.127,
+    "latency": 0.087,
     "name": "Access 4 PAC (480p)",
     "url": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8"
   },
@@ -755,39 +1243,31 @@
     "provider": "reflect-montgomerycommunitymedia.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.131,
-    "name": "Access 19 (1080p)",
-    "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8"
+    "latency": 0.124,
+    "name": "Montgomery Channel (1080p)",
+    "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8"
   },
   {
     "provider": "reflect-montgomerycommunitymedia.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.028,
-    "name": "Montgomery Channel (1080p)",
-    "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8"
+    "latency": 0.129,
+    "name": "Access 19 (1080p)",
+    "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8"
   },
   {
     "provider": "rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net",
     "ok": false,
     "reason": "HTTP Error 503: Service Unavailable",
-    "latency": 0.909,
+    "latency": 2.479,
     "name": "Access Humboldt (1080p)",
     "url": "https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8"
-  },
-  {
-    "provider": "livestream.telvue.com",
-    "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.468,
-    "name": "MRVTV Channel 45 (720p)",
-    "url": "https://livestream.telvue.com/madrivervalleytv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
   },
   {
     "provider": "reflect-access-sacramento.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.124,
+    "latency": 0.115,
     "name": "Access Sacramento Channel 17",
     "url": "https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8"
   },
@@ -795,7 +1275,7 @@
     "provider": "reflect-tuolumne.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.136,
+    "latency": 0.121,
     "name": "Access Tuolumne (720p)",
     "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8"
   },
@@ -803,31 +1283,39 @@
     "provider": "alwxnet-ott-proxy.cloud9streaming.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.106,
+    "latency": 0.159,
     "name": "Alabama Weather Network (720p)",
     "url": "https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8"
+  },
+  {
+    "provider": "5a8308add0b31.streamlock.net",
+    "ok": false,
+    "reason": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+    "latency": 10.202,
+    "name": "Logos TV (United States) (1080p) [Not 24/7]",
+    "url": "https://5a8308add0b31.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8"
+  },
+  {
+    "provider": "5a8308add0b31.streamlock.net",
+    "ok": false,
+    "reason": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+    "latency": 10.189,
+    "name": "Alkarma TV Australia (1080p)",
+    "url": "https://5a8308add0b31.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8"
   },
   {
     "provider": "streamer1.connectto.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.337,
+    "latency": 0.304,
     "name": "ARTN TV (1080p) [Not 24/7]",
     "url": "https://streamer1.connectto.com/ARTN_mobile/index.m3u8"
-  },
-  {
-    "provider": "cdn.whiplash.cc",
-    "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.428,
-    "name": "Whiplash II (480p)",
-    "url": "https://cdn.whiplash.cc/whiplash-2/index.m3u8"
   },
   {
     "provider": "reflect-aurora.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.076,
+    "latency": 0.119,
     "name": "AuroraTV (720p)",
     "url": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8"
   },
@@ -835,7 +1323,7 @@
     "provider": "38.44.109.41:8003",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.205,
+    "latency": 0.191,
     "name": "BabyTV Latin America (1080p)",
     "url": "http://38.44.109.41:8003/play/a0eh"
   },
@@ -843,87 +1331,71 @@
     "provider": "reflect-batv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.133,
-    "name": "BATV (480p)",
-    "url": "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8"
+    "latency": 0.149,
+    "name": "BATV Government TV (480p)",
+    "url": "https://reflect-batv.cablecast.tv/live-3/live/live.m3u8"
   },
   {
     "provider": "reflect-batv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.147,
-    "name": "BATV Government TV (480p)",
-    "url": "https://reflect-batv.cablecast.tv/live-3/live/live.m3u8"
+    "latency": 0.127,
+    "name": "BATV (480p)",
+    "url": "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8"
   },
   {
     "provider": "reflect-brookline-interactive-group.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.064,
-    "name": "BIG Civic Channel (1080p)",
-    "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8"
-  },
-  {
-    "provider": "reflect-brookline-interactive-group.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.071,
+    "latency": 0.149,
     "name": "BIG Community Channel (1080p)",
     "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8"
   },
   {
-    "provider": "hls.botflix.tv",
+    "provider": "reflect-brookline-interactive-group.cablecast.tv",
     "ok": false,
-    "reason": "HTTP Error 503: Service Unavailable",
-    "latency": 0.897,
-    "name": "Botflix Kids (1080p)",
-    "url": "https://hls.botflix.tv/kids/index.m3u8"
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.113,
+    "name": "BIG Civic Channel (1080p)",
+    "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8"
   },
   {
     "provider": "buenapark.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.081,
+    "latency": 0.161,
     "name": "BPTV (360p)",
     "url": "https://buenapark.cablecast.tv/live/stream-1/live.m3u8"
   },
   {
     "provider": "video1.getstreamhosting.com:1936",
     "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.1,
-    "name": "Little Guyana TV (1080p)",
-    "url": "https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8"
-  },
-  {
-    "provider": "video1.getstreamhosting.com:1936",
-    "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.09,
+    "latency": 0.376,
     "name": "Radio Tele Puissance",
     "url": "https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8"
   },
   {
-    "provider": "aegis-cloudfront-1.tubi.video",
+    "provider": "video1.getstreamhosting.com:1936",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.415,
-    "name": "BritBox Mysteries (1080p)",
-    "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8"
+    "latency": 0.409,
+    "name": "Little Guyana TV (1080p)",
+    "url": "https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8"
   },
   {
     "provider": "aegis-cloudfront-1.tubi.video",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.366,
-    "name": "Ebony TV by Lionsgate (1080p)",
-    "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8"
+    "latency": 0.265,
+    "name": "Dog the Bounty Hunter (1080p)",
+    "url": "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8"
   },
   {
     "provider": "aegis-cloudfront-1.tubi.video",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.426,
+    "latency": 0.273,
     "name": "Cold Case Files (1080p)",
     "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8"
   },
@@ -931,15 +1403,23 @@
     "provider": "aegis-cloudfront-1.tubi.video",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.425,
-    "name": "Dog the Bounty Hunter (1080p)",
-    "url": "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8"
+    "latency": 0.16,
+    "name": "BritBox Mysteries (1080p)",
+    "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8"
+  },
+  {
+    "provider": "aegis-cloudfront-1.tubi.video",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.116,
+    "name": "Ebony TV by Lionsgate (1080p)",
+    "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8"
   },
   {
     "provider": "cdn.liveplustv.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.088,
+    "latency": 0.095,
     "name": "BTL TV (Netherlands) (1080p)",
     "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
   },
@@ -947,31 +1427,7 @@
     "provider": "reflect-stream-bronxnet.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.17,
-    "name": "BX Culture (720p)",
-    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8"
-  },
-  {
-    "provider": "reflect-stream-bronxnet.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.14,
-    "name": "BX Arts (720p)",
-    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8"
-  },
-  {
-    "provider": "reflect-stream-bronxnet.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.085,
-    "name": "BX Omni (720p)",
-    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8"
-  },
-  {
-    "provider": "reflect-stream-bronxnet.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.171,
+    "latency": 0.058,
     "name": "BX Inform (1080p)",
     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8"
   },
@@ -979,15 +1435,39 @@
     "provider": "reflect-stream-bronxnet.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.169,
+    "latency": 0.06,
+    "name": "BX Culture (720p)",
+    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8"
+  },
+  {
+    "provider": "reflect-stream-bronxnet.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.018,
     "name": "NYXT (1080p)",
     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8"
+  },
+  {
+    "provider": "reflect-stream-bronxnet.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.018,
+    "name": "BX Arts (720p)",
+    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8"
+  },
+  {
+    "provider": "reflect-stream-bronxnet.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.019,
+    "name": "BX Omni (720p)",
+    "url": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8"
   },
   {
     "provider": "cafetradehls.wns.live",
     "ok": false,
     "reason": "<urlopen error [Errno -5] No address associated with hostname>",
-    "latency": 0.022,
+    "latency": 0.199,
     "name": "Cafe Trade TV",
     "url": "https://cafetradehls.wns.live/hls/stream.m3u8"
   },
@@ -995,23 +1475,23 @@
     "provider": "stream.ads.ottera.tv",
     "ok": false,
     "reason": "HTTP Error 400: Bad Request",
-    "latency": 0.132,
-    "name": "Ketchup TV (720p)",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171"
+    "latency": 0.25,
+    "name": "El Rey",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544"
   },
   {
     "provider": "stream.ads.ottera.tv",
     "ok": false,
     "reason": "HTTP Error 400: Bad Request",
-    "latency": 0.048,
-    "name": "El Rey",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544"
+    "latency": 0.276,
+    "name": "Ketchup TV (720p)",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171"
   },
   {
     "provider": "capitalcityconnection.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.167,
+    "latency": 0.099,
     "name": "Capital City Connection Montgomery (1080p) [Not 24/7]",
     "url": "https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8"
   },
@@ -1019,7 +1499,7 @@
     "provider": "cbsn-sf.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.51,
+    "latency": 0.407,
     "name": "CBS News Bay Area (720p)",
     "url": "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8"
   },
@@ -1027,15 +1507,15 @@
     "provider": "cbsn-bos.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.231,
+    "latency": 0.332,
     "name": "CBS News Boston (720p)",
     "url": "https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8"
   },
   {
     "provider": "cbsn-chi.cbsnstream.cbsnews.com",
     "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.4,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.389,
     "name": "CBS News Chicago (720p)",
     "url": "https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8"
   },
@@ -1043,7 +1523,7 @@
     "provider": "cbsn-den.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.577,
+    "latency": 0.476,
     "name": "CBS News Colorado (720p)",
     "url": "https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8"
   },
@@ -1051,7 +1531,7 @@
     "provider": "cbsn-det.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.386,
+    "latency": 0.294,
     "name": "CBS News Detroit (720p)",
     "url": "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8"
   },
@@ -1059,7 +1539,7 @@
     "provider": "cbsn-la.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.445,
+    "latency": 0.375,
     "name": "CBS News Los Angeles (720p)",
     "url": "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8"
   },
@@ -1067,7 +1547,7 @@
     "provider": "cbsn-mia.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.186,
+    "latency": 0.082,
     "name": "CBS News Miami (720p)",
     "url": "https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8"
   },
@@ -1075,7 +1555,7 @@
     "provider": "cbsn-min.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.625,
+    "latency": 0.343,
     "name": "CBS News Minnesota (720p)",
     "url": "https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8"
   },
@@ -1083,23 +1563,23 @@
     "provider": "cbsn-ny.cbsnstream.cbsnews.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.242,
+    "latency": 0.111,
     "name": "CBS News New York (720p)",
     "url": "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8"
   },
   {
     "provider": "cbsn-phi.cbsnstream.cbsnews.com",
     "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.55,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.321,
     "name": "CBS News Philly (720p)",
     "url": "https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8"
   },
   {
     "provider": "cbsn-pit.cbsnstream.cbsnews.com",
     "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.408,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.286,
     "name": "CBS News Pittsburgh (720p)",
     "url": "https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8"
   },
@@ -1107,7 +1587,7 @@
     "provider": "reflect-ccx.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.116,
+    "latency": 0.077,
     "name": "CCX1 (1080p)",
     "url": "http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8"
   },
@@ -1115,7 +1595,7 @@
     "provider": "champaign-cablecast.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.114,
+    "latency": 0.129,
     "name": "CGTV (720p)",
     "url": "https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8"
   },
@@ -1123,7 +1603,7 @@
     "provider": "pemirateshls.persiana.live",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pemirateshls.persiana.live'. (_ssl.c:1018)>",
-    "latency": 0.61,
+    "latency": 0.234,
     "name": "Channel One (United States)",
     "url": "https://pemirateshls.persiana.live/hls/stream.m3u8"
   },
@@ -1131,7 +1611,7 @@
     "provider": "reflect-fairfield-ca.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.153,
+    "latency": 0.121,
     "name": "City of Fairfield Channel 26 (720p) [Geo-blocked]",
     "url": "https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8"
   },
@@ -1139,7 +1619,7 @@
     "provider": "edge-f.swagit.com",
     "ok": false,
     "reason": "The read operation timed out",
-    "latency": 10.064,
+    "latency": 10.062,
     "name": "Galveston County TV (720p) [Not 24/7]",
     "url": "https://edge-f.swagit.com/live/galvestontx/smil:hd-16x9-1-a/playlist.m3u8"
   },
@@ -1147,7 +1627,7 @@
     "provider": "reflect-cityofloveland-co.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.137,
+    "latency": 0.138,
     "name": "City of Loveland TV (1080p)",
     "url": "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -1155,7 +1635,7 @@
     "provider": "reflect-monroe-mi-ci.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.159,
+    "latency": 0.133,
     "name": "City of Monroe Government Channel (1280p)",
     "url": "https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8"
   },
@@ -1163,7 +1643,7 @@
     "provider": "whittier.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.177,
+    "latency": 0.09,
     "name": "CityTV Whittier (720p)",
     "url": "https://whittier.cablecast.tv/live/stream-1/live.m3u8"
   },
@@ -1171,7 +1651,7 @@
     "provider": "cloudflare.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.07,
+    "latency": 0.037,
     "name": "Cloudflare TV (720p)",
     "url": "https://cloudflare.tv/hls/live.m3u8"
   },
@@ -1179,7 +1659,15 @@
     "provider": "reflect-vod-cmac.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.26,
+    "latency": 0.078,
+    "name": "CMAC 3 (720p)",
+    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8"
+  },
+  {
+    "provider": "reflect-vod-cmac.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.083,
     "name": "CMAC 2 (720p)",
     "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
   },
@@ -1187,23 +1675,15 @@
     "provider": "reflect-vod-cmac.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.27,
+    "latency": 0.104,
     "name": "CMAC 1 (720p)",
     "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8"
-  },
-  {
-    "provider": "reflect-vod-cmac.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.261,
-    "name": "CMAC 3 (720p)",
-    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8"
   },
   {
     "provider": "reflect-collier-countyboc.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.088,
+    "latency": 0.124,
     "name": "Collier TV (720p)",
     "url": "https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8"
   },
@@ -1211,7 +1691,7 @@
     "provider": "lin10.isilive.ca",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.141,
+    "latency": 0.197,
     "name": "Community 12TV (720p)",
     "url": "https://lin10.isilive.ca/live/gainesville/live/index.m3u8"
   },
@@ -1219,7 +1699,7 @@
     "provider": "reflect-tacm.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.155,
+    "latency": 0.025,
     "name": "CommunityTV Channel 189 (1080p) [Geo-blocked]",
     "url": "https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -1227,7 +1707,7 @@
     "provider": "concordca.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.177,
+    "latency": 0.123,
     "name": "Concord TV (720p)",
     "url": "https://concordca.cablecast.tv/live/stream-2/live.m3u8"
   },
@@ -1235,7 +1715,7 @@
     "provider": "reflect-contra-costa.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.139,
+    "latency": 0.091,
     "name": "Contra Costa TV [Geo-blocked]",
     "url": "https://reflect-contra-costa.cablecast.tv/live-7/live/live.m3u8"
   },
@@ -1243,7 +1723,7 @@
     "provider": "irctv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.143,
+    "latency": 0.061,
     "name": "COStv (1080p)",
     "url": "https://irctv.cablecast.tv/live/stream-1/live.m3u8"
   },
@@ -1251,23 +1731,7 @@
     "provider": "reflect-creatv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.101,
-    "name": "CreaTV Channel 15 (720p)",
-    "url": "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8"
-  },
-  {
-    "provider": "reflect-creatv.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.098,
-    "name": "CreaTV Channel 30 (720p)",
-    "url": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8"
-  },
-  {
-    "provider": "reflect-creatv.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.129,
+    "latency": 0.027,
     "name": "CreaTV Channel 27 (720p)",
     "url": "https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8"
   },
@@ -1275,15 +1739,31 @@
     "provider": "reflect-creatv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.099,
+    "latency": 0.028,
+    "name": "CreaTV Channel 15 (720p)",
+    "url": "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8"
+  },
+  {
+    "provider": "reflect-creatv.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.015,
     "name": "CreaTV Channel 28 (720p)",
     "url": "https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8"
+  },
+  {
+    "provider": "reflect-creatv.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.019,
+    "name": "CreaTV Channel 30 (720p)",
+    "url": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8"
   },
   {
     "provider": "167.249.23.102:8000",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.108,
+    "latency": 0.111,
     "name": "Daystar TV Espanol (1080p)",
     "url": "http://167.249.23.102:8000/play/a0ev/index.m3u8"
   },
@@ -1291,7 +1771,7 @@
     "provider": "59d39900ebfb8.streamlock.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.069,
+    "latency": 0.154,
     "name": "Dega TV (720p) [Not 24/7]",
     "url": "https://59d39900ebfb8.streamlock.net/saintlouisltv/saintlouisltv/playlist.m3u8"
   },
@@ -1299,23 +1779,23 @@
     "provider": "59d39900ebfb8.streamlock.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.067,
-    "name": "Radio Tele Wisdom (360p) [Not 24/7]",
-    "url": "https://59d39900ebfb8.streamlock.net/daniel/daniel/playlist.m3u8"
+    "latency": 0.134,
+    "name": "Radio Tele Kajou (480p) [Not 24/7]",
+    "url": "https://59d39900ebfb8.streamlock.net/RadioTelekAJOU/RadioTelekAJOU/playlist.m3u8"
   },
   {
     "provider": "59d39900ebfb8.streamlock.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.107,
-    "name": "Radio Tele Kajou (480p) [Not 24/7]",
-    "url": "https://59d39900ebfb8.streamlock.net/RadioTelekAJOU/RadioTelekAJOU/playlist.m3u8"
+    "latency": 0.163,
+    "name": "Radio Tele Wisdom (360p) [Not 24/7]",
+    "url": "https://59d39900ebfb8.streamlock.net/daniel/daniel/playlist.m3u8"
   },
   {
     "provider": "reflect-detroit-vod.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.144,
+    "latency": 0.069,
     "name": "Detroit Channel 21 (720p)",
     "url": "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8"
   },
@@ -1323,15 +1803,7 @@
     "provider": "reflect-detroit-vod.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.175,
-    "name": "Detroit Channel 68 (720p)",
-    "url": "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8"
-  },
-  {
-    "provider": "reflect-detroit-vod.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.167,
+    "latency": 0.116,
     "name": "Detroit Channel 22 (720p)",
     "url": "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8"
   },
@@ -1339,15 +1811,23 @@
     "provider": "reflect-detroit-vod.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.149,
+    "latency": 0.078,
     "name": "Detroit Channel 10 (720p)",
     "url": "https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8"
+  },
+  {
+    "provider": "reflect-detroit-vod.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.132,
+    "name": "Detroit Channel 68 (720p)",
+    "url": "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8"
   },
   {
     "provider": "tvsen5.aynascope.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.105,
+    "latency": 10.066,
     "name": "Willow (720p)",
     "url": "http://tvsen5.aynascope.net/willowhd/index.m3u8"
   },
@@ -1355,7 +1835,7 @@
     "provider": "tvsen5.aynascope.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.072,
+    "latency": 10.066,
     "name": "Disney Junior (United States) (480p)",
     "url": "http://tvsen5.aynascope.net/disney/index.m3u8"
   },
@@ -1363,7 +1843,7 @@
     "provider": "docurama-plex-ingest.cinedigm.com",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
-    "latency": 0.151,
+    "latency": 0.121,
     "name": "Docurama (1080p)",
     "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8"
   },
@@ -1371,7 +1851,7 @@
     "provider": "xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com",
     "ok": false,
     "reason": "<urlopen error [Errno -2] Name or service not known>",
-    "latency": 0.033,
+    "latency": 0.013,
     "name": "E! Keeping Up (1080p)",
     "url": "https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8"
   },
@@ -1379,7 +1859,7 @@
     "provider": "amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv",
     "ok": false,
     "reason": "<urlopen error [Errno -2] Name or service not known>",
-    "latency": 0.036,
+    "latency": 0.058,
     "name": "Electric Now (720p)",
     "url": "https://amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8"
   },
@@ -1387,7 +1867,7 @@
     "provider": "cpcdn.azureedge.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.202,
+    "latency": 0.244,
     "name": "Escambia County TV (720p)",
     "url": "https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8"
   },
@@ -1395,23 +1875,7 @@
     "provider": "tvsen7.aynascope.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.034,
-    "name": "Laff (576p)",
-    "url": "http://tvsen7.aynascope.net/laff/index.m3u8"
-  },
-  {
-    "provider": "tvsen7.aynascope.net",
-    "ok": false,
-    "reason": "<urlopen error timed out>",
-    "latency": 10.025,
-    "name": "HBO (United States) (720p)",
-    "url": "http://tvsen7.aynascope.net/hbo/index.m3u8"
-  },
-  {
-    "provider": "tvsen7.aynascope.net",
-    "ok": false,
-    "reason": "<urlopen error timed out>",
-    "latency": 10.018,
+    "latency": 10.017,
     "name": "ESPN (United States) (432p)",
     "url": "http://tvsen7.aynascope.net/espn/index.m3u8"
   },
@@ -1419,7 +1883,15 @@
     "provider": "tvsen7.aynascope.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.027,
+    "latency": 10.064,
+    "name": "HBO (United States) (720p)",
+    "url": "http://tvsen7.aynascope.net/hbo/index.m3u8"
+  },
+  {
+    "provider": "tvsen7.aynascope.net",
+    "ok": false,
+    "reason": "<urlopen error timed out>",
+    "latency": 10.052,
     "name": "FX (United States) (720p)",
     "url": "https://tvsen7.aynascope.net/fx/index.m3u8"
   },
@@ -1427,7 +1899,15 @@
     "provider": "tvsen7.aynascope.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.056,
+    "latency": 10.076,
+    "name": "Laff (576p)",
+    "url": "http://tvsen7.aynascope.net/laff/index.m3u8"
+  },
+  {
+    "provider": "tvsen7.aynascope.net",
+    "ok": false,
+    "reason": "<urlopen error timed out>",
+    "latency": 10.023,
     "name": "Fox Sports 2 (720p)",
     "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
   },
@@ -1435,7 +1915,7 @@
     "provider": "168.228.44.241:9998",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.01,
+    "latency": 10.002,
     "name": "ESPN Deportes HD (720p)",
     "url": "http://168.228.44.241:9998/play/a0dz/index.m3u8"
   },
@@ -1443,7 +1923,7 @@
     "provider": "168.228.44.241:9998",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.002,
+    "latency": 10.009,
     "name": "Starz Encore Spanish (720p)",
     "url": "http://168.228.44.241:9998/play/a0e1/index.m3u8"
   },
@@ -1451,7 +1931,7 @@
     "provider": "estrella-games-oando.amagi.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.43,
+    "latency": 0.363,
     "name": "Estrella Games (1080p)",
     "url": "https://estrella-games-oando.amagi.tv/playlist.m3u8"
   },
@@ -1459,7 +1939,7 @@
     "provider": "zzytv.ddns.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.031,
+    "latency": 10.045,
     "name": "F1 Channel",
     "url": "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts"
   },
@@ -1467,7 +1947,7 @@
     "provider": "reflect-fcpublicmedia.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.051,
+    "latency": 0.117,
     "name": "FC Public Media (1080p)",
     "url": "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8"
   },
@@ -1475,7 +1955,7 @@
     "provider": "reflect-vod-fcgov.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.146,
+    "latency": 0.13,
     "name": "FCTV (1080p)",
     "url": "https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8"
   },
@@ -1491,15 +1971,15 @@
     "provider": "stream.cammonitorplus.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 20.162,
-    "name": "Fox (United States) West (720p)",
-    "url": "http://stream.cammonitorplus.net/1799/index.m3u8"
+    "latency": 20.067,
+    "name": "NBC West (720p)",
+    "url": "http://stream.cammonitorplus.net/1800/index.m3u8"
   },
   {
     "provider": "stream.cammonitorplus.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 20.245,
+    "latency": 20.071,
     "name": "NBC (1080p)",
     "url": "http://stream.cammonitorplus.net/1785/index.m3u8"
   },
@@ -1507,15 +1987,15 @@
     "provider": "stream.cammonitorplus.net",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 20.248,
-    "name": "NBC West (720p)",
-    "url": "http://stream.cammonitorplus.net/1800/index.m3u8"
+    "latency": 20.026,
+    "name": "Fox (United States) West (720p)",
+    "url": "http://stream.cammonitorplus.net/1799/index.m3u8"
   },
   {
     "provider": "pubads.g.doubleclick.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.306,
+    "latency": 0.174,
     "name": "WPLG 10.1 (720p)",
     "url": "https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8"
   },
@@ -1523,7 +2003,7 @@
     "provider": "103.253.74.210:7070",
     "ok": false,
     "reason": "HTTP Error 403: FORBIDDEN",
-    "latency": 0.503,
+    "latency": 0.478,
     "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"News\",Fox News International",
     "url": "http://103.253.74.210:7070/stream/124/index.m3u8"
   },
@@ -1531,15 +2011,23 @@
     "provider": "d1h1d6qoy9vnra.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 504: Gateway Time-out",
-    "latency": 2.479,
+    "latency": 0.268,
     "name": "Freebie TV (720p) [Not 24/7]",
     "url": "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8"
+  },
+  {
+    "provider": "107.167.16.138",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.462,
+    "name": "Fubo Sports Network HD (1080p)",
+    "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test"
   },
   {
     "provider": "reflect-jacksonville.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.121,
+    "latency": 0.021,
     "name": "G10TV (1080p)",
     "url": "https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8"
   },
@@ -1547,7 +2035,7 @@
     "provider": "reflect-golden-co.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.095,
+    "latency": 0.088,
     "name": "GCO.tv (1080p)",
     "url": "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -1555,7 +2043,7 @@
     "provider": "reflect-gtv6-glendale.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.067,
+    "latency": 0.092,
     "name": "Glendale TV (720p) [Geo-blocked]",
     "url": "https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8"
   },
@@ -1563,7 +2051,7 @@
     "provider": "github.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.177,
+    "latency": 0.175,
     "name": "Global Buddhist Network (1080p)",
     "url": "https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/us/gbnus.m3u8"
   },
@@ -1571,7 +2059,7 @@
     "provider": "livechannel.mdc.akamaized.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.42,
+    "latency": 0.529,
     "name": "GMTV (1080p)",
     "url": "https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341"
   },
@@ -1579,7 +2067,7 @@
     "provider": "amg09501-questar-amg09501c1-vizio-us-2907.playouts.now.amagi.tv",
     "ok": false,
     "reason": "<urlopen error [Errno -2] Name or service not known>",
-    "latency": 0.052,
+    "latency": 0.109,
     "name": "GoTraveler (1080p) [Geo-blocked]",
     "url": "https://amg09501-questar-amg09501c1-vizio-us-2907.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-vizious/playlist.m3u8"
   },
@@ -1587,7 +2075,7 @@
     "provider": "jk3lz82elw79-hls-live.5centscdn.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.127,
+    "latency": 0.102,
     "name": "HarPal Geo (360p)",
     "url": "https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8"
   },
@@ -1595,7 +2083,7 @@
     "provider": "7mbd4ogkr3gx-hls-live.wmncdn.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 1.966,
+    "latency": 5.048,
     "name": "Harvest USA (576p)",
     "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8"
   },
@@ -1603,7 +2091,7 @@
     "provider": "reflect-huntingtonbeach.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.093,
+    "latency": 0.118,
     "name": "HBTV (720p)",
     "url": "https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8"
   },
@@ -1611,15 +2099,7 @@
     "provider": "reflect-hudsonctv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.106,
-    "name": "HCTV Public Access Channel",
-    "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8"
-  },
-  {
-    "provider": "reflect-hudsonctv.cablecast.tv",
-    "ok": false,
-    "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.161,
+    "latency": 0.272,
     "name": "HCTV Educational Access Channel",
     "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8"
   },
@@ -1627,15 +2107,23 @@
     "provider": "reflect-hudsonctv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.123,
+    "latency": 0.223,
     "name": "HCTV Government Channel",
     "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8"
+  },
+  {
+    "provider": "reflect-hudsonctv.cablecast.tv",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.171,
+    "name": "HCTV Public Access Channel",
+    "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8"
   },
   {
     "provider": "reflect-hktv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.126,
+    "latency": 0.118,
     "name": "HKTV (1080p) [Geo-blocked]",
     "url": "https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -1643,7 +2131,7 @@
     "provider": "bozztv.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.05,
+    "latency": 0.015,
     "name": "Movies! (480p)",
     "url": "https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8"
   },
@@ -1651,7 +2139,7 @@
     "provider": "144.217.14.88",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '144.217.14.88'. (_ssl.c:1018)>",
-    "latency": 0.083,
+    "latency": 0.119,
     "name": "Hope4Life TV (720p)",
     "url": "http://144.217.14.88/hls/hope4life.m3u8"
   },
@@ -1659,7 +2147,7 @@
     "provider": "live.relentlessinnovations.net:1936",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.137,
+    "latency": 10.115,
     "name": "Iman TV (480p)",
     "url": "https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8"
   },
@@ -1667,7 +2155,7 @@
     "provider": "cdn.jwplayer.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.173,
+    "latency": 0.181,
     "name": "TCT (1080p)",
     "url": "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8"
   },
@@ -1699,7 +2187,7 @@
     "provider": "streamingserver000.viewtv.cloud",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'streamingserver000.viewtv.cloud'. (_ssl.c:1018)>",
-    "latency": 0.072,
+    "latency": 0.112,
     "name": "Kaloopy TV (1080p)",
     "url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8"
   },
@@ -1707,7 +2195,7 @@
     "provider": "s3-us-west-2.amazonaws.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.291,
+    "latency": 0.285,
     "name": "KBEV (1080p)",
     "url": "https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8"
   },
@@ -1715,7 +2203,7 @@
     "provider": "brightonco.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.134,
+    "latency": 0.063,
     "name": "KBRI-8 (720p)",
     "url": "https://brightonco.cablecast.tv/live-4/live/live.m3u8"
   },
@@ -1723,7 +2211,7 @@
     "provider": "reflect-kcat-live.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.131,
+    "latency": 0.122,
     "name": "KCAT (1080p)",
     "url": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8"
   },
@@ -1731,7 +2219,7 @@
     "provider": "reflect-watchkfon-fontana.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.127,
+    "latency": 0.15,
     "name": "KFON TV (720p) [Geo-blocked]",
     "url": "https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -1739,7 +2227,7 @@
     "provider": "15.204.246.24:8080",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.014,
+    "latency": 0.032,
     "name": "RT en Espanol (1080p)",
     "url": "http://15.204.246.24:8080/RTHD/index.m3u8"
   },
@@ -1747,7 +2235,7 @@
     "provider": "15.204.246.24:8080",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.013,
+    "latency": 0.031,
     "name": "KidOO (1080p) [Geo-blocked]",
     "url": "http://15.204.246.24:8080/KidooHD/index.m3u8"
   },
@@ -1755,7 +2243,7 @@
     "provider": "reflect-channel36-la.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.129,
+    "latency": 0.122,
     "name": "LA36 (1080p)",
     "url": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8"
   },
@@ -1763,7 +2251,7 @@
     "provider": "reflect-losangeles.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.171,
+    "latency": 0.089,
     "name": "LA CityView 35 (1080p)",
     "url": "https://reflect-losangeles.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -1771,23 +2259,15 @@
     "provider": "streamyes.alsolnet.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.075,
+    "latency": 0.126,
     "name": "La Que Buena Atlanta",
     "url": "https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8"
-  },
-  {
-    "provider": "183.giatvcdn.com",
-    "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 1.739,
-    "name": "Maxcine Family (720p)",
-    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8"
   },
   {
     "provider": "reflect-lakefront-leesburgflorida.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.13,
+    "latency": 0.157,
     "name": "LakeFront TV (720p)",
     "url": "https://reflect-lakefront-leesburgflorida.cablecast.tv/live-6/live/live.m3u8"
   },
@@ -1795,7 +2275,7 @@
     "provider": "live8fd.lakewood.org",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.411,
+    "latency": 0.276,
     "name": "Lakewood Channel 8 (720p)",
     "url": "https://live8fd.lakewood.org/live-2/live/live.m3u8"
   },
@@ -1803,7 +2283,7 @@
     "provider": "rumble.com",
     "ok": false,
     "reason": "HTTP Error 404: not found",
-    "latency": 1.251,
+    "latency": 1.302,
     "name": "Lindell TV (720p)",
     "url": "https://rumble.com/live-hls/6v67mu/playlist.m3u8"
   },
@@ -1811,7 +2291,7 @@
     "provider": "ch8.littletongov.org",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.528,
+    "latency": 0.487,
     "name": "Littleton 8 TV (1080p)",
     "url": "https://ch8.littletongov.org/live-2/live/live.m3u8"
   },
@@ -1819,15 +2299,71 @@
     "provider": "cdn-unified-hls.streamspot.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 1.273,
+    "latency": 0.103,
     "name": "Living Faith TV (540p)",
     "url": "https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1"
+  },
+  {
+    "provider": "brightstar-hislight-pull-secure.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.15,
+    "name": "LLBN His Light (720p)",
+    "url": "https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8"
+  },
+  {
+    "provider": "brightstar-arabic-pull-secure.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.162,
+    "name": "LLBN TV Arabic (480p)",
+    "url": "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8"
+  },
+  {
+    "provider": "brightstar-chinese-pull-secure.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.171,
+    "name": "LLBN TV Chinese (480p)",
+    "url": "https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8"
+  },
+  {
+    "provider": "brightstar-korean-pull-secure.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.16,
+    "name": "LLBN TV Korean (480p)",
+    "url": "https://brightstar-korean-pull-secure.akamaized.net/brightstarkorean/stream.m3u8"
+  },
+  {
+    "provider": "brightstar-latino-pull-secure.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.121,
+    "name": "LLBN TV Latino (480p)",
+    "url": "https://brightstar-latino-pull-secure.akamaized.net/brightstarlatino/stream.m3u8"
+  },
+  {
+    "provider": "brightstar-romanian-pull-secure.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.138,
+    "name": "LLBN TV Romanian (480p)",
+    "url": "https://brightstar-romanian-pull-secure.akamaized.net/brightstarromanian/stream.m3u8"
+  },
+  {
+    "provider": "brightstar-southasia-pull-secure.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.186,
+    "name": "LLBN TV South Asia (480p)",
+    "url": "https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8"
   },
   {
     "provider": "playout.vidiyo.com",
     "ok": false,
     "reason": "HTTP Error 503: Service Unavailable",
-    "latency": 0.231,
+    "latency": 0.283,
     "name": "Lost Cartoon Treasures (480p)",
     "url": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8"
   },
@@ -1835,7 +2371,7 @@
     "provider": "app.viloud.tv",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.501,
+    "latency": 0.453,
     "name": "Lucas & Friends",
     "url": "https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8"
   },
@@ -1843,7 +2379,7 @@
     "provider": "maawjhls.wns.live",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'maawjhls.wns.live'. (_ssl.c:1018)>",
-    "latency": 0.209,
+    "latency": 0.211,
     "name": "Maawj TV (1080p)",
     "url": "https://maawjhls.wns.live/hls/stream.m3u8"
   },
@@ -1851,55 +2387,15 @@
     "provider": "5b200f5268ceb.streamlock.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.323,
+    "latency": 0.397,
     "name": "MCPSS TV (720p)",
     "url": "https://5b200f5268ceb.streamlock.net/MCPSS/MCPSS247.smil/playlist.m3u8"
-  },
-  {
-    "provider": "5c2974786200d.streamlock.net",
-    "ok": false,
-    "reason": "<urlopen error timed out>",
-    "latency": 10.077,
-    "name": "Midpen Media Center Channel 28 (720p)",
-    "url": "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8"
-  },
-  {
-    "provider": "5c2974786200d.streamlock.net",
-    "ok": false,
-    "reason": "<urlopen error timed out>",
-    "latency": 10.041,
-    "name": "Midpen Media Center Channel 29 (720p)",
-    "url": "https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8"
-  },
-  {
-    "provider": "5c2974786200d.streamlock.net",
-    "ok": false,
-    "reason": "<urlopen error timed out>",
-    "latency": 10.06,
-    "name": "Midpen Media Center Channel 30 (720p)",
-    "url": "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8"
-  },
-  {
-    "provider": "5c2974786200d.streamlock.net",
-    "ok": false,
-    "reason": "<urlopen error timed out>",
-    "latency": 10.025,
-    "name": "Midpen Media Center Channel 75 (720p)",
-    "url": "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8"
-  },
-  {
-    "provider": "5c2974786200d.streamlock.net",
-    "ok": false,
-    "reason": "<urlopen error timed out>",
-    "latency": 10.041,
-    "name": "Midpen Media Center Channel 26 (720p)",
-    "url": "https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8"
   },
   {
     "provider": "6096a9cf11ae5.streamlock.net:1943",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.085,
+    "latency": 10.081,
     "name": "Mission TV (1080p) [Not 24/7]",
     "url": "https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8"
   },
@@ -1915,7 +2411,7 @@
     "provider": "reflect-monroe-public-access.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.145,
+    "latency": 0.04,
     "name": "Monroe Community Media Education Channel (1920p)",
     "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8"
   },
@@ -1923,7 +2419,7 @@
     "provider": "reflect-monroe-public-access.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.168,
+    "latency": 0.082,
     "name": "Monroe Community Media Public Access Channel (1920p)",
     "url": "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -1931,15 +2427,23 @@
     "provider": "reflect-mcsb-vod.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.09,
+    "latency": 0.205,
     "name": "MSTV (1080p)",
     "url": "https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8"
+  },
+  {
+    "provider": "nbculocallive.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.947,
+    "name": "NBC WTVJ (1080p)",
+    "url": "https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8"
   },
   {
     "provider": "reflect-npa.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.127,
+    "latency": 0.118,
     "name": "NCM Government & Politics Channel",
     "url": "https://reflect-npa.cablecast.tv/live-8/live/live.m3u8"
   },
@@ -1947,55 +2451,39 @@
     "provider": "reflect-npa.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.136,
-    "name": "NCM Educational & Kids Channel",
-    "url": "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8"
+    "latency": 0.064,
+    "name": "NCM Main Channel",
+    "url": "https://reflect-npa.cablecast.tv/live-6/live/live.m3u8"
   },
   {
     "provider": "reflect-npa.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.037,
-    "name": "NCM Main Channel",
-    "url": "https://reflect-npa.cablecast.tv/live-6/live/live.m3u8"
-  },
-  {
-    "provider": "ads.its-newid.net",
-    "ok": false,
-    "reason": "HTTP Error 400: Bad Request",
-    "latency": 2.374,
-    "name": "NEW K.MOVIES (1080p)",
-    "url": "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus"
-  },
-  {
-    "provider": "ads.its-newid.net",
-    "ok": false,
-    "reason": "HTTP Error 400: Bad Request",
-    "latency": 2.558,
-    "name": "NEW K-POP (1080p)",
-    "url": "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus"
+    "latency": 0.145,
+    "name": "NCM Educational & Kids Channel",
+    "url": "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8"
   },
   {
     "provider": "mdc.ott.alticeusa.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.203,
-    "name": "News12+ Hudson Valley (1080p) [Geo-blocked]",
-    "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8"
-  },
-  {
-    "provider": "mdc.ott.alticeusa.net",
-    "ok": false,
-    "reason": "HTTP Error 408: Request Timeout",
-    "latency": 6.088,
+    "latency": 0.511,
     "name": "News12 Brooklyn (720p) [Geo-blocked]",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https"
   },
   {
     "provider": "mdc.ott.alticeusa.net",
     "ok": false,
-    "reason": "HTTP Error 408: Request Timeout",
-    "latency": 6.374,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.486,
+    "name": "News12+ New Jersey (1080p) [Geo-blocked]",
+    "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8"
+  },
+  {
+    "provider": "mdc.ott.alticeusa.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.491,
     "name": "News12 Bronx (1080p) [Geo-blocked]",
     "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https"
   },
@@ -2003,15 +2491,31 @@
     "provider": "mdc.ott.alticeusa.net",
     "ok": false,
     "reason": "HTTP Error 408: Request Timeout",
-    "latency": 6.424,
-    "name": "News12+ New Jersey (1080p) [Geo-blocked]",
-    "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8"
+    "latency": 6.164,
+    "name": "News12 Long Island (1080p) [Geo-blocked]",
+    "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https"
+  },
+  {
+    "provider": "mdc.ott.alticeusa.net",
+    "ok": false,
+    "reason": "HTTP Error 408: Request Timeout",
+    "latency": 6.44,
+    "name": "News12+ Hudson Valley (1080p) [Geo-blocked]",
+    "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8"
+  },
+  {
+    "provider": "ntd02.akamaized.net",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.687,
+    "name": "NTD TV (1080p)",
+    "url": "https://ntd02.akamaized.net/HD-NY/index.m3u8"
   },
   {
     "provider": "glorystartv.live",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.512,
+    "latency": 0.315,
     "name": "Overcomers TV (720p)",
     "url": "https://glorystartv.live/Overcomers/index.m3u8"
   },
@@ -2019,7 +2523,7 @@
     "provider": "d1a8aq6t30gkqj.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 502: Bad Gateway",
-    "latency": 0.484,
+    "latency": 0.475,
     "name": "Overtime (1080p)",
     "url": "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8"
   },
@@ -2027,7 +2531,7 @@
     "provider": "ketsdt.lls.pbs.org",
     "ok": false,
     "reason": "empty response",
-    "latency": 0.284,
+    "latency": 0.142,
     "name": "PBS KETS [Geo-blocked]",
     "url": "https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8"
   },
@@ -2035,7 +2539,7 @@
     "provider": "khetdt.lls.pbs.org",
     "ok": false,
     "reason": "empty response",
-    "latency": 0.113,
+    "latency": 0.201,
     "name": "PBS KHET (1080p) [Not 24/7]",
     "url": "https://khetdt.lls.pbs.org/out/v1/7ec7903413294b72bb64f83963d8ea9b/index.m3u8"
   },
@@ -2043,7 +2547,7 @@
     "provider": "kuondt.lls.pbs.org",
     "ok": false,
     "reason": "empty response",
-    "latency": 0.227,
+    "latency": 0.116,
     "name": "PBS KUON-TV (1080p) [Geo-blocked]",
     "url": "https://kuondt.lls.pbs.org/out/v1/91d8b5ffc5c1453c8a621508a07749a6/index.m3u8"
   },
@@ -2051,7 +2555,7 @@
     "provider": "wnjtdt.lls.pbs.org",
     "ok": false,
     "reason": "empty response",
-    "latency": 0.231,
+    "latency": 0.124,
     "name": "PBS WNJT (1080p) [Not 24/7]",
     "url": "https://wnjtdt.lls.pbs.org/out/v1/e62efd8d4f92403996425fc389df0ffd/index.m3u8"
   },
@@ -2059,7 +2563,7 @@
     "provider": "frndlymsl.akamaized.net",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.321,
+    "latency": 1.583,
     "name": "PixL TV (720p)",
     "url": "https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07"
   },
@@ -2067,7 +2571,7 @@
     "provider": "reflect-pomona.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.069,
+    "latency": 0.148,
     "name": "Pomona Internet Streaming Channel (720p)",
     "url": "https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8"
   },
@@ -2075,7 +2579,7 @@
     "provider": "linear-10.frequency.stream",
     "ok": false,
     "reason": "<urlopen error [Errno -5] No address associated with hostname>",
-    "latency": 0.035,
+    "latency": 0.071,
     "name": "Popstar! TV (1080p) [Not 24/7]",
     "url": "https://linear-10.frequency.stream/dist/plex/10/hls/master/playlist.m3u8"
   },
@@ -2083,7 +2587,7 @@
     "provider": "livecdn.use1-0004.jwplive.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.034,
+    "latency": 0.066,
     "name": "TBN (1080p)",
     "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8"
   },
@@ -2091,7 +2595,7 @@
     "provider": "livecdn.use1-0004.jwplive.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.032,
+    "latency": 0.031,
     "name": "TBN Inspire (1080p)",
     "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8"
   },
@@ -2099,7 +2603,7 @@
     "provider": "reflect-broadcast-psdschools.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.062,
+    "latency": 0.148,
     "name": "PSD TV (720p)",
     "url": "https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8"
   },
@@ -2107,7 +2611,7 @@
     "provider": "storage.sardius.media",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.216,
+    "latency": 0.131,
     "name": "PTL TV Network (1080p)",
     "url": "https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3BA/playlist.m3u8"
   },
@@ -2115,7 +2619,7 @@
     "provider": "eu1.servers10.com:8081",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.478,
+    "latency": 0.609,
     "name": "RadioMensaje TV (720p)",
     "url": "https://eu1.servers10.com:8081/8230/index.m3u8"
   },
@@ -2123,23 +2627,23 @@
     "provider": "stream.weathernationtv.com",
     "ok": false,
     "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)>",
-    "latency": 0.149,
-    "name": "RAV Espanol (720p)",
-    "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
+    "latency": 0.21,
+    "name": "Real America's Voice (1080p)",
+    "url": "https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8"
   },
   {
     "provider": "stream.weathernationtv.com",
     "ok": false,
     "reason": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)>",
-    "latency": 0.162,
-    "name": "Real America's Voice (1080p)",
-    "url": "https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8"
+    "latency": 0.175,
+    "name": "RAV Espanol (720p)",
+    "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
   },
   {
     "provider": "linear-44.frequency.stream",
     "ok": false,
     "reason": "<urlopen error [Errno -5] No address associated with hostname>",
-    "latency": 0.307,
+    "latency": 0.045,
     "name": "Revry News (720p) [Not 24/7]",
     "url": "https://linear-44.frequency.stream/dist/plex/44/hls/master/playlist.m3u8"
   },
@@ -2147,7 +2651,7 @@
     "provider": "rfdtv-jw.cdn.vustreams.com",
     "ok": false,
     "reason": "HTTP Error 503: Service Unavailable",
-    "latency": 0.302,
+    "latency": 0.272,
     "name": "RFD-TV",
     "url": "https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8"
   },
@@ -2155,7 +2659,7 @@
     "provider": "securestream9.champds.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.132,
+    "latency": 0.082,
     "name": "Rocky Hill Channel 16 (480p)",
     "url": "https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8"
   },
@@ -2163,7 +2667,7 @@
     "provider": "4.59.210.197:8815",
     "ok": false,
     "reason": "<urlopen error [Errno 111] Connection refused>",
-    "latency": 0.012,
+    "latency": 0.021,
     "name": "RTN (United States)",
     "url": "http://4.59.210.197:8815/udp/127.0.0.1:6002"
   },
@@ -2171,7 +2675,7 @@
     "provider": "reflect-scvtv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.171,
+    "latency": 0.089,
     "name": "SCVTV (1080p)",
     "url": "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8"
   },
@@ -2179,23 +2683,23 @@
     "provider": "reflect-bayarea.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.127,
-    "name": "SF Commons 29 (480p)",
-    "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8"
+    "latency": 0.109,
+    "name": "SF Commons 76 (480p)",
+    "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8"
   },
   {
     "provider": "reflect-bayarea.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.112,
-    "name": "SF Commons 76 (480p)",
-    "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8"
+    "latency": 0.145,
+    "name": "SF Commons 29 (480p)",
+    "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8"
   },
   {
     "provider": "live.seminolecountyfl.gov",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.246,
+    "latency": 0.169,
     "name": "SGTV (1080p)",
     "url": "https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8"
   },
@@ -2203,7 +2707,7 @@
     "provider": "livestreamcdn.net:444",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'livestreamcdn.net'. (_ssl.c:1018)>",
-    "latency": 0.37,
+    "latency": 0.403,
     "name": "Shalom America (720p) [Not 24/7]",
     "url": "https://livestreamcdn.net:444/ShalomTV/ShalomTV/playlist.m3u8"
   },
@@ -2211,7 +2715,7 @@
     "provider": "live20.bozztv.com",
     "ok": false,
     "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)>",
-    "latency": 0.049,
+    "latency": 0.067,
     "name": "Shin-chan (720p)",
     "url": "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8"
   },
@@ -2219,7 +2723,7 @@
     "provider": "a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com",
     "ok": false,
     "reason": "HTTP Error 504: Gateway Timeout",
-    "latency": 0.067,
+    "latency": 0.104,
     "name": "Sony Canal Novelas",
     "url": "https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8"
   },
@@ -2227,7 +2731,7 @@
     "provider": "reflect-stlucie-ps-fl.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.196,
+    "latency": 0.177,
     "name": "St Lucie Public Schools",
     "url": "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8"
   },
@@ -2235,7 +2739,7 @@
     "provider": "fffffff110156200.tvustream.com:8298",
     "ok": false,
     "reason": "<urlopen error [Errno -2] Name or service not known>",
-    "latency": 0.116,
+    "latency": 0.128,
     "name": "Stryk TV (1080p)",
     "url": "https://fffffff110156200.tvustream.com:8298/ryfy.m3u8"
   },
@@ -2243,7 +2747,7 @@
     "provider": "maxtvhls.wns.live",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'maxtvhls.wns.live'. (_ssl.c:1018)>",
-    "latency": 0.203,
+    "latency": 0.218,
     "name": "Tapesh 2",
     "url": "https://maxtvhls.wns.live/hls/stream.m3u8"
   },
@@ -2251,15 +2755,23 @@
     "provider": "reflect-tampa-bay-community.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.131,
+    "latency": 0.112,
     "name": "TBCN (480p)",
     "url": "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8"
+  },
+  {
+    "provider": "164475.gvideo.io",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.704,
+    "name": "TBN Armenia (1080p)",
+    "url": "https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8"
   },
   {
     "provider": "d1b16tvvxk3tnu.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.385,
+    "latency": 0.347,
     "name": "TED (1080p)",
     "url": "https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8"
   },
@@ -2267,7 +2779,7 @@
     "provider": "watch.haitilive.net",
     "ok": false,
     "reason": "<urlopen error [Errno -2] Name or service not known>",
-    "latency": 0.048,
+    "latency": 0.032,
     "name": "Tele Pam (1080p)",
     "url": "https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8"
   },
@@ -2275,7 +2787,7 @@
     "provider": "haititivi.com",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'haititivi.com'. (_ssl.c:1018)>",
-    "latency": 0.201,
+    "latency": 0.216,
     "name": "TeleMIX (720p)",
     "url": "https://haititivi.com/haiti/telemix1/index.m3u8"
   },
@@ -2283,7 +2795,7 @@
     "provider": "d3f4oii5n0oeqi.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 504: Gateway Timeout",
-    "latency": 0.15,
+    "latency": 0.099,
     "name": "Telemundo Al Dia (720p)",
     "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814573/hls/master.m3u8?ads.xumo_channelId=88814573"
   },
@@ -2291,7 +2803,7 @@
     "provider": "reflect-temecula.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.084,
+    "latency": 0.138,
     "name": "Temecula TV (1080p)",
     "url": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8"
   },
@@ -2299,15 +2811,23 @@
     "provider": "reflect-thornton.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.099,
+    "latency": 0.09,
     "name": "Thornton 8 (1080p)",
     "url": "https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8"
+  },
+  {
+    "provider": "212.5.144.156",
+    "ok": false,
+    "reason": "HTTP Error 403: Forbidden",
+    "latency": 0.261,
+    "name": "TNT (United States) (720p) [Geo-blocked]",
+    "url": "http://212.5.144.156/tnt/index.m3u8"
   },
   {
     "provider": "cdn4.skygo.mn",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 1.421,
+    "latency": 1.596,
     "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Entertainment\",TNT International SD (480p)",
     "url": "https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8"
   },
@@ -2315,7 +2835,7 @@
     "provider": "reflector.watchtstv.com",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.222,
+    "latency": 0.143,
     "name": "TSTV (720p)",
     "url": "https://reflector.watchtstv.com/hls/livestream.m3u8"
   },
@@ -2323,7 +2843,7 @@
     "provider": "barinaslive1.boldmss.com",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.401,
+    "latency": 0.358,
     "name": "TVE Internacional America (720p)",
     "url": "https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8"
   },
@@ -2331,23 +2851,23 @@
     "provider": "bantel-cdn1.iptvperu.tv:1935",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.586,
-    "name": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies;Series\",Universal Comedy (1080p)",
-    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8"
+    "latency": 0.532,
+    "name": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Series\",Universal Crime (1080p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8"
   },
   {
     "provider": "bantel-cdn1.iptvperu.tv:1935",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.613,
-    "name": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Series\",Universal Crime (1080p)",
-    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8"
+    "latency": 0.532,
+    "name": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Comedy;Movies;Series\",Universal Comedy (1080p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8"
   },
   {
     "provider": "unidfp-nlds154.global.ssl.fastly.net",
     "ok": false,
     "reason": "HTTP Error 403: Unauthorized",
-    "latency": 0.306,
+    "latency": 0.051,
     "name": "Univision WGBO-DT (2160p)",
     "url": "https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null"
   },
@@ -2355,7 +2875,7 @@
     "provider": "45.6.4.35",
     "ok": false,
     "reason": "<urlopen error [Errno 111] Connection refused>",
-    "latency": 0.155,
+    "latency": 0.148,
     "name": "Univision Tlnovelas (1080p)",
     "url": "http://45.6.4.35/TELENOVELAS/index.m3u8"
   },
@@ -2371,7 +2891,7 @@
     "provider": "59a564764e2b6.streamlock.net",
     "ok": false,
     "reason": "<urlopen error [Errno 111] Connection refused>",
-    "latency": 0.158,
+    "latency": 0.071,
     "name": "Vallenato Internacional (720p) [Not 24/7]",
     "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8"
   },
@@ -2379,7 +2899,7 @@
     "provider": "vallejo.cablecast.tv",
     "ok": false,
     "reason": "<urlopen error timed out>",
-    "latency": 10.016,
+    "latency": 10.084,
     "name": "VCAT (480p)",
     "url": "https://vallejo.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -2387,7 +2907,7 @@
     "provider": "d3150hggbcolbo.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.338,
+    "latency": 0.35,
     "name": "Vevo 2K (1080p)",
     "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8"
   },
@@ -2395,7 +2915,7 @@
     "provider": "d341pfs1smb2ef.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.374,
+    "latency": 0.328,
     "name": "Vevo '70s (1080p)",
     "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8"
   },
@@ -2403,7 +2923,7 @@
     "provider": "d3svsvgc81yfe1.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.383,
+    "latency": 0.474,
     "name": "Vevo '80s (1080p)",
     "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8"
   },
@@ -2411,7 +2931,7 @@
     "provider": "d29u7uq3k6xqk0.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.354,
+    "latency": 0.247,
     "name": "Vevo '90s (1080p)",
     "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8"
   },
@@ -2419,7 +2939,7 @@
     "provider": "d3vgs3ro3x6v8a.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.341,
+    "latency": 0.338,
     "name": "Vevo Hip Hop (1080p)",
     "url": "https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8"
   },
@@ -2427,7 +2947,7 @@
     "provider": "d1hf773q57zx9s.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.345,
+    "latency": 0.745,
     "name": "Vevo R&B (1080p)",
     "url": "https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8"
   },
@@ -2435,7 +2955,7 @@
     "provider": "d2hdqrshyzxswl.cloudfront.net",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.354,
+    "latency": 0.204,
     "name": "Vevo Retro Rock (1080p)",
     "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8"
   },
@@ -2443,7 +2963,7 @@
     "provider": "reflect-vsctv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.194,
+    "latency": 0.171,
     "name": "VSCTV (1080p)",
     "url": "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8"
   },
@@ -2451,15 +2971,23 @@
     "provider": "6305c8676ce84.streamlock.net",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for '6305c8676ce84.streamlock.net'. (_ssl.c:1018)>",
-    "latency": 0.174,
+    "latency": 0.189,
     "name": "WACX 55.1 (720p)",
     "url": "https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8"
+  },
+  {
+    "provider": "181.224.255.210:8001",
+    "ok": false,
+    "reason": "HTTP Error 404: Not Found",
+    "latency": 0.238,
+    "name": "Westerns 4U (1080p)",
+    "url": "http://181.224.255.210:8001/play/a0rq/index.m3u8"
   },
   {
     "provider": "reflect-greater-clackamas-county-tv.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 403: Forbidden",
-    "latency": 0.131,
+    "latency": 0.169,
     "name": "Willamette Falls Media Center (1080p)",
     "url": "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8"
   },
@@ -2467,23 +2995,15 @@
     "provider": "witn.cablecast.tv",
     "ok": false,
     "reason": "HTTP Error 404: Not Found",
-    "latency": 0.204,
+    "latency": 0.269,
     "name": "WITN22 (1080p) [Not 24/7]",
     "url": "https://witn.cablecast.tv/live-4/live/live.m3u8"
-  },
-  {
-    "provider": "wlngstudiowebcam.srfms.com:1935",
-    "ok": false,
-    "reason": "HTTP Error 404: Not Found",
-    "latency": 0.086,
-    "name": "WLNG Radio (410p) [Not 24/7]",
-    "url": "http://wlngstudiowebcam.srfms.com:1935/wlngstudiowebcam/livestream/playlist.m3u8"
   },
   {
     "provider": "fl1002.bozztv.com",
     "ok": false,
     "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'fl1002.bozztv.com'. (_ssl.c:1018)>",
-    "latency": 0.113,
+    "latency": 0.053,
     "name": "Zarin TV (1080p)",
     "url": "https://fl1002.bozztv.com/gf-zarintv/index.m3u8"
   },
@@ -2491,7 +3011,7 @@
     "provider": "live.zoomnews.info",
     "ok": false,
     "reason": "The read operation timed out",
-    "latency": 10.11,
+    "latency": 10.084,
     "name": "Zoom News (720p)",
     "url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8"
   }
