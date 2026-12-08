@@ -47,6 +47,8 @@ https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg0
 https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-name="Botflix TV (1080p)" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Animation;Entertainment",Botflix TV (1080p)
 https://hls.botflix.tv/tv/index.m3u8
+#EXTINF:-1 tvg-id="BotflixKids.us@HD" tvg-name="Botflix Kids (1080p)" tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" group-title="Animation;Kids",Botflix Kids (1080p)
+https://hls.botflix.tv/kids/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-name="Cartoon Network (United States) [Not 24/7;Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network (United States) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us@HDEast" tvg-name="Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]
@@ -217,8 +219,6 @@ https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FunnyAF.us@SD" tvg-name="Funny AF" tvg-logo="https://i.imgur.com/UCwjdtQ.png" group-title="Comedy",Funny AF
 https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
-#EXTINF:-1 tvg-id="Gagsnetwork.us@SD" tvg-name="Gagsnetwork (576p)" tvg-logo="https://i.imgur.com/ENj5GIp.png" group-title="Comedy",Gagsnetwork (576p)
-http://s7.merlive.am/gagsnetwork/index.m3u8
 #EXTINF:-1 tvg-id="HumorMill.us@SD" tvg-name="Humor Mill (1080p)" tvg-logo="https://i.imgur.com/e5W91v2.png" group-title="Comedy",Humor Mill (1080p)
 https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8
 #EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" tvg-name="Just for Laughs Gags (1080p)" tvg-logo="https://i.imgur.com/HjVEVMJ.png" group-title="Comedy",Just for Laughs Gags (1080p)
@@ -1645,26 +1645,22 @@ https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
 #EXTINF:-1 tvg-id="FashionFinds.us@SD" tvg-name="Fashion Finds (720p)" tvg-logo="https://i.imgur.com/GvDRZgq.png" group-title="Lifestyle;Shop",Fashion Finds (720p)
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Elversberg vs Stuttgart | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/jv350sxQ/1796527808993.jpg" group-title="Live Events",[Bundesliga] Elversberg vs Stuttgart | Main Feed (FUTBOLX)
-https://gb.futbol-tv.online/elves/index.m3u8?token=4e06e4bcdb34693869c3d23707a5980074df2104-74d184aa5081169f21fbd40f9f1bf224-1796590814-1796576114&remote=no_check_ip
-#EXTINF:-1 tvg-id="Racing.Dummy.us" tvg-name="[Formula 1] Carrera GP Abu Dhabi | Disney+ (TVF90)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[Formula 1] Carrera GP Abu Dhabi | Disney+ (TVF90)
-https://4.ftlly.com:443/disney2/mono.m3u8?token=82dd16beeac3f89500a9a8e99ec14c864a37831c-12-1796598921-1796580921
-#EXTINF:-1 tvg-id="Golf.Dummy.us" tvg-name="[Golf] Golf Hero World Challenge (FAWA)" tvg-logo="https://files.catbox.moe/0u2n4x.png" group-title="Live Events",[Golf] Golf Hero World Challenge (FAWA)
-http://193.47.62.50/hls/gyyyA.m3u8
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Los Angeles Clippers vs Minnesota Timberwolves | NBA League Pass 5 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Los Angeles Clippers vs Minnesota Timberwolves | NBA League Pass 5 (STRMXHD)
-https://khala.futvivosk.com/global/nba5/index.m3u8?token=175b100fbc815f8ecd5422245ad07b2dba57d4b8-d7-1796626819-1796572819
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Clemson vs Le Moyne (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Men] Clemson vs Le Moyne (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/62004/load-playlist
-#EXTINF:-1 tvg-id="NFL.Dummy.us" tvg-name="[NFL] Los Angeles Chargers vs Tampa Bay Buccaneers (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Los Angeles Chargers vs Tampa Bay Buccaneers (MP66)
-https://node-7a1d2f4c.mlb9.com/6b161328.e50cb875i5c3b601d.1c0b8.e628d089/free.live.nfl/master.m3u8
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[AFC Champions League Elite] Al Hilal vs Al Ain 1 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2200.png" group-title="Live Events",[AFC Champions League Elite] Al Hilal vs Al Ain 1 (STRMX723)
+https://65.envivosenhd.beer:443/disney3/mono.m3u8?token=99b8b025ff866d25b4f8620b75f608636aa3730e-bf-1796705114-1796687114
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Copa Mundial Sub] 17: España vs Argentina 1 (STRMX723)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Copa Mundial Sub] 17: España vs Argentina 1 (STRMX723)
+https://65.envivosenhd.beer:443/tyc/mono.m3u8?token=b42545a3b1bb059aee9b8c00aed17ae5819c7eff-53-1796705113-1796687113
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Charlotte Hornets vs Toronto Raptors (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Charlotte Hornets vs Toronto Raptors (MP66)
+https://node-5d763f4c.mlb9.com/6b17c00f.08f8e4a4i5c3b601d.1cdce.e8d1532f/free.live.nba/master.m3u8
+#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] Charleston Southern vs Warren Wilson Owls (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Men] Charleston Southern vs Warren Wilson Owls (iSTRMEAST)
+https://chatgpt.hereisman.net/playlist/62099/load-playlist
+#EXTINF:-1 tvg-id="NFL.Dummy.us" tvg-name="[NFL] Cowboys vs Seahawks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Cowboys vs Seahawks (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=viT5TshHCJUpZQcVnDIV_K5Vd7i5S72OHCvYrsn4N9s&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq%2F&expires=1796688133/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq/235.m3u8
 #EXTINF:-1 tvg-id="Football.Dummy.us" tvg-name="[NFL] NFL Network (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] NFL Network (iSTRMEAST)
 https://chatgpt.hereisman.net/playlist/54923/load-playlist
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Jets vs Ducks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Jets vs Ducks (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=9p84FMs7WSrrLq-1pNpuv0ehjvq41hdWN_cPHPqyWuU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH%2F&expires=1796576540/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH/90.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[POR 1] Casa Pia vs Rio Ave | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[POR 1] Casa Pia vs Rio Ave | English (STRMGATE)
-https://edge3.candyshop.st/live3/tv401885378/index.m3u8?st=RfublvfPIOg-YbBjvhzDew&e=1796590811
-#EXTINF:-1 tvg-id="Ice.Hockey.Dummy.us" tvg-name="[Sweden HockeyAllsvenskan] AIK vs Almtuna (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Live Events",[Sweden HockeyAllsvenskan] AIK vs Almtuna (FAWA)
-http://193.47.62.55/hls/H666Q.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Columbus Blue Jackets vs Tampa Bay Lightning (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Columbus Blue Jackets vs Tampa Bay Lightning (MP66)
+https://node-59639d19.mlb9.com/6b17c010.103ba3dei5c3b601d.1db1b.7f430cbe/free.live.sportsnet/master.m3u8
+#EXTINF:-1 tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE Wrestling] WWE Monday Night RAW (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[WWE Wrestling] WWE Monday Night RAW (FAWA)
+http://193.47.62.41/hls/VEEEEAAA.m3u8
 #EXTINF:-1 tvg-id="00sReplay.us@SD" tvg-name="00s Replay" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" group-title="Movies",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 tvg-id="24HourFreeMovies.us@SD" tvg-name="24 Hour Free Movies (720p)" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="Movies",24 Hour Free Movies (720p)
@@ -1963,6 +1959,8 @@ https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
 https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
 #EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us@SD" tvg-name="Vevo True School Hip-Hop" tvg-logo="https://i.imgur.com/owUXUih.png" group-title="Music",Vevo True School Hip-Hop
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+#EXTINF:-1 tvg-id="VH010.us@HD" tvg-name="VH010 (1080p)" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Music",VH010 (1080p)
+https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="VH1.us@East" tvg-name="VH1 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png" group-title="Music",VH1 (1080p)
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:-1 tvg-id="VideoMixTV.us@SD" tvg-name="Video Mix TV (1080p)" tvg-logo="https://i.imgur.com/nyLrIPP.png" group-title="Music",Video Mix TV (1080p)
@@ -1973,6 +1971,8 @@ https://www.woxtv.net/senal/woxtv.m3u8
 https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 #EXTINF:-1 tvg-id="YoMTV.us@SD" tvg-name="Yo! MTV (1080p)" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png" group-title="Music",Yo! MTV (1080p)
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
+#EXTINF:-1 tvg-id="PleasantProgramming.us@HD" tvg-name="Pleasant Programming (1080p)" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Music;Relax",Pleasant Programming (1080p)
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 #EXTINF:-1 tvg-id="3ABNPraiseHimMusicNetwork.us@SD" tvg-name="3ABN Praise Him Music Network (720p)" tvg-logo="https://i.imgur.com/iBcqT8L.png" group-title="Music;Religious",3ABN Praise Him Music Network (720p)
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HarmonyGospelMusicTV.us@SD" tvg-name="Harmony Gospel Music TV (1080p)" tvg-logo="https://i.imgur.com/iDiGBE3.png" group-title="Music;Religious",Harmony Gospel Music TV (1080p)
@@ -2011,6 +2011,8 @@ https://jmc-live.ercdn.net/amutv/amutv.m3u8
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BlazeLive.us@SD" tvg-name="Blaze Live (720p)" tvg-logo="https://i.imgur.com/GwxneSQ.png" group-title="News",Blaze Live (720p)
 https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8
+#EXTINF:-1 tvg-id="BotflixNewsNetwork.us@HD" tvg-name="Botflix News Network (1080p)" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="News",Botflix News Network (1080p)
+https://hls.botflix.tv/bnn/index.m3u8
 #EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-name="CBS News 24/7 (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="News",CBS News 24/7 (720p)
 https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
 #EXTINF:-1 tvg-id="CBSNewsBaltimore.us@SD" tvg-name="CBS News Baltimore (720p)" tvg-logo="https://i.imgur.com/jy3UfCe.png" group-title="News",CBS News Baltimore (720p)
@@ -2832,7 +2834,7 @@ https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8
 #EXTINF:-1 tvg-id="TVSTravelNetwork.us@SD" tvg-name="TVS Travel Network (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/vSFf5Ce.png" group-title="Travel",TVS Travel Network (720p) [Not 24/7]
 https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
 #EXTINF:-1 tvg-id="WABC-DT.us_locals1" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="TV",ABC
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTY1OTA4MDM2ODg6Y2RubGl2ZXR2LnR2Ojg3M2FmYmViODgzYTU0Y2UuMGUzYjU2YzEwOGE5MDM2MzI3YzI2YTIxMmM0ODAzZjliYjMxNzdmZDkxNmI4ODY3ZDEwMzBlODU5NzMwMzhmZA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTY3MDI0MDQxMTA6Y2RubGl2ZXR2LnR2OjdiMDBkNzllNDY2YmVkZTEuNTkzMzg5ODgzMWNmYWQ0OGMzYmNiMDMwZTE2MGE4Y2VlMzhkZWMxYzQxODI0YTI2NjY2ZjVlZmM3NzdjZDNkOA
 #EXTINF:-1 tvg-id="ABC.News.Live.us2" tvg-name="ABC News Live" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png" group-title="TV",ABC News Live
 https://live-manifest.production-public.tubi.io/live/14e4f5f2-9787-4c49-8554-f2ad109764a7/playlist.m3u8
 #EXTINF:-1 tvg-id="plex.tv.ACCDN.plex" tvg-name="ACC Digital Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s124806_dark_360w_270h.png" group-title="TV",ACC Digital Network
@@ -2842,7 +2844,7 @@ http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.AccuWeather.NOW.plex" tvg-name="AccuWeather NOW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s120551_dark_360w_270h.png" group-title="TV",AccuWeather NOW
 https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Altitude.Sports.us2" tvg-name="Altitude Sports" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s44263_dark_360w_270h.png" group-title="TV",Altitude Sports
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTY1OTA4MDM5MDE6Y2RubGl2ZXR2LnR2OmIzNDE3YzdiZjU1MDQ0NDEuZmMyZTAxZDM0NjJkOWNjZmM3MjU2MDdhYTBkYmQ1MTk5ZTk3MjU4ZGQxMzRjYTBhNWU3N2UzZTEzZGE0MDU4NQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTY3MDI0MDQzMjM6Y2RubGl2ZXR2LnR2OjZjY2ZiNTdiZWYyZDhjMGEuODUzNzkzZWRjZWUzMjdkNGFiMWJiMDYxYmM3YTRmNmYwNTZiOTMxMjhjODBlODNkOWExNTNiZTU2ODIxZTVhZg
 #EXTINF:-1 tvg-id="AMC.HD.us2" tvg-name="AMC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10021_dark_360w_270h.png" group-title="TV",AMC
 https://tvsen6.aynaott.com/amc/index.m3u8
 #EXTINF:-1 tvg-id="AXS.TV.us2" tvg-name="AXS TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/axs-tv-us.png" group-title="TV",AXS TV
@@ -2854,7 +2856,7 @@ https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 #EXTINF:-1 tvg-id="BBC.One.Lon.HD.uk" tvg-name="BBC One" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s67081_dark_360w_270h.png" group-title="TV",BBC One
 http://88.24.158.226:4028/bysid/1001
 #EXTINF:-1 tvg-id="BET.HD.us2" tvg-name="BET" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10051_dark_360w_270h.png" group-title="TV",BET
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTY1OTA4MDQxMDA6Y2RubGl2ZXR2LnR2Ojg3MDBkYzg5NjFhMjRhM2QuMWE5NDk0MWYzMTIxZWUwMTA5ZjUyYTYwYWI5ZGI0MmI2NmRmMDMxNDUxZjc2ZDJkZWEwNzExY2ViMWIxM2U2MA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTY3MDI0MDQ1MTU6Y2RubGl2ZXR2LnR2OjhiZjdiOTU1OWNiZGIxMzcuOWNhZDJjNjc5ZDgyMmYyOTkwZjM0ZTgzZDRkM2QyZWNkMmFlOGIyNzNiOGViYjhhMGVlYjNkYmRiMjI2MzA3Mw
 #EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" tvg-name="Big Ten Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s56783_dark_360w_270h.png" group-title="TV",Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
 #EXTINF:-1 tvg-id="Bloomberg.HD.us2" tvg-name="Bloomberg" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s71799_dark_360w_270h.png" group-title="TV",Bloomberg
@@ -2868,17 +2870,17 @@ https://buzzrota-ono.amagi.tv/playlist720p.m3u8
 #EXTINF:-1 tvg-id="CBC.News.Network.HD.ca2" tvg-name="CBC News Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s124721_dark_360w_270h.png" group-title="TV",CBC News Network
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/26da6e5f-0320-440e-b8b0-c5bf0ac95941/4.m3u8
 #EXTINF:-1 tvg-id="WCBS-DT.us_locals1" tvg-name="CBS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10098_dark_360w_270h.png" group-title="TV",CBS
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTY1OTA4MDQyODk6Y2RubGl2ZXR2LnR2OjNjZDIwMjMwNmI1MDgzMGUuMzdhZDdkYjRjODEyY2ZmZmNjMjgyOGU0Y2M0ZWExOWRlM2NlNmVmZDM0NmRkMmNkYjg1OTI0MmZiNGE5OGUxYg
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTY3MDI0MDQ3MjA6Y2RubGl2ZXR2LnR2OmY5MzNhYWZjYjgzOTkwM2EuMGNhNzFkMjg5M2Q5ZThhOTExMTcwMzVhNzgxYWJiNzQ5YjdkZjE2ZTg1ZGRjNWQ0YWFhNDQ3YmQ1OTkwZWFkNA
 #EXTINF:-1 tvg-id="CBS.News.National.Stream.us2" tvg-name="CBS News 24/7" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s104846_dark_360w_270h.png" group-title="TV",CBS News 24/7
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
 #EXTINF:-1 tvg-id="CHSN.Chicago.Sports.Network.us2" tvg-name="Chicago Sports Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s166708_dark_360w_270h.png" group-title="TV",Chicago Sports Network
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTY1OTA4MDQ1MDA6Y2RubGl2ZXR2LnR2OmY3Y2U5M2MwNzRhMWFiOTUuY2ZkZTJlNzJjNjJlMzI1ODBmMjg5M2IyMGE4Y2ZjZjQxNTAzNTE1NDlmNzJjYzllY2U3ZTkyZjM2Y2JlYjE4Yg
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTY3MDI0MDQ5MjU6Y2RubGl2ZXR2LnR2OjRhNzRhMWQxNzYxNTNiZjAuOWQwMGZmMzVlNjU2NzBiNWVjMzhlNTk3NTAxMjFlNTA4N2ViMjc4ODE0ZTEyOWNjM2VhNzAwMzg2NWY1YmZlZA
 #EXTINF:-1 tvg-id="Circle.Country.us2" tvg-name="Circle Country" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s116338_dark_360w_270h.png" group-title="TV",Circle Country
 https://circle-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBC.World.us2" tvg-name="CNBC World" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnbc-world-us.png" group-title="TV",CNBC World
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="CNN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s58646_dark_360w_270h.png" group-title="TV",CNN
-https://p11.usnlive.com/stream/cnn.m3u8
+https://p9.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1 tvg-id="plex.tv.CNN.Headlines.plex" tvg-name="CNN Headlines" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s138109_dark_360w_270h.png" group-title="TV",CNN Headlines
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/90541a38-680a-49bd-b338-b360726f0422/3.m3u8
 #EXTINF:-1 tvg-id="CNN.International.us2" tvg-name="CNN International" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10146_dark_360w_270h.png" group-title="TV",CNN International
@@ -2898,17 +2900,17 @@ https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 #EXTINF:-1 tvg-id="ESPN.Deportes.HD.us2" tvg-name="ESPN Deportes" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s25595_dark_360w_270h.png" group-title="TV",ESPN Deportes
 http://154.12.107.98:8000/play/a08s
 #EXTINF:-1 tvg-id="ESPNEWS.HD.us2" tvg-name="ESPNEWS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16485_dark_360w_270h.png" group-title="TV",ESPNEWS
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTY1OTA4MDQ3MTQ6Y2RubGl2ZXR2LnR2OjNmNTVkNDZjMDI3NDNmNGMuM2M0ZDFiY2U0Y2JjY2Q0OWY1ZDYyZDI2OTM3ZjY5ZmIwNTViOTVjNjRjYzAxM2U5NWY2ZTA2NjMzM2FjODdmYQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTY3MDI0MDUxNDE6Y2RubGl2ZXR2LnR2OjdiMTMzM2JjYmMyMzM2NTIuN2U4ZTBjYjc2ODc3MzRmZDdmM2JkMWUyMGFhNGNmYzQxOTk2M2ZiOTg1NDFlNDM2ODE3NThiMmY4ZjcxMzAyYw
 #EXTINF:-1 tvg-id="plex.tv.Euronews.plex" tvg-name="Euronews" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s59421_dark_360w_270h.png" group-title="TV",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 #EXTINF:-1 tvg-id="Flo.Events.Dummy.us" tvg-name="FloRacing 24/7" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002D2HJP.png_white_360w_270h.png" group-title="TV",FloRacing 24/7
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WFXT-DT.us_locals1" tvg-name="Fox" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png" group-title="TV",Fox
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTY1OTA4MDQ5MTY6Y2RubGl2ZXR2LnR2OjVmYzRmNmQ2ODRlYjM0Y2UuMTUzODMyZTBhY2VkNjUzYzlhNzU5ZDM3OWZhMDhmMGFkMzg2ZGI3OTQ0YjM4NDE2NjhhNDAyZjlhOTgyYWI1NA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTY3MDI0MDUzMzM6Y2RubGl2ZXR2LnR2OjlkMmYwZGEwOGEyNTAwMmQuYzlhOWRlMjlmYTQwODY4YzhkNWU2NjQxN2UyZTJkN2YxZDVmMmY4Y2E0YzZhNzQwNjNjMjYxOWYzMTEzYTZhNg
 #EXTINF:-1 tvg-id="Fox.News.Channel.HD.us2" tvg-name="Fox News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-news-us.png" group-title="TV",Fox News
-https://p11.usnlive.com/stream/foxnews.m3u8
+https://p9.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-id="FS2.HD.us2" tvg-name="Fox Sports 2" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s33178_dark_360w_270h.png" group-title="TV",Fox Sports 2
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTY1OTA4MDUxMjk6Y2RubGl2ZXR2LnR2OjE5NWEzODQ0MGQ4NTczZjguZWJjYTcyNDEyN2MwYjZlYWJiOWFkZjMyYTEwY2UyMWUzMjM5ZGU2Zjc4NGY1NTZlM2JmMWJkOTY0NmUxMDcxYQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTY3MDI0MDU1Mzk6Y2RubGl2ZXR2LnR2OmFmMTUzOTVmMzY4MTI2OWYuMDQ3MTNmNWE4MjM0MmNjNTQzNzQzNGVjODM3M2ViNjMxNmRlMGU1OWI3MGRiNGU0ZWJjNmQ2YjE1MjA2NTE3Yw
 #EXTINF:-1 tvg-id="plex.tv.FOX.Weather.plex" tvg-name="Fox Weather" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png" group-title="TV",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.FRANCE.24.plex" tvg-name="France 24" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87346_dark_360w_270h.png" group-title="TV",France 24
@@ -2921,14 +2923,14 @@ https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/270.ts
 http://23.237.104.27:8080/USA_FXX/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Game.Show.Central.plex" tvg-name="Game Show Central" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s116474_dark_360w_270h.png" group-title="TV",Game Show Central
 https://wurlgameshownetwork.global.transmit.live/hls/68d174d50531b397b61a7797/v1/gsn_gameshowchannnel_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-name="Golf Channel" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=360&amp;h=270" group-title="TV",Golf Channel
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2d/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJkOjE3OTY3MDI0MDU3Mzk6Y2RubGl2ZXR2LnR2OmM2ODM5M2VmMWRlOTZhZWIuOGZmY2U1MWI5MzI0M2UxYTEzYTBhZDU0Yjc0ZWFmNTU2ZDY1NDdjZDMyNDNhNWViMDBhYzAwMDg4YzQ1MjIzMA
 #EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="Hallmark Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11221_dark_360w_270h.png" group-title="TV",Hallmark Channel
 http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Hallmark.Movies.&amp;.More.plex" tvg-name="Hallmark Movies &amp; More" tvg-logo="https://images.vizio.com/api/imageid/1648021508/600/130?quality=80" group-title="TV",Hallmark Movies & More
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/bf3f1b07-6a0a-4e5b-8eb9-9ba0de5b9e45/5.m3u8
 #EXTINF:-1 tvg-id="Home.and.Garden.Television.HD.us2" tvg-name="HGTV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s21257_dark_360w_270h.png" group-title="TV",HGTV
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/199.ts
-#EXTINF:-1 tvg-id="History.HD.us2" tvg-name="History Channel (Alt)" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87679_dark_360w_270h.png" group-title="TV",History Channel (Alt)
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmM2OjE3OTY1OTA4MDU0NDE6Y2RubGl2ZXR2LnR2OmVlODNhZGRhZjY2MjE2ZDQuOGJiZmI2NTU3YWNjNDlkZjc5YzM5ZDY2ZTE0MGViYWQ4ZmUzOTYzNTE4ZGU3ZWE2MjZkZGYyN2E0ZGZmMTcyMA
 #EXTINF:-1 tvg-id="INSP.HD.us2" tvg-name="INSP" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11066_dark_360w_270h.png" group-title="TV",INSP
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
 #EXTINF:-1 tvg-id="plex.tv.ION.plex" tvg-name="ION TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18633_dark_360w_270h.png" group-title="TV",ION TV
@@ -2944,13 +2946,13 @@ https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Military.History.Channel.us2" tvg-name="Military History" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s48999_dark_360w_270h.png" group-title="TV",Military History
 https://frndly.keralive.workers.dev/v1/manifest/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/b5743b11-8438-4785-9975-0ad41f09c0cd/1.m3u8
 #EXTINF:-1 tvg-id="MS.NOW.HD.us2" tvg-name="MS NOW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002H5PTP.png_dark_360w_270h.png" group-title="TV",MS NOW
-https://p11.usnlive.com/stream/msnbc.m3u8
+https://p9.usnlive.com/stream/msnbc.m3u8
 #EXTINF:-1 tvg-id="MSG.National.us2" tvg-name="MSG" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10979_dark_360w_270h.png" group-title="TV",MSG
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTY1OTA4MDU3MzU6Y2RubGl2ZXR2LnR2OjhjOWVkMDNhOWM5MjdhY2MuYjE2MjkxNzY3ZDRmMjU0YTNiNTJlMWJhMmZkNGY0OTExMDJjYjM5ZGM1NDVhMGM3NWU5MWY0MWFiZGIxZDEzOQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTY3MDI0MDYxNjI6Y2RubGl2ZXR2LnR2OjdkZmVhYmRjNTA5MTZhYTUuMDE0ZWI4YTE1NDI1NzliMjg2N2NiNzc0YTY1MmZkOTQ3MTg0NzJkZjA4MTdjN2E2YjJlOWFiNDdiYjIyMzhhYQ
 #EXTINF:-1 tvg-id="National.Geographic.Wild.HD.us2" tvg-name="Nat Geo Wild" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s86880_dark_360w_270h.png" group-title="TV",Nat Geo Wild
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 #EXTINF:-1 tvg-id="WNBC-DT.us_locals1" tvg-name="NBC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10991_dark_360w_270h.png" group-title="TV",NBC
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTY1OTA4MDYwNDI6Y2RubGl2ZXR2LnR2OjhmM2Q1YTVmYWYzNDI4ZWMuZDBhODNkMjI4NzA4NGUwMmU0NjgwOGEzNzdkYjM0ZjczMzNhNjVlNTYyNTdhOTdlZDkyMDBlNGU5YmVlYTIwMw
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTY3MDI0MDYzNTg6Y2RubGl2ZXR2LnR2OmY4MGY4N2Q4Mjc4N2MyNzUuNTQ2MDI2OGFmNDhjZWNjMTBkOWE4OWM0Y2IzZTMyMzk2MGE4MTZlNjhjMzk3NTg5MGU0OGVjY2JkYWZiNGZjOA
 #EXTINF:-1 tvg-id="plex.tv.NBC.News.NOW.plex" tvg-name="NBC News NOW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s114174_dark_360w_270h.png" group-title="TV",NBC News NOW
 https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="NBC Sports Philadelphia" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s32571_dark_360w_270h.png" group-title="TV",NBC Sports Philadelphia
@@ -2968,7 +2970,7 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NHK.WORLD-JAPAN.fr" tvg-name="NHK World Japan" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s125272_dark_360w_270h.png" group-title="TV",NHK World Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="NHL.Network.HD.us2" tvg-name="NHL Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s58570_dark_360w_270h.png" group-title="TV",NHL Network
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTY1OTA4MDYzNTA6Y2RubGl2ZXR2LnR2OjhiNjM4MjYxOTdlZjExMjguZDNmZjdiZjA0YWEzYjViYjA3ZmJmYzE4OGI3YjdhYmM3OTBmMTFmOWIzMGI1NDA5MmE4YTdhNTVmMTE5Mjk4NQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTY3MDI0MDY1NzY6Y2RubGl2ZXR2LnR2OmQyNmZiNjEwODEyZmJlMzkuZDQ4ZDFiMDA3MDVlZDU1YzIzMjY5N2FlOTYwYjZkYmExYWQ0ZWMzZjVhOTk5MjRjNzY2ODM3ZjQ5ZmYxOTQ1Nw
 #EXTINF:-1 tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11006_dark_360w_270h.png" group-title="TV",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="One.America.News.Network.HD.us2" tvg-name="One America News" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s83953_dark_360w_270h.png" group-title="TV",One America News
@@ -2984,35 +2986,35 @@ http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s89535_dark_360w_270h.png" group-title="TV",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="Showtime.Extreme.HD.us2" tvg-name="Showtime Extreme" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18086_dark_360w_270h.png" group-title="TV",Showtime Extreme
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTY1OTA4MDY2NTY6Y2RubGl2ZXR2LnR2OjAxMDE1OGNjYjc1YTM0ZmIuY2MzZDM5ZGFhODIzMWUzN2M5M2JkMDBkMjg0MGRlMGI0YzBkNzg3ODdjOTVlNDAxYWJmOTBmYzI3MjMwYzg2Nw
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTY3MDI0MDY3ODA6Y2RubGl2ZXR2LnR2OjE5MGJjYjljNjZkODhiNzkuZTYzMDg1NDgxYTc3ZGEyMWNlMWZkNTJkZTljMzJhNGZhMjZlZjNlODVmZDUxZjcyMzJiMTc3MGY0MTYyY2I4Mg
 #EXTINF:-1 tvg-id="Sky.News.HD.uk" tvg-name="Sky News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-news-icon-uk.png" group-title="TV",Sky News
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/843b9d8c-6622-4872-a404-87fbbf02c829/4.m3u8
 #EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-name="Sky Sports Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" group-title="TV",Sky Sports Action
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 #EXTINF:-1 tvg-id="SkySp.Cricket.uk" tvg-name="Sky Sports Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-cricket-icon-uk.png" group-title="TV",Sky Sports Cricket
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTY1OTA4MDY4OTI6Y2RubGl2ZXR2LnR2OjliMGY4ZDZkOTg2NzRjY2YuODllNjM1MWQ4NWZlOGMxODU4ZmE0YTRhODY0ODZiZDNhOTVlMjBkYzUyYWZhOTFhMmM5N2IxNDk2OTk0ZWQ2OQ
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTY3MDI0MDcwMDY6Y2RubGl2ZXR2LnR2OjJhODMwMWIyODEzZWQ0ZmYuZGQ5MzE0ZjBmNGRhZDZlNDZjOTFkMmM5NDY4ODRjNjFjODA1MjRmMGQ4ZGMzZGU2NjNiNmI1OTViNDBmZTZlNw
 #EXTINF:-1 tvg-id="SkySp.F1.uk" tvg-name="Sky Sports F1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-f1-icon-uk.png" group-title="TV",Sky Sports F1
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
 #EXTINF:-1 tvg-id="SkySp.Fball.uk" tvg-name="Sky Sports Football" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-football-icon-uk.png" group-title="TV",Sky Sports Football
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTY1OTA4MDcxNjU6Y2RubGl2ZXR2LnR2OmJhYjNlMTU1ZmYzNzEwODQuZTQyMGViNDMyM2YwYTQ2ZmEzZDdlODc4NWQyZDg3M2IzODdlODc2YmU2ZGJiMWJkNDNkNDk1MjQ5YjA2ZjhlMg
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTY3MDI0MDcxNzU6Y2RubGl2ZXR2LnR2OmE5ZGMyZDc5ODE0M2UyNDIuNDdjOWM4NzBhMTQxYWU5YTdiZDVkMWE4ZDFiMTNjMzM1ODZmYTgyYzhhNTE2YzRhZDczNjkxNDBmMWRhYTk2YQ
 #EXTINF:-1 tvg-id="SkySp.Golf.uk" tvg-name="Sky Sports Golf" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-golf-icon-uk.png" group-title="TV",Sky Sports Golf
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTY1OTA4MDczNjc6Y2RubGl2ZXR2LnR2OmVmNzU1MzM2MGYxYzM3ZWQuMTE1MzQ4MDk2NGFjNDdiNjBmNTFmY2E0NjRlYzlmNWMxZWQxMTVmNmMyZjUyNTgzYmYwZDRmNjcxNGI4MjE5Zg
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTY3MDI0MDczODE6Y2RubGl2ZXR2LnR2OjdlYTY1NDUxZGQ4NWQyMjcuNzYwYWRkNWFiMjY0ZjlhYTMyZWY5ZjMxYjU5NTVlYTdmNjc4ZjVjNWRmZmZmZGQyYWZiODQ5OTBjOWJiODdmNg
 #EXTINF:-1 tvg-id="SkySpMainEvHD.uk" tvg-name="Sky Sports Main Event" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-main-event-icon-uk.png" group-title="TV",Sky Sports Main Event
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTY1OTA4MDc1NjM6Y2RubGl2ZXR2LnR2OjIyNDE1MmFhNGI0NGIzOTIuODFiZGU2YWI2MmQzOWE4YWViYzc5NTZhODhhZDFjZDAxZjY0NTE0ZDQ3YmNiY2EyMjJiYjM5MjJhMTY1NjI5Zg
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTY3MDI0MDc1ODY6Y2RubGl2ZXR2LnR2OjQzYTI5NDUzNWEyOTQ1NWIuMDhiYTFmYTI0OTZmNDRjOGFjNDJiZDc1YTcxZDE3YWM3ZjM3NjgwNzgxYWQ4ZGU2MTRmYzRkYWJlYzc5NzE2NA
 #EXTINF:-1 tvg-id="SkySp.Mix.HD.uk" tvg-name="Sky Sports Mix" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-mix-icon-uk.png" group-title="TV",Sky Sports Mix
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTY1OTA4MDc3NjM6Y2RubGl2ZXR2LnR2OjVmYTAyYjFlNWU3MTIzODcuZmU0NDQzY2U1MzQyMGRlODBlOGZkMzczNDEwMzBhYzNkNWY5NmUyN2Y1YWIwZmM4M2QyOGUwOWFiZDVjZThkMQ
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTY3MDI0MDc3MjI6Y2RubGl2ZXR2LnR2OjJmZTJjZWM2ZjAyMDA5MzEuNGIzYjFhYWFhOTQ0NWJjOTRjYTI2ZjViOWY4NTFkZjViZjVjODk5YWNmMGU5NDQzNGUzZTA0YjEyZmI3YTVmNg
 #EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="Sky Sports Premier League" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" group-title="TV",Sky Sports Premier League
 http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
 #EXTINF:-1 tvg-id="SkySp.Racing.HD.uk" tvg-name="Sky Sports Racing" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-racing-icon-uk.png" group-title="TV",Sky Sports Racing
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTY1OTA4MDc5Nzc6Y2RubGl2ZXR2LnR2OmM1YjJiMmMyNGNhNzJiNzYuM2EwN2NmOWE2YTYzYTA0ZjU4YWNhOTljNThkMzg0ODFkNmZlMzQ0ZjkwMjI0NGNiMWQ3NmE2YWRmYzQ0Yzg4NQ
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTY3MDI0MDc4OTI6Y2RubGl2ZXR2LnR2OmRjNjFlYTA5M2UzZGY4MTYuMmQzNzk3MzI5ODdjZDNkNDlhOTZjMGRjYWY2M2M2NjUwM2QyYjNiMzMyNDgwMmYyYmEwZmE1ZTk1NDExNDFhNw
 #EXTINF:-1 tvg-id="SkySp.Tennis.HD.uk" tvg-name="Sky Sports Tennis" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-tennis-icon-uk.png" group-title="TV",Sky Sports Tennis
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTY1OTA4MDgxNzY6Y2RubGl2ZXR2LnR2OjVkZGNiYzcxOTQ3YjY1MjEuOWNmYzAxOWJiZDIxMDNmMGMwZTA3ZWFiOGNiOWEyNjExNDQ4ZmI5NDc4YjBhNzM4YzFkNzljNzdkYTAxOTE3Nw
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTY3MDI0MDgxMDA6Y2RubGl2ZXR2LnR2OmZiYmY4YzVlMjhhY2MwYjkuMDc4YjI2ODNjYzkyZTM1ZTVjODU2MjhkNzM2OWFmOTFmZGM2YTM0NTUwODRjOTQ5MzNiMWNiNGU2ZGVhNTk2NA
 #EXTINF:-1 tvg-id="Space.City.Home.Network.HD.us2" tvg-name="Space City Home Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s77744_dark_360w_270h.png" group-title="TV",Space City Home Network
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTY1OTA4MDgzNzg6Y2RubGl2ZXR2LnR2OjZjZDMxNGFiYTQwMmYyY2IuYTY5YjRlNDFjMDc2OTA0NDJjZWQ3ZTAyNTM5ZjMyY2Y1NGY3YTBkZWQ3OTQwMDUxZDY2M2M1OGVlZGNiNDhjYQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTY3MDI0MDgzMDc6Y2RubGl2ZXR2LnR2OjhmZWJiZTVkNmNiNjMxZTMuYTgzNWVkYjdiYWJmNTVlYzZlOThkN2FiNzQyMjdjOTIyMTgwMTVhZTBjNzhmZjFlYWVjZmE0OWNiMGU4MmRlOA
 #EXTINF:-1 tvg-id="Spectrum.News+.us2" tvg-name="Spectrum News+" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s133897_dark_360w_270h.png" group-title="TV",Spectrum News+
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/589e9668-62d2-4ace-b695-14ea749d4ec0/2.m3u8
 #EXTINF:-1 tvg-id="SNY.SportsNet.New.York.HD.us2" tvg-name="SportsNet New York" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s50038_dark_360w_270h.png" group-title="TV",SportsNet New York
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTY1OTA4MDg1OTU6Y2RubGl2ZXR2LnR2OmFhNDIxYTc3OWRlY2RhNWIuZDRkMGI2YmI1NjhjMDM0YmQwYzM3YjZhMjFiNDlmMzcxOTI0Mjk3OGFkYjk5OTI0NjUxMjUyOTljOWY4YTVjZA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTY3MDI0MDg1MDk6Y2RubGl2ZXR2LnR2OmUyMmUwNWY1OTBmNWEwMDguNzhjMTRjOWJkNjA5OTVmY2IxN2ZiYmE2NGJjYjNhYWYzNzA3N2E2NGY2ZDRiYWUzNmU1ZWQxMWQxMmE0MDkzYg
 #EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="Starz" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s12719_dark_360w_270h.png" group-title="TV",Starz
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-id="WSCV-DT.us_locals1" tvg-name="Telemundo" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10239_dark_360w_270h.png" group-title="TV",Telemundo
@@ -3026,19 +3028,19 @@ http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Tennis.Channel.2.plex" tvg-name="Tennis Channel 2" tvg-logo="https://image.xumo.com/v1/channels/channel/99951389/500x500.webp?type=color_onBlack" group-title="TV",Tennis Channel 2
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c7dbf944-ca35-4a39-a52a-5ecfbcc83dda/4.m3u8
 #EXTINF:-1 tvg-id="The.Travel.Channel.HD.us2" tvg-name="The Travel Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11180_dark_360w_270h.png" group-title="TV",The Travel Channel
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d154/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMTU0OjE3OTY1OTA4MDk2MTM6Y2RubGl2ZXR2LnR2OmJiYTZmOTdlMTdjN2RmNDEuY2I1OWVhMjE2YTU0NDRmZjE1MTE1Yzc5ZjAxYmQyODIxOGU0YzZiNTIyZTQ1NDk5ZmNlYTM3YjJhNTU5ODczZA
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d154/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMTU0OjE3OTY3MDI0MDk1NTE6Y2RubGl2ZXR2LnR2OjY1ODgxZjcyNDRkNDMxNjEuMjQzNzUyZGVhYTEyNjUxNzA2NmFiNzcxYTJhM2RkN2U0NjYwZmVjNWM5ZjcwZGZlYjAxYTFmMzg5NzM2OWRjOA
 #EXTINF:-1 tvg-id="The.Weather.Channel.HD.us2" tvg-name="The Weather Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/weather-channel-us.png" group-title="TV",The Weather Channel
 https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/index.m3u8
 #EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="TNT" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11164_dark_360w_270h.png" group-title="TV",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" tvg-name="TNT Sports 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-1-uk.png" group-title="TV",TNT Sports 1
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTY1OTA4MDg3ODM6Y2RubGl2ZXR2LnR2OmYyMTJmNGNhNmZjNzM1YmMuZjQwMWQ2YTVkYWUyODcyMmM3MDNjZjdjMGFjMTI1MzdmMTkxN2IxMmMyNDdhZDJiMDBiNWNmMDdkZTQ4MGJjYQ
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTY3MDI0MDg3MTQ6Y2RubGl2ZXR2LnR2OjlmYzJhNGY4NjQwNjY0ZDYuYTcyZDAzNjgwOTQ5NmY0Y2Y3YTM0M2E0MGE5OTc1Zjc5OTQ1MDkxZjU1ZjFiMTRkMzQ3ZWFmZmI1MTAyNjJlZA
 #EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" tvg-name="TNT Sports 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-2-uk.png" group-title="TV",TNT Sports 2
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTY1OTA4MDg5OTI6Y2RubGl2ZXR2LnR2OmRmYzBhNjQ5NTRjNzdiOTUuZjBmOTE0OWE3NTI3YWE5YTM3MjBiNGIzM2Q4Y2M4NTYxZDE0YzllNjM1NTFlNDJkYTQ0ZmMxYmIxNjM4YjJjMw
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTY3MDI0MDg5MjU6Y2RubGl2ZXR2LnR2OjBmNGE0MWI0OTFhOThkZDEuYjBhOGEwMWIxNmY3Y2U1MGZjOTczOWNhNTRjMTFkNTkzODI0NmZlNzI0N2Q3ODk5ZjcxMDQ2ODNmZTBjMDhjOQ
 #EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" tvg-name="TNT Sports 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-3-uk.png" group-title="TV",TNT Sports 3
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTY1OTA4MDkxODc6Y2RubGl2ZXR2LnR2OjRhYmEwYjQ4YjE0YmE0ZjkuYTJlMmVhZTkxMDlhZWMyZGI0YjBhZTAyODE3ZWM3MWUzNmY5ZDMxMDNjYmVkNzVjYjlmNTMwNTFhM2U4YmViYg
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTY3MDI0MDkxMjM6Y2RubGl2ZXR2LnR2OjA5YTk1MzY2OGM3ZmYyZDMuMWQ2ZDg2M2U2MTZmODEyMWU0NjlmMGRlYzJiMmM2NWE2OWNiYTBmZmMzOGIxZDRjNzA5MjE4YjIxODAzZmEyOA
 #EXTINF:-1 tvg-id="TNT.Sports.4.HD.uk" tvg-name="TNT Sports 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-4-uk.png" group-title="TV",TNT Sports 4
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTY1OTA4MDk0MDI6Y2RubGl2ZXR2LnR2OmNlYmM4MDJmOGJhZjAyMWUuYzhiYzQyOTc5YWVhYjRiODhmYzQ0YWI1ZWJjYTVjZGJiZTA0ZDkzMDRlNDQyN2Y4YzY4NDQxZjE4ODZjMGZiMw
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTY3MDI0MDkzMjY6Y2RubGl2ZXR2LnR2OjhlNzY2NDY3ZTNhYWQxMTAuNzY0MGQ3MTJkNTAzMTk0Y2FmYTIzMWRlMDdlNWRhOGM2ZmNlOWU2NGM1NWM5ZGQwMzNjNTY5OGZhYzhhYmY3MA
 #EXTINF:-1 tvg-id="truTV.HD.us2" tvg-name="truTV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10153_dark_360w_270h.png" group-title="TV",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="truTV.HD.(Pacific).us2" tvg-name="truTV West" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10153_dark_360w_270h.png" group-title="TV",truTV West
@@ -3050,13 +3052,13 @@ https://tvsen5.aynaott.com/tsn2/index.m3u8
 #EXTINF:-1 tvg-id="TSN.3.ca2" tvg-name="TSN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png" group-title="TV",TSN 3
 https://tvsen5.aynaott.com/tsn3/index.m3u8
 #EXTINF:-1 tvg-id="TSN.4.ca2" tvg-name="TSN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-4-ca.png" group-title="TV",TSN 4
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTY1OTA4MDk4MTY6Y2RubGl2ZXR2LnR2OjA0MzIwMmM4N2FjYTNlNjMuMmUyNGQyYTZmNDIxZDU5OTM2ODFmOGNiZTI1ZjdiOWNkODE3NTdkMGU3YjY0NTA5ZDc5ZDYwZTZlNGY1NWRiYg
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTY3MDI0MDk3Mjg6Y2RubGl2ZXR2LnR2OmIyNzEwOWIyMDFiNGU1NDguYjQ3YjhkMmQ1OGI5OTQxMjc1MTZiZjY2NmIwODFlOGZlODIwMDY3Nzg5NDg0ZWNmOGNiNjA1MTkyMjUwZThmNA
 #EXTINF:-1 tvg-id="TSN.5.ca2" tvg-name="TSN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-5-ca.png" group-title="TV",TSN 5
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTY1OTA4MTAwNDU6Y2RubGl2ZXR2LnR2OmVlNDA0NjM5ZjI3OGIwNjkuMWZlYzM1OTUwYWM5YTA5NTc1ZjIwMjg1ZjQ2NmE0MWRlYmIzMzRhNDQ5YmVmMDA4ZjlkYjcwYmI1MTc5YjMzZg
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTY3MDI0MDk5NDc6Y2RubGl2ZXR2LnR2OjQ1MDgyODA5ZDRmYzczNTAuNGQwZmQzODcyYThkOGI3Y2JhM2VhYWRlMzAxZThhYTZlZjlmYWI4NDI1NzdkOTdiOThmZDI5OWUxNWZhNzNjMg
 #EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s75176_dark_360w_270h.png" group-title="TV",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 #EXTINF:-1 tvg-id="TV.ONE.HD.us2" tvg-name="TV ONE" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s35513_dark_360w_270h.png" group-title="TV",TV ONE
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTY1OTA4MTAzMTY6Y2RubGl2ZXR2LnR2OmE4YWY5MGE1Yjk5ZTJmZGYuNzNhOTgxZDA1M2IwY2U3YTdiZGMyZjE1ZTVkMTlkYzFmNTg4MzIyNmY5NDlmNjRkZGY3ZmNjZDE2N2RkMDI2Zg
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTY3MDI0MTAxNTM6Y2RubGl2ZXR2LnR2OjdmZTg0NTkzYmM5MzkyMzIuNjJlZTVmMDExMDYwZjMwZTY5YjIzMGQ5MzBmNmEwMjI2MDE0NDMwYzE2ZDg1NGQwYTQ1YThiZDEyMTAxNWQxZA
 #EXTINF:-1 tvg-id="WLTV-DT.us_locals1" tvg-name="Univision Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11118_dark_360w_270h.png" group-title="TV",Univision Network
 http://168.228.44.241:9997/play/a01n/index.m3u8
 #EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11207_dark_360w_270h.png" group-title="TV",USA Network
@@ -3181,8 +3183,6 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
 #EXTINF:-1 tvg-id="StoryTelevision.us@WCIUTV" tvg-name="Story Television WCIU-TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e1/Story_television_logo.png" group-title="Undefined",Story Television WCIU-TV
 https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="TaiwanPlusTV.tw@SD" tvg-name="Taiwan Plus TV (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png" group-title="Undefined",Taiwan Plus TV (1080p)
-https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
 #EXTINF:-1 tvg-id="TAPTVChannel23.us@SD" tvg-name="TAP TV Channel 23 (720p)" tvg-logo="https://i.imgur.com/5mhYHtD.png" group-title="Undefined",TAP TV Channel 23 (720p)
 https://livestream.telvue.com/lompoccmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Tapesh2.us@SD" tvg-name="Tapesh 2" tvg-logo="https://i.imgur.com/q0rCXDs.png" group-title="Undefined",Tapesh 2
