@@ -1,12 +1,12 @@
 # Remote Source Report
 
-Updated: **2026-12-16T05:06:01.855163+00:00**
+Updated: **2026-12-16T20:21:51.352571+00:00**
 
-- Downloaded records: **1,967**
-- Production channels: **1,455**
-- Duplicate alternatives removed: **223**
+- Downloaded records: **2,025**
+- Production channels: **1,456**
+- Duplicate alternatives removed: **278**
 
 | Source | Result | Channels |
 |---|---|---:|
-| doms9 IPTV - Combined | OK | 428 |
+| doms9 IPTV - Combined | OK | 486 |
 | iptv-org - United States | OK | 1,539 |
