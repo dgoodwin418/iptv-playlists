@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-17T17:16:13.220736+00:00",
-  "source_records": 1957,
-  "unique_channels": 1743,
-  "production_channels": 1437,
-  "duplicate_alternatives_removed": 214,
-  "providers": 798,
+  "generated_utc": "2026-12-18T16:51:14.076423+00:00",
+  "source_records": 1789,
+  "unique_channels": 1741,
+  "production_channels": 1465,
+  "duplicate_alternatives_removed": 48,
+  "providers": 774,
   "sources": [
     {
       "id": "doms9-combined",
       "name": "doms9 IPTV - Combined",
       "ok": true,
-      "channels": 419,
+      "channels": 251,
       "error": ""
     },
     {
@@ -25,19 +25,19 @@
     {
       "id": "doms9-epg",
       "ok": true,
-      "channels": 180,
-      "programmes": 21281,
+      "channels": 192,
+      "programmes": 22208,
       "error": ""
     },
     {
       "id": "pluto-tv",
       "ok": true,
       "channels": 181,
-      "programmes": 3514,
+      "programmes": 3508,
       "error": "",
       "url": "https://i.mjh.nz/PlutoTV/us.xml.gz"
     }
   ],
-  "epg_channels": 361,
-  "epg_programmes": 24795
+  "epg_channels": 373,
+  "epg_programmes": 25716
 }
