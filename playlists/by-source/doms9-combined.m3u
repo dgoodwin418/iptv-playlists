@@ -72,7 +72,7 @@ http://23.237.104.106:8080/USA_CMT/index.m3u8
 #EXTINF:-1 tvg-id="CNBC.World.us2" tvg-name="CNBC World" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnbc-world-us.png" group-title="TV",CNBC World
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="CNN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s58646_dark_360w_270h.png" group-title="TV",CNN
-https://p9.usnlive.com/stream/cnn.m3u8
+https://p10.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1 tvg-id="plex.tv.CNN.Headlines.plex" tvg-name="CNN Headlines" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s138109_dark_360w_270h.png" group-title="TV",CNN Headlines
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/90541a38-680a-49bd-b338-b360726f0422/3.m3u8
 #EXTINF:-1 tvg-id="CNN.International.us2" tvg-name="CNN International" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10146_dark_360w_270h.png" group-title="TV",CNN International
@@ -132,7 +132,7 @@ https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8
 #EXTINF:-1 tvg-id="Fox.Business.HD.us2" tvg-name="Fox Business" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s58718_dark_360w_270h.png" group-title="TV",Fox Business
 https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8
 #EXTINF:-1 tvg-id="Fox.News.Channel.HD.us2" tvg-name="Fox News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-news-us.png" group-title="TV",Fox News
-https://p9.usnlive.com/stream/foxnews.m3u8
+https://p10.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-id="FS1.HD.us2" tvg-name="Fox Sports 1" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s82541_dark_360w_270h.png" group-title="TV",Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.FOX.Weather.plex" tvg-name="Fox Weather" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png" group-title="TV",Fox Weather
@@ -194,7 +194,7 @@ https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
 #EXTINF:-1 tvg-id="Movies!.us2" tvg-name="Movies!" tvg-logo="https://images.open-epg.com/45736.png" group-title="TV",Movies!
 https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 #EXTINF:-1 tvg-id="MS.NOW.HD.us2" tvg-name="MS NOW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002H5PTP.png_dark_360w_270h.png" group-title="TV",MS NOW
-https://p9.usnlive.com/stream/msnbc.m3u8
+https://p10.usnlive.com/stream/msnbc.m3u8
 #EXTINF:-1 tvg-id="MTV.-.Music.Television.HD.us2" tvg-name="MTV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10986_dark_360w_270h.png" group-title="TV",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-id="MTVLIVE.us2" tvg-name="MTV Live" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s74635_dark_360w_270h.png" group-title="TV",MTV Live
@@ -349,171 +349,189 @@ https://world.lls.pbs.org/index.m3u8
 https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s30017_dark_360w_270h.png" group-title="TV",YES Network
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Alpine Skiing] Alpine Skiing World Cup (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Alpine Skiing] Alpine Skiing World Cup (FAWA)
-http://193.47.62.41/hls/KOKOKO.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Azerbaijan Premier League] Sumqayit vs Kapaz (FAWA)" tvg-logo="https://gfr1.b-cdn.net/GFR%20League%20Logos/Azerbaijan%20Premier%20League.png" group-title="Live Events",[Azerbaijan Premier League] Sumqayit vs Kapaz (FAWA)
-http://193.47.62.55/hls/CRRR.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Basketball Champions League] Antwerp Giants vs AEK Athens (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Basketball Champions League] Antwerp Giants vs AEK Athens (FAWA)
-http://193.47.62.50/hls/QYYYAAAA.m3u8
-#EXTINF:-1 tvg-id="Basketball.Dummy.us" tvg-name="[Basketball Eurocup] Aris vs Rostock (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[Basketball Eurocup] Aris vs Rostock (FAWA)
-http://193.47.62.50/hls/QYYYAAA.m3u8
-#EXTINF:-1 tvg-id="Basketball.Dummy.us" tvg-name="[Basketball Euroleague] Besiktas vs Fenerbahce (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Live Events",[Basketball Euroleague] Besiktas vs Fenerbahce (FAWA)
-http://193.47.62.55/hls/GIII.m3u8
-#EXTINF:-1 tvg-id="Basketball.Dummy.us" tvg-name="[Basketball Euroleague] Hapoel Tel Aviv vs Partizan (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Live Events",[Basketball Euroleague] Hapoel Tel Aviv vs Partizan (FAWA)
-http://193.47.62.50/hls/QYYYAAAAQQ.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[CLUB FRIENDLY] FC Juárez vs Tigres UANL | English (STRMGATE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Live Events",[CLUB FRIENDLY] FC Juárez vs Tigres UANL | English (STRMGATE)
-https://candyshop.st/live3/tv401945609/index.m3u8?st=BQDz-pIheLWAeSJAAwGaoQ&e=1797969606
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Copa Argentina 2027] Sorteo Oficial | TyC Sports (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Copa Argentina 2027] Sorteo Oficial | TyC Sports (STRMXHD)
-https://khala.futvivosk.com/global/tycsports/index.m3u8?token=5bc32966c869b2aec7626d44abc4310a8c0b20da-ba-1797993008-1797939008
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Cricket BBL] Sydney Sixers vs Melbourne Renegades (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Cricket BBL] Sydney Sixers vs Melbourne Renegades (FAWA)
-http://193.47.62.41/hls/WWWWWAA.m3u8
-#EXTINF:-1 tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa W vs India W (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="Live Events",[Cricket] South Africa W vs India W (FAWA)
-http://193.47.62.44/hls/gooo.m3u8
+#EXTINF:-1 tvg-id="Basketball.Dummy.us" tvg-name="[Basketball Euroleague] Dubai vs Panathinaikos (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Live Events",[Basketball Euroleague] Dubai vs Panathinaikos (FAWA)
+http://193.47.62.50/hls/kzzz.m3u8
+#EXTINF:-1 tvg-id="Basketball.Dummy.us" tvg-name="[Basketball Euroleague] Dubai vs Panathinaikos 2 (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Live Events",[Basketball Euroleague] Dubai vs Panathinaikos 2 (FAWA)
+https://rrty-sound.hunbiad.cn/rrty/sd-2-3926705_gqzm.m3u8?auth_key=1798045167-0-0-108042373b1d63b0df2b63a0e2eb1785&token=e814af149eef9eac&device=4&platform=rrty
 #EXTINF:-1 tvg-id="Darts.Dummy.us" tvg-name="[Darts] Darts PDC World Championship (FAWA)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="Live Events",[Darts] Darts PDC World Championship (FAWA)
 http://193.47.62.41/hls/EEEEAAAAAA.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] Abu Qir Semad vs Wadi Degla (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Live Events",[Egypt Premier League] Abu Qir Semad vs Wadi Degla (FAWA)
-http://193.47.62.55/hls/CRRRA.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] Asyut Petroleum vs Enppi (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Live Events",[Egypt Premier League] Asyut Petroleum vs Enppi (FAWA)
-http://193.47.62.55/hls/CRRRAA.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] Ghazl El Mahallah vs Arab Contractors (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Live Events",[Egypt Premier League] Ghazl El Mahallah vs Arab Contractors (FAWA)
-http://193.47.62.50/hls/QYYYA.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] National Bank Egypt vs Al Qanah (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Live Events",[Egypt Premier League] National Bank Egypt vs Al Qanah (FAWA)
-http://193.47.62.50/hls/QYYYAA.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Euroliga] Besiktas vs Fenerbahce | DSports Plus (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Euroliga] Besiktas vs Fenerbahce | DSports Plus (STRMXHD)
-https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=12af0b5b3418aded08c7a85ad0ed55c8e746192b-de-1797993008-1797939008
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Euroliga] Virtus Bologna vs Real Madrid | DSports Plus (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Euroliga] Virtus Bologna vs Real Madrid | DSports Plus (STRMXHD)
-https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=c37db9af9c9535af637c6eaf421f9632661c1ca4-85-1797993009-1797939009
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[FIP Pro League 2026] Netherlands vs. Germany | Disney+ (TVF90)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[FIP Pro League 2026] Netherlands vs. Germany | Disney+ (TVF90)
-https://4.ftlly.com:443/disney61/mono.m3u8?token=0d0b4843734a9c7dd3808bd34283585338ec2c78-33-1797961507-1797943507
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Egypt Premier League] Al Masry vs El Gouna (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/egypt/1500x1500/egyptian-premier-league.9574aa34.png" group-title="Live Events",[Egypt Premier League] Al Masry vs El Gouna (FAWA)
+http://193.47.62.55/hls/CCCCA.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Euroliga] Dubai Basketball vs Panathinaikos | DSports Plus (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Euroliga] Dubai Basketball vs Panathinaikos | DSports Plus (STRMXHD)
+https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=81f8f25c9f5d96202b4db22b59fd5f19ea58c3b6-42-1798079407-1798025407
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Greece Cup] Kifisia vs Kalamata (FAWA)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cc/Greek_Football_Cup_logo.png" group-title="Live Events",[Greece Cup] Kifisia vs Kalamata (FAWA)
+http://193.47.62.55/hls/CCCCAA.m3u8
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Greece Cup] OFI Crete vs Asteras Tripolis (FAWA)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cc/Greek_Football_Cup_logo.png" group-title="Live Events",[Greece Cup] OFI Crete vs Asteras Tripolis (FAWA)
+http://193.47.62.55/hls/CCCCAAA.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Horse Racing] Horse Racing 1 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Horse Racing] Horse Racing 1 (FAWA)
 http://193.47.62.55/hls/vavavava.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Horse Racing] Horse Racing 2 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Horse Racing] Horse Racing 2 (FAWA)
 http://193.47.62.55/hls/vavavavaq.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[India ISL League] Goa vs Mohun Bagan (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3a/Indian_Super_League_white_logo_sponsorless.png/revision/latest" group-title="Live Events",[India ISL League] Goa vs Mohun Bagan (FAWA)
-http://193.47.62.41/hls/FTTTAAAAAA.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Liga MX Femenil - Final] América vs Monterrey | Canal 9 MX (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Liga MX Femenil - Final] América vs Monterrey | Canal 9 MX (STRMXHD)
-https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=2793933d6aa7fb843344c0e9c24efb9bd5c93a95-92-1797993017-1797939017
+https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=79c192e83d8c94dbeb72dff56a8f3743f7f1b7ca-71-1798079411-1798025411
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Liga MX Femenil - Final] América vs Monterrey | TUDN MX (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Liga MX Femenil - Final] América vs Monterrey | TUDN MX (STRMXHD)
-https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=09a7b3b33df0fccc8dea8be2cd199a89f0354480-f9-1797993016-1797939016
+https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=5375c648f25aa3524619043d308898b4ddeed0d6-c4-1798079409-1798025409
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Liga MX Femenil - Final] América vs Monterrey | TUDN USA (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Liga MX Femenil - Final] América vs Monterrey | TUDN USA (STRMXHD)
-https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=517465be2613241e9141adbd52435189ab787ce6-49-1797993016-1797939016
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Liga MX Femenil] América vs Monterrey / Final-Vuelta 2 (STRM85X)" tvg-logo="https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png" group-title="Live Events",[Liga MX Femenil] América vs Monterrey / Final-Vuelta 2 (STRM85X)
-https://99.envivos85x.beer:443/tudnus/mono.m3u8?token=4197f36b66ff4df3941e8b693e0185778df21c76-e9-1797961508-1797943508
+https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=9af7aa36d73308c400e258c30074c40e28ad974c-be-1798079410-1798025410
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Liga Nacional Básquet] Lanús vs San Lorenzo | TyC Sports (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Liga Nacional Básquet] Lanús vs San Lorenzo | TyC Sports (STRMXHD)
-https://khala.futvivosk.com/global/tycsports/index.m3u8?token=2e24f0876b9aadc4f5d3b572859a626a847b0695-36-1797993015-1797939015
+https://khala.futvivosk.com/global/tycsports/index.m3u8?token=65b6fb5900b09aa78c5cc18eef425113f68fe1c6-1f-1798079409-1798025409
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Liga Profesional de Béisbol] Caimanes de Barranquilla vs Leones BBC | ESPN 5 (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Liga Profesional de Béisbol] Caimanes de Barranquilla vs Leones BBC | ESPN 5 (STRMXHD)
-https://khala.futvivosk.com/global/espn5/index.m3u8?token=da8c139c0707e0fd701954c4b48fdb7ab1ff50ce-c9-1797993014-1797939014
+https://khala.futvivosk.com/global/espn5/index.m3u8?token=58a0dfd2ad55e18f0dcd243a6dd56bda6934e89a-50-1798079408-1798025408
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Malaysia Super League] Terengganu vs Kuching City FC (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Malaysian_Super_League_%282023%29.svg/revision/latest/scale-to-width-down/150" group-title="Live Events",[Malaysia Super League] Terengganu vs Kuching City FC (FAWA)
+http://193.47.62.55/hls/FYYYAAAQQQ.m3u8
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Morocco Botola Pro] Berkane vs Widad Temara (FAWA)" tvg-logo="https://assets.footylogos.com/previews/botola-pro-1/botola-pro-1-logo-footylogos-320.webp" group-title="Live Events",[Morocco Botola Pro] Berkane vs Widad Temara (FAWA)
+http://193.47.62.44/hls/kzzzAAq.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Blazers vs Celtics 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Blazers vs Celtics 1 (STP)
+https://khala.futvivosk.com:443/nba4/mono.m3u8?token=d6853713a6104d2db529a0afdfa1a61f8492b4af-60-1798062305-1798044305
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Blazers vs Celtics 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Blazers vs Celtics 1 (STRM85X)
+https://99.envivos85x.beer:443/nba4/mono.m3u8?token=d45b6e2250df29e2057e8884ea5a56a8ec4a8ce8-c6-1798058704-1798040704
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Bulls vs Heat 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Bulls vs Heat 1 (STP)
+https://khala.futvivosk.com:443/nba6/mono.m3u8?token=00ba0b78f3b7a2774bb9e8ba1c5af7ac230a2e6d-ca-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Bulls vs Heat 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Bulls vs Heat 1 (STRM85X)
+https://99.envivos85x.beer:443/nba6/mono.m3u8?token=5732df72c350cca510306185897b409d76779efa-6c-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Cavaliers vs Wizards 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Cavaliers vs Wizards 1 (STP)
+https://khala.futvivosk.com:443/nba3/mono.m3u8?token=4617849f2c81f7d1bd87571f1a217a014851e92a-2a-1798062305-1798044305
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Cavaliers vs Wizards 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Cavaliers vs Wizards 1 (STRM85X)
+https://99.envivos85x.beer:443/nba3/mono.m3u8?token=a0cbd3daefe12e78545d072526d8d5dfec399719-e9-1798058704-1798040704
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Charlotte Hornets vs Orlando Magic | NBA League Pass 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Charlotte Hornets vs Orlando Magic | NBA League Pass 2 (STRMXHD)
+https://khala.futvivosk.com/global/nba2/index.m3u8?token=e804f900efadae2ea1ee54841607abfc73cadaef-58-1798079417-1798025417
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Chicago Bulls vs Miami Heat | NBA League Pass 5 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Chicago Bulls vs Miami Heat | NBA League Pass 5 (STRMXHD)
+https://khala.futvivosk.com/global/nba5/index.m3u8?token=bfb0bc76d1d34d3ed5252bc79f81aa3af2cf6b3b-25-1798079419-1798025419
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Cleveland Cavaliers vs Washington Wizards | NBA League Pass 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Cleveland Cavaliers vs Washington Wizards | NBA League Pass 3 (STRMXHD)
+https://khala.futvivosk.com/global/nba3/index.m3u8?token=11d5a3c6b6f6f637375a452cf1f3e909d7d0fd66-22-1798079418-1798025418
 #EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Dallas Mavericks vs Golden State Warriors | NBA League Pass 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Dallas Mavericks vs Golden State Warriors | NBA League Pass 3 (STRMXHD)
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=06d5faaafe6946c175008e2a707cf5c1e16bcd57-31-1797993021-1797939021
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Denver Nuggets vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Denver Nuggets vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)
-https://khala.futvivosk.com/global/nba10/index.m3u8?token=9a7f1331c83e35e1c7064adcffcb08f4325d3715-1a-1797993019-1797939019
+https://khala.futvivosk.com/global/nba3/index.m3u8?token=648741aeea74024a41de4363fc51ee96f258636f-39-1798079415-1798025415
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Dallas Mavericks vs Sacramento Kings | NBA League Pass 14 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Dallas Mavericks vs Sacramento Kings | NBA League Pass 14 (STRMXHD)
+https://khala.futvivosk.com/global/nba14/index.m3u8?token=80d6c6cf9643e06bef7352e3af44adf9fa4e9a2e-df-1798079427-1798025427
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Denver Nuggets vs Los Angeles Lakers | NBA League Pass 13 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Denver Nuggets vs Los Angeles Lakers | NBA League Pass 13 (STRMXHD)
+https://khala.futvivosk.com/global/nba13/index.m3u8?token=96dfb0f4abb4e791b47e0223f52a33f63cb33e57-8f-1798079426-1798025426
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Detroit Pistons vs Atlanta Hawks | NBA League Pass 1 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Detroit Pistons vs Atlanta Hawks | NBA League Pass 1 (STRMXHD)
+https://khala.futvivosk.com/global/nba1/index.m3u8?token=204f024f7964915ebe3b69901783700813db2108-7d-1798079416-1798025416
 #EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Detroit Pistons vs Oklahoma City Thunder | NBA League Pass 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Detroit Pistons vs Oklahoma City Thunder | NBA League Pass 2 (STRMXHD)
-https://khala.futvivosk.com/global/nba2/index.m3u8?token=370f496da75c59eae8858f679e60393a8e4e6736-c9-1797993020-1797939020
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Indiana Pacers vs Los Angeles Lakers | NBA League Pass 9 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Indiana Pacers vs Los Angeles Lakers | NBA League Pass 9 (STRMXHD)
-https://khala.futvivosk.com/global/nba9/index.m3u8?token=a468f6ec5bc6098bf91ff7081e5ea3d177009955-92-1797993018-1797939018
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Mavericks vs Warriors 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Mavericks vs Warriors 1 (STRM85X)
-https://99.envivos85x.beer:443/nba3/mono.m3u8?token=881815901b8545efad40de43891fc58cc91948a1-e4-1797961508-1797943508
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Mavericks vs Warriors 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Mavericks vs Warriors 2 (STRM85X)
-https://99.envivos85x.beer:443/tntsportscl/mono.m3u8?token=9d9093c75caee1ffef5a193339f00bc4e0ac56dd-43-1797961508-1797943508
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pistons vs Thunder 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pistons vs Thunder 1 (STP)
-https://khala.futvivosk.com:443/nba2/mono.m3u8?token=3fd8233a14da9d3560cd8956fd79cf20462822c1-b-1797961508-1797943508
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pistons vs Thunder 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pistons vs Thunder 1 (STRM85X)
-https://99.envivos85x.beer:443/nba2/mono.m3u8?token=908ff373fc83ecdf7fd03962caaca71b0f4f13ce-fc-1797961507-1797943507
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pistons vs Thunder 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pistons vs Thunder 2 (STRM85X)
-https://99.envivos85x.beer:443/tntsportscl/mono.m3u8?token=76878d3905017f51b9b3a529ebebdb2f3fa8b301-fb-1797961507-1797943507
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Raptors vs Wizards 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Raptors vs Wizards 1 (STP)
-https://khala.futvivosk.com:443/nba1/mono.m3u8?token=897aab82e618e84a7b49756051411316d7008caa-60-1797961507-1797943507
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Raptors vs Wizards 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Raptors vs Wizards 1 (STRM85X)
-https://99.envivos85x.beer:443/nba1/mono.m3u8?token=9b68997c76395c787420d70f027a2d1e8486162c-d4-1797961507-1797943507
+https://khala.futvivosk.com/global/nba2/index.m3u8?token=fcbee831fdf6b6a51b17da702ab4b5c187cef475-c6-1798079414-1798025414
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Golden State Warriors vs Los Angeles Clippers | NBA League Pass 15 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Golden State Warriors vs Los Angeles Clippers | NBA League Pass 15 (STRMXHD)
+https://khala.futvivosk.com/global/nba15/index.m3u8?token=bae9d73d0bfd34e29a90892bc20c517640cfedbe-04-1798079428-1798025428
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Hornets vs Magic 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Hornets vs Magic 1 (STP)
+https://khala.futvivosk.com:443/nba2/mono.m3u8?token=01ec8e75664ed888666d6419a010c00533be969c-c-1798062305-1798044305
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Hornets vs Magic 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Hornets vs Magic 1 (STRM85X)
+https://99.envivos85x.beer:443/nba2/mono.m3u8?token=d4b87062e5f31e958f8acc941f7971fb46767ed6-b9-1798058704-1798040704
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Philadelphia 76ers | NBA League Pass 8 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Houston Rockets vs Philadelphia 76ers | NBA League Pass 8 (STRMXHD)
+https://khala.futvivosk.com/global/nba8/index.m3u8?token=dad426574e6d258ec290a30d93b7c66f00c9a2d3-8a-1798079422-1798025422
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Indiana Pacers vs Phoenix Suns | NBA League Pass 12 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Indiana Pacers vs Phoenix Suns | NBA League Pass 12 (STRMXHD)
+https://khala.futvivosk.com/global/nba12/index.m3u8?token=c4fd442feef16a8d676eabe6bf72f88926c467d0-d8-1798079425-1798025425
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Jazz vs Knicks 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Jazz vs Knicks 1 (STP)
+https://khala.futvivosk.com:443/nba7/mono.m3u8?token=58bb94163e59ce1f3b3e1e73038fc19805d3b4a3-5a-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Jazz vs Knicks 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Jazz vs Knicks 1 (STRM85X)
+https://99.envivos85x.beer:443/nba7/mono.m3u8?token=0e070441a9463e30ffa1721dadbc5b9ed98758c6-8-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Mavericks vs Kings 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Mavericks vs Kings 1 (STP)
+https://93.domhsd.com:443/nba14/mono.m3u8?token=99467a6e229c9c08bb85ffeb5b5d7ae7e5fb69df-48-1798062307-1798044307
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Mavericks vs Kings 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Mavericks vs Kings 1 (STRM85X)
+https://99.envivos85x.beer:443/nba14/mono.m3u8?token=142ca5dd410b167c3969d0d7bd30b5e0e7910141-87-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Minnesota Timberwolves vs Milwaukee Bucks | NBA League Pass 10 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Minnesota Timberwolves vs Milwaukee Bucks | NBA League Pass 10 (STRMXHD)
+https://khala.futvivosk.com/global/nba10/index.m3u8?token=023d288c454e4db6ff66aa67320e02f53ae7851e-90-1798079424-1798025424
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Nuggets vs Lakers 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Nuggets vs Lakers 1 (STP)
+https://khala.futvivosk.com:443/nba13/mono.m3u8?token=1de921f6cc6249c49a21733314958f62684a2c14-8e-1798062307-1798044307
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Nuggets vs Lakers 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Nuggets vs Lakers 1 (STRM85X)
+https://99.envivos85x.beer:443/nba13/mono.m3u8?token=aa91bc4492f2ff9f775bba1ca315c26f9067d81f-16-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Oklahoma City Thunder vs New Orleans Pelicans | NBA League Pass 9 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Oklahoma City Thunder vs New Orleans Pelicans | NBA League Pass 9 (STRMXHD)
+https://khala.futvivosk.com/global/nba9/index.m3u8?token=84dc817cfa7390694673b0bc8a2296b019f16c8c-ec-1798079423-1798025423
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pacers vs Suns 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pacers vs Suns 1 (STP)
+https://khala.futvivosk.com:443/nba12/mono.m3u8?token=004a7c2d0779ea3ef3f87c473dcc240c99e48ecb-68-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pacers vs Suns 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pacers vs Suns 1 (STRM85X)
+https://99.envivos85x.beer:443/nba12/mono.m3u8?token=166c85f5ecb9a4fac28f0ee34d9590d0723c7b1f-55-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pistons vs Hawks 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pistons vs Hawks 1 (STP)
+https://khala.futvivosk.com:443/nba1/mono.m3u8?token=cb14642f427b71e6851113f9a8948ecbbaa874c0-c5-1798062305-1798044305
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pistons vs Hawks 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pistons vs Hawks 1 (STRM85X)
+https://99.envivos85x.beer:443/nba1/mono.m3u8?token=18390a0082f06fef88e463e61bd67dc218eaff99-8c-1798058704-1798040704
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Portland Trail Blazers vs Boston Celtics | NBA League Pass 4 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Portland Trail Blazers vs Boston Celtics | NBA League Pass 4 (STRMXHD)
+https://khala.futvivosk.com/global/nba4/index.m3u8?token=e1b96bfd3b03dd6f692377d9cb75365b71847cac-cd-1798079419-1798025419
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Raptors vs Grizzlies 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Raptors vs Grizzlies 1 (STP)
+https://khala.futvivosk.com:443/nba9/mono.m3u8?token=d75f61f5c964bfa6beef2a0f8d0ac2359161c330-9c-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Raptors vs Grizzlies 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Raptors vs Grizzlies 1 (STRM85X)
+https://99.envivos85x.beer:443/nba9/mono.m3u8?token=ede9f16947917da91f6a8a7d0c87da3c2b655403-f7-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Rockets vs 76ers 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Rockets vs 76ers 1 (STP)
+https://khala.futvivosk.com:443/nba8/mono.m3u8?token=f62995ae2c57e555d73127c1ed31014982c443c0-d9-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Rockets vs 76ers 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Rockets vs 76ers 1 (STRM85X)
+https://99.envivos85x.beer:443/nba8/mono.m3u8?token=bc515830f4ec105d2cbd6b4197794ad021097a5a-63-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] San Antonio Spurs vs Brooklyn Nets | NBA League Pass 6 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] San Antonio Spurs vs Brooklyn Nets | NBA League Pass 6 (STRMXHD)
+https://khala.futvivosk.com/global/nba6/index.m3u8?token=94aacabbcb6e2268f18c4e6d604569699f974e87-9a-1798079420-1798025420
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Nets 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Nets 1 (STP)
+https://khala.futvivosk.com:443/nba5/mono.m3u8?token=2bafc42807c642615a5e6e8bec7586d5d967d4f8-6f-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Nets 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Nets 1 (STRM85X)
+https://99.envivos85x.beer:443/nba5/mono.m3u8?token=64319e1cc7a396307594ae6c3fb36d2f4d80356e-79-1798058704-1798040704
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Thunder vs Pelicans 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Thunder vs Pelicans 1 (STP)
+https://khala.futvivosk.com:443/nba11/mono.m3u8?token=6c3f92430a83c73dae03a6168c9fe278612842f5-4f-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Thunder vs Pelicans 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Thunder vs Pelicans 1 (STRM85X)
+https://99.envivos85x.beer:443/nba11/mono.m3u8?token=f6b95700f25f29b119ca87e0c70edbdad9fbcc87-21-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Timberwolves vs Bucks 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Timberwolves vs Bucks 1 (STP)
+https://khala.futvivosk.com:443/nba10/mono.m3u8?token=5d03dfd4263d1ece2a399d8699abebd987236abd-2-1798062306-1798044306
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Timberwolves vs Bucks 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Timberwolves vs Bucks 1 (STRM85X)
+https://99.envivos85x.beer:443/nba10/mono.m3u8?token=443fe7c98c282b005c28a00a06b0cb632275a027-56-1798058705-1798040705
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Toronto Raptors vs Memphis Grizzlies | NBA League Pass 11 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Toronto Raptors vs Memphis Grizzlies | NBA League Pass 11 (STRMXHD)
+https://khala.futvivosk.com/global/nba11/index.m3u8?token=72c2f24ca7ec9273c519b94d16933355c0b74ad3-41-1798079425-1798025425
 #EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Toronto Raptors vs Washington Wizards | NBA League Pass 1 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Toronto Raptors vs Washington Wizards | NBA League Pass 1 (STRMXHD)
-https://khala.futvivosk.com/global/nba1/index.m3u8?token=c02042ef0ed74307b01d9ee1e0c5d8df010176dc-fb-1797993019-1797939019
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Men] IUPUI vs Charleston Southern (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Men] IUPUI vs Charleston Southern (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63236/load-playlist
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Illinois Fighting Illini vs Old Dominion Monarchs (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Women] Illinois Fighting Illini vs Old Dominion Monarchs (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63233/load-playlist
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] James Madison Dukes vs Georgia Southern Eagles (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Women] James Madison Dukes vs Georgia Southern Eagles (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63237/load-playlist
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Marquette Golden Eagles vs Alabama A&amp;m Bulldogs (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Women] Marquette Golden Eagles vs Alabama A&m Bulldogs (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63235/load-playlist
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Miami Florida Hurricanes vs Boston College Eagles (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Women] Miami Florida Hurricanes vs Boston College Eagles (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63231/load-playlist
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Northern Kentucky Norse vs Marshall Thundering Herd (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Women] Northern Kentucky Norse vs Marshall Thundering Herd (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63232/load-playlist
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Purdue Boilermakers vs Western Michigan Broncos (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Women] Purdue Boilermakers vs Western Michigan Broncos (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63234/load-playlist
-#EXTINF:-1 tvg-id="NCAA.Sports.Dummy.us" tvg-name="[NCAA Women] Richmond Spiders vs Campbell Lady Camels (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[NCAA Women] Richmond Spiders vs Campbell Lady Camels (iSTRMEAST)
-https://chatgpt.hereisman.net/playlist/63230/load-playlist
+https://khala.futvivosk.com/global/nba1/index.m3u8?token=6eb605d1b8008d45ee378e74a4e461d9f4028da2-35-1798079413-1798025413
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Utah Jazz vs New York Knicks | NBA League Pass 7 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Utah Jazz vs New York Knicks | NBA League Pass 7 (STRMXHD)
+https://khala.futvivosk.com/global/nba7/index.m3u8?token=8be12f838409d946916a9e20d0aece7750053157-12-1798079421-1798025421
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Warriors vs Clippers 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Warriors vs Clippers 1 (STP)
+https://93.domhsd.com:443/nba15/mono.m3u8?token=e67f82a94e7a71d012cfd6760d022e8cb2d62f4e-f6-1798062307-1798044307
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Warriors vs Clippers 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Warriors vs Clippers 1 (STRM85X)
+https://99.envivos85x.beer:443/nba15/mono.m3u8?token=3f5c694b17f40fc766c434b1b67c3ab64937f141-e6-1798058705-1798040705
 #EXTINF:-1 tvg-id="NFL.Dummy.us" tvg-name="[NFL] Texans vs Eagles (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Texans vs Eagles (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=rnQJ7rZ5F74cJqCOjMJAd0lCP1ElrwKGlBo1P37VTcc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR%2F&expires=1797958925/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR/63.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Blues vs Lightning (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Blues vs Lightning (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=YnI80kpAG8dNUpFTyw62fOqxkdHESn_sAgnVov_XRpE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1797958928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Bruins vs Islanders (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Bruins vs Islanders (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=7CnMpfUxAYrDKOV9D8ek7i5NdOr1WhNxuWGHe6h2G3w&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p%2F&expires=1797958926/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqPvdaSjtPk5U7WiH8Fp_p/172.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Canadiens vs Jackets (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Canadiens vs Jackets (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=ziVd0ehrNx5CFYHmhhxCKLODVprisMwQjpyBk7p2ynI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32%2F&expires=1797958928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32/93.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Rangers (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Devils vs Rangers (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=7xbNdrTmTPotSjcbc-V8w-u11OanHC6xClYqrAFiQdY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM%2F&expires=1797958927/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM/175.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Flames vs Stars (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Flames vs Stars (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=tzDbSPrtZWRK_9Dr92-R__46iFPTi9q952IfwyAwQt4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1797958929/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Jets vs Predators (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Jets vs Predators (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=DVP0LhHLU-cuOFgH3wD4Cbp0keoBE_Xd6l1RjJjghIk&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89%2F&expires=1797958928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89/100.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Kings vs Wild (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Kings vs Wild (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=CTi_qWxrF1nn_bz11-en09dLVvTbMdb8eCxkbdaLCeM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe%2F&expires=1797958929/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe/105.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Knights vs Ducks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Knights vs Ducks (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=f6ye9uc_zYtF2UmsOGajVAb0Tz0tCjGuG1-oJd2RJ4Y&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH%2F&expires=1797958929/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHXhYe890PDOxWbYSVBp2zH/90.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Maple Leafs vs Wings (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Maple Leafs vs Wings (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=kB2j-Ntt0el2Y9x1JnivqmTmylv7YUriTqHLZwk2ujs&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b%2F&expires=1797958926/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b/178.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Sabres vs Penguins (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Sabres vs Penguins (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=qXXBrHZCBJz-VdYv3T9SKUhcwN05zmb4c2E7b-dRMGg&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs%2F&expires=1797958927/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs/99.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Sharks vs Kraken (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Sharks vs Kraken (WEBCAST)
-https://webcast-origin.b-cdn.net/bcdn_token=tmSmG6V6fugC3UBY5W7_74fH0FhyQfvMP4FlkXOT93c&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHmcwn4fVgl1ad2DyVMp0Lv%2F&expires=1797958930/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHmcwn4fVgl1ad2DyVMp0Lv/97.m3u8
+https://webcast-origin.b-cdn.net/bcdn_token=S0cjXqcEoxo1F7rzrD3mlW7aOaxzlq4CNRt5j2e9yUM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR%2F&expires=1798045326/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR/63.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Canucks vs Flames (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Canucks vs Flames (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=I3GiBlwUOJ4GRw9ka891cLSIZKkfhX0A-Fel_1h1G2M&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1798045329/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Sabres (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Devils vs Sabres (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=QInfnUiWfBE3vmVIdnhTym66pG2RTVPkrpTTjo9E8jE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G%2F&expires=1798045327/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G/101.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Islanders vs Bruins (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Islanders vs Bruins (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=bXtAJyFCGlQ2nzrtK2SOqsypbd3h9UixJ1jBIEL3Nrg&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1798045326/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Jackets vs Capitals (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Jackets vs Capitals (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=DugOS6-Jxu2FEWpZ_nUVEd3e8MFKpx5Q0qIbQ1IN_XE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFGpu-9Sam2jQ9k5hPDLsw9%2F&expires=1798045328/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFGpu-9Sam2jQ9k5hPDLsw9/169.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Jets vs Wild (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Jets vs Wild (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=o6kUdc2JGpIiD7KaD_2DfMYBKS4ALhVJ43rAZEVHYRA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe%2F&expires=1798045328/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe/105.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Knights vs Sharks (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Knights vs Sharks (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=f9W6DBlufH-m_TxY-tAwW-xaWqG91CHhUsPo5WsvMXY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40%2F&expires=1798045329/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40/103.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Lightning vs Panthers (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Lightning vs Panthers (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=ALaZh5Y5qY_ZoLTdRETCy8nAhv4UT5Prp9PpiXjF8_8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi%2F&expires=1798045326/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi/170.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Maple Leafs vs Canadiens (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Maple Leafs vs Canadiens (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=3YVPHwE53aBYT9C_Pqzx5OWtgqskmGJDrlYjsllWwtQ&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFBWOC94dzb7i-NE7xWFx2d%2F&expires=1798045327/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFBWOC94dzb7i-NE7xWFx2d/87.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Penguins vs Hurricanes (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Penguins vs Hurricanes (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=oYLu4NZFvxFysFNtZ68Zqd1uC3BpQauZE3o0_kqM0mw&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l%2F&expires=1798045328/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l/92.m3u8
 #EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Toronto Maple Leafs vs Detroit Red Wings | ESPN 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Toronto Maple Leafs vs Detroit Red Wings | ESPN 3 (STRMXHD)
-https://khala.futvivosk.com/global/espn3/index.m3u8?token=d9c4a8493cad3bb011ed95fa57fdfc86022f9f4d-81-1797993022-1797939022
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Vegas Golden Knights vs Anaheim Ducks | ESPN 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Vegas Golden Knights vs Anaheim Ducks | ESPN 3 (STRMXHD)
-https://khala.futvivosk.com/global/espn3/index.m3u8?token=4d6d3914b71ab168f15969ace80480d31602c04b-ba-1797993022-1797939022
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Liga 2] FC Porto B vs Sporting CP B (FAWA)" tvg-logo="https://files.catbox.moe/s7w0we.png" group-title="Live Events",[Portugal Liga 2] FC Porto B vs Sporting CP B (FAWA)
-http://193.47.62.50/hls/QYYY.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Portugal Primeira Liga] Sportng Braga vs Academico Viseu (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Portugal Primeira Liga] Sportng Braga vs Academico Viseu (FAWA)
-http://193.47.62.50/hls/QYYYAAAAQ.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Estoril 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Estoril 1 (STP)
-https://khala.futvivosk.com:443/dsports2/mono.m3u8?token=65455604833400c402ed8f747b6d85fb2d06279d-d1-1797961507-1797943507
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Estoril 1 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Estoril 1 (STRM85X)
-https://99.envivos85x.beer:443/dsports2cl/mono.m3u8?token=69aac2bcf92a353b47b478ea57ad7dea245363b4-f-1797961507-1797943507
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Estoril 2 (STRM85X)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Estoril 2 (STRM85X)
-https://99.envivos85x.beer:443/dsports2/mono.m3u8?token=3ef7637aada1071309acc846b93094655e4f6e81-e1-1797961507-1797943507
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Sporting CP vs Estoril Praia | DSports 2 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Sporting CP vs Estoril Praia | DSports 2 (STRMXHD)
-https://khala.futvivosk.com/global/dsports2/index.m3u8?token=1187559405a3ada6aff671557d8d059d624d0aff-42-1797993006-1797939006
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Division 1] Jeddah vs Al Anwar (FAWA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png" group-title="Live Events",[Saudi Division 1] Jeddah vs Al Anwar (FAWA)
-http://193.47.62.55/hls/CRRRAAAA.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Premier League] Al Raed vs Al Jandal (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Saudi Premier League] Al Raed vs Al Jandal (FAWA)
-http://193.47.62.41/hls/JEEE.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Premier League] Al Zulfi vs Al Okhdood (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[Saudi Premier League] Al Zulfi vs Al Okhdood (FAWA)
-http://193.47.62.41/hls/JEEEA.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports (STRMXHD)
-https://khala.futvivosk.com/global/dsports/index.m3u8?token=c6cf6111bd436cd1925a95f7e3acc91c536060bd-01-1797993010-1797939010
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports AR (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports AR (STRMXHD)
-https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=e9b4301b338b770ca34155e4d7738bb2e2919245-62-1797993013-1797939013
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports CL (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports CL (STRMXHD)
-https://khala.futvivosk.com/global/dsportscl/index.m3u8?token=1e75a03d7c5b0424eb08e9210d5e7b75337d85ee-a1-1797993011-1797939011
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports COL (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports COL (STRMXHD)
-https://khala.futvivosk.com/global/dsportscol/index.m3u8?token=6429a8d76e957857cb70ecbc45cc75b270f618e8-ed-1797993012-1797939012
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports PE (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia - Final] Inter de Milán vs Lazio | DSports PE (STRMXHD)
-https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=5e5affe9e4a6b26850030d8d1345bad625ea7947-85-1797993010-1797939010
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia - Final] Inter de Milán vs Lazio | Telemundo (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia - Final] Inter de Milán vs Lazio | Telemundo (STRMXHD)
-https://khala.futvivosk.com/global/telemundo/index.m3u8?token=39311bf77e0d9ddf4217692ec94c9c7b1de9a56c-27-1797993013-1797939013
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 2 (STP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia] Inter vs Lazio / Final 2 (STP)
-https://khala.futvivosk.com:443/dsports/mono.m3u8?token=f6096461a3364754e6d4cee739a2f088ed188492-df-1797961507-1797943507
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 2 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia] Inter vs Lazio / Final 2 (STRM85X)
-https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=17de6eec37faac1ccc634be7543692e25591b68f-32-1797961507-1797943507
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 3 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia] Inter vs Lazio / Final 3 (STRM85X)
-https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=68cee6484bde8e9bea3f6d3bcce395bd29ad623e-de-1797961507-1797943507
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 4 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia] Inter vs Lazio / Final 4 (STRM85X)
-https://99.envivos85x.beer:443/universo/mono.m3u8?token=c373732ba6f090d11415402853ce0b2d7b7f6acf-4b-1797961507-1797943507
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Italia] Inter vs Lazio / Final 5 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Italia] Inter vs Lazio / Final 5 (STRM85X)
-https://99.envivos85x.beer:443/dsportspe/mono.m3u8?token=8e74341da42b701463faeb14ecc947aedae8aea0-97-1797961507-1797943507
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Thailand Thai league 1] Bangkok Utd vs Chiangrai Utd (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png" group-title="Live Events",[Thailand Thai league 1] Bangkok Utd vs Chiangrai Utd (FAWA)
-http://193.47.62.41/hls/FTTTAAAAA.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Cup] Adana vs Amedspor (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Live Events",[Turkey Cup] Adana vs Amedspor (FAWA)
-http://193.47.62.55/hls/CRRRAAA.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Cup] Basaksehir vs Bursaspor (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Live Events",[Turkey Cup] Basaksehir vs Bursaspor (FAWA)
-http://193.47.62.41/hls/FTTTAAAA.m3u8
+https://khala.futvivosk.com/global/espn3/index.m3u8?token=d1a237ac8094525300dffbfff18c7b895c585d12-10-1798079429-1798025429
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Utah vs Kings (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Utah vs Kings (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=8hWuTAQvWQoFWLR3e74SpAQiKvGTUWszTJSaPv8gJm8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhE54m1Q6uMRrrgBGTYU9mKg%2F&expires=1798045329/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhE54m1Q6uMRrrgBGTYU9mKg/95.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Wings vs Predators (WEBCAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Wings vs Predators (WEBCAST)
+https://webcast-origin.b-cdn.net/bcdn_token=kPyu_r4K0beZHO1F8BSrhJHZbS5QsjgoutM63Dn1nH4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89%2F&expires=1798045328/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFtMlYpavA0muSbpgPpgk89/100.m3u8
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Saudi Division 1] Hajer vs Damac (FAWA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png" group-title="Live Events",[Saudi Division 1] Hajer vs Damac (FAWA)
+http://193.47.62.55/hls/CCCC.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Saudi Super Cup] Al Ahli SC vs Al Nassr (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Saudi Super Cup] Al Ahli SC vs Al Nassr (FAWA)
+http://193.47.62.59/hls/kzzzA.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Saudi Super Cup] Al Ahli SC vs Al Nassr 1 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Saudi Super Cup] Al Ahli SC vs Al Nassr 1 (FAWA)
+http://193.47.62.56/hls/kzzzAX.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Saudi Super Cup] Al Ahli SC vs Al Nassr 2 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Saudi Super Cup] Al Ahli SC vs Al Nassr 2 (FAWA)
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4682627_gqzm.m3u8?auth_key=1798045161-0-0-f0acc3266ae0b0ad7dc9c051c055f90c&token=131baa014a8cb083&device=4&platform=rrty
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Saudi Super Cup] Al-Ahli vs Al-Nassr (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Saudi Super Cup] Al-Ahli vs Al-Nassr (iSTRMEAST)
+https://chatgpt.hereisman.net/playlist/63337/load-playlist-multi
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Saudi Super Cup] Al-Ahli vs Al-Nassr | Main Feed (FUTBOLX)" tvg-logo="https://imgsharehub.com/i/6ypgbbyo.webp" group-title="Live Events",[Saudi Super Cup] Al-Ahli vs Al-Nassr | Main Feed (FUTBOLX)
+https://ji.futbolx.ryzn.pro/alns/index.m3u8?token=73e4aa6b97beb7c8197d4c9ac501c678be714dc6-4f992880d3907246996a27d8dee6282b-1798056005-1798041305&remote=209.6.179.197
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa Arabia Saudita - Final] Al Nassr vs Al Ahli | FOX Deportes USA (STRMXHD)
+https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=4cb931da910d5fc86112e6e391bd4a9bc4b34e9b-71-1798079412-1798025412
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STP)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STP)
+https://93.domhsd.com:443/foxone1/mono.m3u8?token=2614185c4ae81186cc6ad90be7548bc27854564e-a3-1798062305-1798044305
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 1 (STRM85X)
+https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=ed3a81ec628c1ad90446d73d31f1eb1bcccbe2cf-a2-1798058704-1798040704
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 2 (STRM85X)
+https://99.envivos85x.beer:443/foxdeportes/mono.m3u8?token=467a1d6f96ad5c7441e789324d871386f56ccb20-9e-1798058704-1798040704
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Supercopa de Arabia Saudita] Al Nassr vs Al Kholood / Final 3 (STRM85X)
+https://99.envivos85x.beer:443/fox2usa/mono.m3u8?token=e8f6ad5a22780eb756458aa88605e106d9dedc10-bd-1798058704-1798040704
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Cup] Alanyaspor vs Trabzon FK (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Live Events",[Turkey Cup] Alanyaspor vs Trabzon FK (FAWA)
+http://193.47.62.55/hls/JRRRAAAA.m3u8
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-name="[Turkey Cup] Erzurumspor vs Antalyaspor (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Live Events",[Turkey Cup] Erzurumspor vs Antalyaspor (FAWA)
+http://193.47.62.55/hls/sjjj.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[UAE League] Ajman vs Al Wasl (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[UAE League] Ajman vs Al Wasl (FAWA)
+http://193.47.62.55/hls/CCCCAAAA.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[UAE League] Hatta vs United FC (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[UAE League] Hatta vs United FC (FAWA)
+http://193.47.62.55/hls/FYYYAAAQ.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-name="[UAE League] Ittihad Kalba vs Bani Yas (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[UAE League] Ittihad Kalba vs Bani Yas (FAWA)
+http://193.47.62.55/hls/FYYYAAAQQ.m3u8
